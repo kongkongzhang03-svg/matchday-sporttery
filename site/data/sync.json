@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-03T11:15:06+00:00",
+  "lastAttemptAt": "2026-12-03T11:35:32+00:00",
   "status": "error",
   "expectedIntervalMinutes": 10,
   "staleAfterMinutes": 30,
   "feeds": {
     "fixtures": {
       "status": "error",
-      "lastAttemptAt": "2026-12-03T11:15:06+00:00",
+      "lastAttemptAt": "2026-12-03T11:35:32+00:00",
       "lastSuccessAt": null,
       "count": 0,
       "url": "https://webapi.sporttery.cn/gateway/jc/football/getMatchListV1.qry?clientCode=3001&isFix=0&poolCode=hhad",
@@ -15,7 +15,7 @@
     },
     "results": {
       "status": "error",
-      "lastAttemptAt": "2026-12-03T11:15:06+00:00",
+      "lastAttemptAt": "2026-12-03T11:35:32+00:00",
       "lastSuccessAt": null,
       "count": 0,
       "url": "https://webapi.sporttery.cn/gateway/uniform/football/getUniformMatchResultV1.qry?clientCode=3001&matchBeginDate=2026-11-26&matchEndDate=2026-12-03&pageNo=1&pageSize=100",
