@@ -1,0 +1,53 @@
+name: Sync Sporttery every 10 minutes
+
+on:
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/sync-data.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sporttery-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test normalization and failure recovery
+        run: python -m unittest discover -s tests -v
+      - name: Fetch official data
+        id: fetch
+        continue-on-error: true
+        run: python scripts/fetch_sporttery.py
+      - name: Save snapshot and health status
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- site/data/matches.json site/data/sync.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'data: refresh Sporttery snapshot and source health'
+            git push origin HEAD:main
+          fi
+      - name: Report source fetch failure
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo 'Official fetch failed or was partial. Last good snapshot retained; failure status committed.' >> "$GITHUB_STEP_SUMMARY"
+          exit 1

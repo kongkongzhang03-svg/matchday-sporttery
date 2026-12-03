@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "source": {"name": "中国竞彩网", "url": "https://www.sporttery.cn/"},
+  "lastSuccessAt": null,
+  "coverage": {"note": "尚未取得官方数据，页面不会使用演示值填充。"},
+  "matches": []
+}

@@ -1,0 +1,130 @@
+'use strict';
+const $ = selector => document.querySelector(selector);
+const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const icon = name => `<svg class="icon" aria-hidden="true"><use href="#i-${name}"/></svg>`;
+const labels = ['主胜', '平局', '客胜'];
+const fmt = n => Number(n).toLocaleString('zh-CN', { maximumFractionDigits: 2 });
+const timeText = value => value && Number.isFinite(Date.parse(value)) ? new Date(value).toLocaleString('zh-CN', {timeZone:'Asia/Shanghai', hour12:false}) : '尚无成功记录';
+const matchNames = m => `${m.home.name} vs ${m.away.name}`;
+const STORAGE = 'matchday-sporttery-v1';
+let data = {matches:[]}, health = {feeds:{}}, view = 'overview', selected = null, selectedBet = null, loading = false, toastTimer;
+let account = {balance:1000, favorites:[], records:[]};
+try {
+  const saved = JSON.parse(localStorage.getItem(STORAGE));
+  if (saved && Number.isFinite(saved.balance) && saved.balance >= 0 && Array.isArray(saved.favorites) && saved.favorites.every(x=>typeof x==='string') && Array.isArray(saved.records) && saved.records.every(r=>typeof r.matchId==='string' && [0,1,2].includes(r.outcome) && Number.isSafeInteger(r.stake) && r.stake>=10 && Number.isFinite(r.odds) && r.odds>1 && ['pending','won','lost','refunded'].includes(r.status))) account=saved;
+} catch { /* No storage: session-only mode, reported when saving. */ }
+function save() { try {localStorage.setItem(STORAGE,JSON.stringify(account)); return true;} catch {return false;} }
+function toast(message) { $('#toast').textContent=message;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').textContent='',5000); }
+function fresh(at) {const age=Date.now()-Date.parse(at);return Number.isFinite(age)&&age>=-60000&&age<=30*60*1000;}
+function isUpcoming(m) {return m.status==='scheduled'&&Date.parse(m.kickoff)>Date.now();}
+function canPredict(m) {return isUpcoming(m)&&m.inCurrentList&&Array.isArray(m.odds)&&m.odds.length===3&&m.odds.every(x=>Number.isFinite(x)&&x>1)&&fresh(m.listObservedAt)&&health.feeds?.fixtures?.status==='ok'&&fresh(health.feeds.fixtures.lastSuccessAt);}
+function statusText(m) {return m.status==='finished'?'已确认赛果':m.status==='cancelled'?'官方取消':isUpcoming(m)?'未到开赛时间':'状态待官方确认';}
+function badge(team,index=0) {return `<span class="crest" style="--team:${index?'#416ca9':'#6c8640'}" aria-hidden="true">${esc(team.name.slice(0,2))}</span>`;}
+function filtered() {
+  const date=$('#dateFilter').value, league=$('#leagueFilter').value, status=$('#statusFilter').value, query=$('#search').value.trim().toLowerCase();
+  return data.matches.filter(m=>(!date||m.kickoff.slice(0,10)===date)&&(!league||m.league===league)&&(!query||(matchNames(m)+m.number+m.league).toLowerCase().includes(query))&&(view!=='favorites'||account.favorites.includes(m.id))&&(!status||(status==='upcoming'?isUpcoming(m):status==='finished'?m.status==='finished':!isUpcoming(m)&&m.status!=='finished'))).sort((a,b)=>Number(isUpcoming(b))-Number(isUpcoming(a))||(isUpcoming(a)?Date.parse(a.kickoff)-Date.parse(b.kickoff):Date.parse(b.kickoff)-Date.parse(a.kickoff)));
+}
+function renderHealth() {
+  const banner=$('#sourceBanner'), feeds=health.feeds||{}, complete=health.status==='ok', latest=feeds.fixtures?.lastSuccessAt;
+  const stale=!fresh(latest), missing=!data.matches.length;
+  banner.className='source-banner '+(!complete||stale?(missing?'error':'warning'):'');
+  const message=health.status==='loading'?'正在读取已发布的数据快照…':health.status==='load-error'?'无法读取网站数据文件，请稍后刷新。':health.status==='pending'?'等待首次抓取成功；当前没有真实赛事数据。':!complete?'官方数据同步未全部成功，保留上次成功快照。':stale?'数据已超过 30 分钟未更新，暂停新增积分预测。':'正在展示中国竞彩网最近一次成功采集的数据。';
+  banner.innerHTML=`${esc(message)}<small>赛程采集：${esc(timeText(latest))} · 赛果采集：${esc(timeText(feeds.results?.lastSuccessAt))}（北京时间）<br>计划间隔 10 分钟，任务可能延迟；未提供的字段显示“暂无数据”。${Object.values(feeds).filter(f=>f.status==='error').map(f=>' '+esc(f.error)).join('')}</small>`;
+  $('#topStatus').textContent=health.status==='loading'?'读取中':missing?'等待真实数据':(!complete||stale)?'数据异常 / 已过期':'官方数据快照';
+}
+function renderMetrics() {
+  $('#metricTotal').textContent=String(data.matches.length).padStart(2,'0');$('#metricFinished').textContent=String(data.matches.filter(m=>m.status==='finished').length).padStart(2,'0');$('#metricUpcoming').textContent=String(data.matches.filter(isUpcoming).length).padStart(2,'0');$('#leagueCount').textContent=`${new Set(data.matches.map(m=>m.league)).size} 个联赛`;
+  $('#allCount').textContent=data.matches.length;$('#balance').textContent=fmt(account.balance);$('#favCount').textContent=account.favorites.length;$('#metricPredictions').textContent=String(account.records.length).padStart(2,'0');$('#metricPending').textContent=`${account.records.filter(r=>r.status==='pending').length} 条待结算`;
+}
+function renderFixtures() {
+  const all=filtered(), list=view==='overview'?all.slice(0,6):all;
+  $('#fixtureCount').textContent=`${list.length} / ${all.length} 场`;
+  if (!list.some(m=>m.id===selected)) selected=list[0]?.id??null;
+  $('#detailSection').hidden=!selected||view==='records';
+  if(!list.length) {$('#fixtures').innerHTML=`<div class="empty no-data-splash"><h2>${data.matches.length?'没有符合筛选条件的比赛':'等待官方数据连接'}</h2><p>${data.matches.length?'调整日期、联赛或搜索关键词后再试。':'还没有成功采集到真实赛程。访问防护或网络异常不会被替换为模拟数据。'}</p><p class="meta">${data.matches.length?'已关注比赛也受当前日期和联赛筛选影响。':'可先体验独立演示版；真实看板将在成功同步后显示球队、赔率与赛果。'}</p><a class="primary" style="display:inline-block;margin-top:12px" href="demo.html">查看独立演示版</a></div>`;return;}
+  $('#fixtures').innerHTML=list.map(m=>`<article class="fixture ${m.id===selected?'selected':''}"><div class="fixture-top"><span>${esc(m.league)} · ${esc(m.number)}</span><button class="favorite ${account.favorites.includes(m.id)?'on':''}" data-favorite="${esc(m.id)}" aria-label="${account.favorites.includes(m.id)?'取消关注':'关注'}${esc(matchNames(m))}" aria-pressed="${account.favorites.includes(m.id)}">${icon('star')}</button></div><small>${esc(timeText(m.kickoff))} · ${statusText(m)}</small><button class="match-select" data-select="${esc(m.id)}" aria-pressed="${m.id===selected}" aria-label="查看${esc(matchNames(m))}详情"><span class="team-row">${badge(m.home)}<span>${esc(m.home.name)}</span><b>${m.score?.[0]??'—'}</b></span><span class="team-row">${badge(m.away,1)}<span>${esc(m.away.name)}</span><b>${m.score?.[1]??'—'}</b></span></button><div class="odds">${labels.map((l,i)=>`<button class="odd" data-bet="${esc(m.id)},${i}" ${canPredict(m)?'':'disabled'} aria-label="${esc(matchNames(m))}${l}积分预测"><span>${l}</span><b>${m.odds?.[i]?.toFixed(2)??'—'}</b></button>`).join('')}</div><div class="odds-update">${canPredict(m)?'官方胜平负赔率 · 可保存本地积分预测':'赔率仅供查询 · 当前不可提交预测'}</div></article>`).join('');
+}
+function renderDetail() {
+  const m=data.matches.find(m=>m.id===selected);if(!m)return;
+  $('#scoreboard').innerHTML=`<div class="scoreboard"><p class="match-caption">${esc(m.league)} · ${esc(m.number)} · ${esc(timeText(m.kickoff))}</p><div class="scoreline"><div class="hero-team">${badge(m.home)}<strong>${esc(m.home.name)}</strong><small>主队</small></div><div><div class="score">${m.score?.[0]??'—'} <span>:</span> ${m.score?.[1]??'—'}</div><div class="score-time">${statusText(m)}</div></div><div class="hero-team">${badge(m.away,1)}<strong>${esc(m.away.name)}</strong><small>客队</small></div></div><div class="pitch"><div class="center-circle"></div><div class="goal-area left"></div><div class="goal-area right"></div><div class="pitch-event"><strong>${m.status==='finished'?'常规时间赛果已发布':'暂无逐秒实况数据'}</strong><small>不按开赛时间推算比分或比赛进度</small></div></div></div>`;
+  $('#stats').innerHTML=`<div class="stat-head"><span>${esc(m.home.name)}</span><span>官方接口未提供实况统计</span><span>${esc(m.away.name)}</span></div>`+['控球率','射门','射正','角球'].map(l=>`<div class="stat"><div class="stat-values"><b>—</b><span>${l} · 暂无数据</span><b>—</b></div><div class="dualbar" aria-hidden="true"><i style="width:50%;opacity:.15"></i><i style="width:50%;opacity:.15"></i></div></div>`).join('');
+  const p=m.probability;
+  if(!Array.isArray(p)||p.length!==3) $('#prediction').innerHTML='<div class="forecast-empty">该场暂无完整的胜平负赔率，无法计算市场参考概率。</div><p class="prediction-foot">让球胜平负与普通胜平负不混用。缺失赔率不使用默认值填充。</p>';
+  else {const best=p.indexOf(Math.max(...p));$('#prediction').innerHTML=`<div class="prediction-hero"><div><small>赔率市场参考 · ${labels[best]}</small><strong>${best===1?'平局权重较高':esc((best===0?m.home:m.away).name)+'权重较高'}</strong><small>不是模型预测或真实胜率</small></div><div class="confidence" style="--progress:${p[best]}%"><b>${p[best]}<span style="font-size:12px">%</span></b><small>归一化权重</small></div></div><div class="probability" aria-hidden="true">${p.map(v=>`<i style="width:${v}%"></i>`).join('')}</div><div class="prob-labels">${p.map((v,i)=>`<span>${labels[i]}<b>${v}%</b></span>`).join('')}</div><div class="reason-list"><div class="reason">${icon('chart')}<div>计算方法<small>各结果使用 1 ÷ 赔率，再除以三项之和，归一化为 100%。</small></div></div><div class="reason">${icon('clock')}<div>赔率快照时间<small>${esc(timeText(m.listObservedAt||m.resultObservedAt))}（采集时间）</small></div></div><div class="reason">${icon('check')}<div>来源与限制<small>来源：中国竞彩网。未接入预测模型，不提供虚构比分预测。</small></div></div></div><button class="primary wide" data-bet="${esc(m.id)},${best}" ${canPredict(m)?'':'disabled'}>${canPredict(m)?'保存本地积分预测':'当前不可提交积分预测'}</button><p class="prediction-foot">赔率可能变更，不能据此承诺结果。仅供数据展示；积分没有现金价值。</p>`;}
+  renderChart(m);renderHistory(m);
+}
+function renderChart(m) {
+  const points=(m.oddsHistory||[]).filter(p=>p.odds?.length===3);
+  if(points.length<2){$('#oddsChart').innerHTML=`<div class="history-empty">${points.length?'已采集 1 个快照，至少 2 个快照后显示走势。':'尚无已采集赔率快照。'}</div><p class="meta">仅绘制实际抓取的历史值，不补造开盘前走势。</p>`;return;}
+  const shown=points.length>24?Array.from({length:24},(_,i)=>points[Math.round(i*(points.length-1)/23)]):points;
+  const low=Math.max(1,Math.floor(Math.min(...shown.flatMap(p=>p.odds))-.1)),high=Math.ceil(Math.max(...shown.flatMap(p=>p.odds))+.1), x=i=>40+i*390/(shown.length-1),y=v=>140-(v-low)/(high-low||1)*115;
+  const colors=['var(--accent)','#a0aec0','var(--blue)'];let chart='<svg class="chart" viewBox="0 0 460 180" role="img" aria-label="已采集胜平负赔率走势，详细数值见下方表格">';
+  for(let i=0;i<4;i++){const n=low+(high-low)*i/3;chart+=`<line class="chart-grid" x1="40" x2="430" y1="${y(n)}" y2="${y(n)}"/><text x="2" y="${y(n)+4}">${n.toFixed(1)}</text>`;}
+  colors.forEach((color,j)=>{chart+=`<polyline fill="none" stroke="${color}" stroke-width="2.5" ${j===1?'stroke-dasharray="5 5"':''} points="${shown.map((p,i)=>`${x(i)},${y(p.odds[j])}`).join(' ')}"/>`;shown.forEach((p,i)=>chart+=`<circle cx="${x(i)}" cy="${y(p.odds[j])}" r="3" fill="${color}"><title>${esc(timeText(p.at))} ${labels[j]} ${p.odds[j]}</title></circle>`);});
+  [0,shown.length-1].forEach(i=>chart+=`<text x="${x(i)}" y="169" text-anchor="${i?'end':'start'}">${esc(new Date(shown[i].at).toLocaleTimeString('zh-CN',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit'}))}</text>`);chart+='</svg>';
+  $('#oddsChart').innerHTML=`<div class="chart-legend"><span><i class="legend-line"></i>主胜</span><span><i class="legend-line draw"></i>平局（虚线）</span><span><i class="legend-line away"></i>客胜</span></div>${chart}<p class="meta">${esc(timeText(points[0].at))} 至 ${esc(timeText(points.at(-1).at))} · 北京时间</p><details class="chart-data"><summary>查看全部 ${points.length} 个快照</summary><div class="table-wrap"><table><thead><tr><th>采集时间</th><th>主胜</th><th>平局</th><th>客胜</th></tr></thead><tbody>${points.map(p=>`<tr><td>${esc(timeText(p.at))}</td>${p.odds.map(v=>`<td>${v.toFixed(2)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
+}
+function sameTeam(a,b){return a.id&&b.id?a.id===b.id:a.name===b.name;}
+function renderHistory(m) {
+  const previous=data.matches.filter(v=>v.status==='finished'&&v.score&&Date.parse(v.kickoff)<Date.parse(m.kickoff)).sort((a,b)=>Date.parse(b.kickoff)-Date.parse(a.kickoff));
+  const teamForm=t=>previous.filter(v=>sameTeam(v.home,t)||sameTeam(v.away,t)).slice(0,5);
+  const forms=[m.home,m.away].map(t=>{const records=teamForm(t);return `<div class="form-team"><span>${esc(t.name)}</span><div class="form-badges">${records.length?records.map(v=>{const home=sameTeam(v.home,t),a=v.score[home?0:1],b=v.score[home?1:0],r=a>b?'W':a===b?'D':'L';return `<span class="${r}" title="${esc(matchNames(v))} ${v.score.join(':')}">${{W:'胜',D:'平',L:'负'}[r]}</span>`}).join(''):'<small>暂无记录</small>'}</div></div>`}).join('');
+  const encounters=previous.filter(v=>(sameTeam(v.home,m.home)&&sameTeam(v.away,m.away))||(sameTeam(v.home,m.away)&&sameTeam(v.away,m.home))).slice(0,5);
+  $('#history').innerHTML=`<div class="forms">${forms}</div><p class="h2h-note">左侧为最新赛果，仅包含已采集的竞彩比赛；不代表完整近 5 场战绩。</p>${encounters.length?`<table><caption class="meta" style="text-align:left">已采集的双方历史交锋</caption><thead><tr><th>日期 / 主队</th><th>比分</th><th>客队</th></tr></thead><tbody>${encounters.map(v=>`<tr><td><small>${esc(v.kickoff.slice(0,10))}</small><br>${esc(v.home.name)}</td><td class="num">${v.score.join(' : ')}</td><td>${esc(v.away.name)}</td></tr>`).join('')}</tbody></table>`:'<div class="history-empty">采集范围内暂无双方历史交锋记录。</div>'}<p class="prediction-foot">保留最近 30 天记录，每次回查最近 7 天赛果。球队身份优先按来源 ID 匹配。</p>`;
+}
+function renderRecords() {
+  const canSettle=account.records.some(r=>r.status==='pending'&&data.matches.some(m=>m.id===r.matchId&&['finished','cancelled'].includes(m.status)));
+  $('#settleButton').disabled=!canSettle;
+  $('#records').innerHTML=account.records.length?[...account.records].reverse().map(r=>`<article class="record"><div><strong>${esc(r.names)}</strong><small>${esc(timeText(r.created))}</small></div><div>${labels[r.outcome]} <span class="num">@ ${r.odds.toFixed(2)}</span><small>投入 ${fmt(r.stake)} 积分</small></div><div class="record-result ${r.status==='won'?'positive':r.status==='lost'?'negative':''}"><strong>${{pending:'等待官方赛果',won:'猜中',lost:'未猜中',refunded:'比赛取消，已退还'}[r.status]}</strong><small>${r.status==='pending'?'不会自动使用模拟结果结算':'返还 '+fmt(r.payout)+' 积分'}</small></div></article>`).join(''):'<div class="empty">暂无本地预测记录。<br><small>官方数据新鲜且比赛未开赛时，可在赔率按钮中选择结果。</small></div>';
+}
+function render() {
+  const titles={overview:['看见比赛的另一面','赛事概览','焦点赛事'],matches:['让每一场比赛有据可查','全部赛事','全部赛事'],favorites:['你的主场，随时掌握','我的关注','已关注赛事'],records:['把判断，留在赛场','我的预测','']};const t=titles[view];
+  $('#pageTitle').innerHTML=t[0]+'<span style="color:var(--accent)">.</span>';$('#crumbTitle').textContent=t[1];$('#fixturesTitle').textContent=t[2];
+  document.querySelectorAll('[data-view]').forEach(b=>{b.classList.toggle('active',b.dataset.view===view);b.toggleAttribute('aria-current',b.dataset.view===view);if(b.dataset.view===view)b.setAttribute('aria-current','page');});
+  $('#fixturesSection').hidden=view==='records';$('#recordsSection').hidden=view!=='records';$('#dateControl').hidden=view==='records';renderHealth();renderMetrics();renderFixtures();renderDetail();renderRecords();
+}
+function setView(v){view=['overview','matches','favorites','records'].includes(v)?v:'overview';render();}
+function validateData(payload) {
+  if(payload?.schemaVersion!==1 || !Array.isArray(payload.matches)) return false;
+  return payload.matches.every(m=> {
+    const identity=typeof m.id==='string' && typeof m.home?.name==='string' && typeof m.away?.name==='string' && typeof m.league==='string' && Number.isFinite(Date.parse(m.kickoff));
+    const prices=!m.odds || (Array.isArray(m.odds) && m.odds.length===3 && m.odds.every(n=>Number.isFinite(n)&&n>1));
+    const score=!m.score || (Array.isArray(m.score) && m.score.length===2 && m.score.every(n=>Number.isInteger(n)&&n>=0));
+    const probability=!m.probability || (Array.isArray(m.probability) && m.probability.length===3 && m.probability.every(n=>Number.isFinite(n)&&n>=0&&n<=100));
+    return identity && prices && score && probability;
+  });
+}
+async function refresh() {
+  if(loading)return;loading=true;$('#refreshButton').disabled=true;$('#refreshButton').textContent='读取中…';
+  try {
+    const options={cache:'no-store',signal:AbortSignal.timeout(15000)};
+    const base=window.MATCHDAY_CONFIG?.dataBase||'./data/';
+    const cacheKey='?snapshot='+Math.floor(Date.now()/60000);
+    const responses=await Promise.all([fetch(base+'matches.json'+cacheKey,options),fetch(base+'sync.json'+cacheKey,options)]);
+    if(responses.some(r=>!r.ok))throw Error('Data request failed');
+    const [next,status]=await Promise.all(responses.map(r=>r.json()));
+    if(!validateData(next)||status?.schemaVersion!==1||!status.feeds)throw Error('Invalid dataset');
+    data=next;health=status;const current=$('#leagueFilter').value;$('#leagueFilter').innerHTML='<option value="">全部联赛</option>'+[...new Set(data.matches.map(m=>m.league))].sort().map(l=>`<option value="${esc(l)}">${esc(l)}</option>`).join('');$('#leagueFilter').value=current;
+  } catch {health={...health,status:'load-error'};} finally {loading=false;$('#refreshButton').disabled=false;$('#refreshButton').textContent='刷新已发布数据';render();}
+}
+function openBet(id,outcome) {
+  const m=data.matches.find(m=>m.id===id);if(!m||!canPredict(m)){toast('比赛已开赛或赔率数据已过期，暂时不能提交。');return;}
+  if(account.records.some(r=>r.matchId===id)){toast('这场比赛已经保存过预测，请查看“我的预测”。');return;}
+  selectedBet={matchId:id,outcome,odds:m.odds[outcome],snapshotAt:m.listObservedAt};$('#betMatch').textContent=matchNames(m);$('#betOutcome').textContent=labels[outcome];$('#betOdds').textContent='@ '+selectedBet.odds.toFixed(2);$('#availableBalance').textContent=`（可用 ${fmt(account.balance)}）`;$('#stake').value=100;$('#betError').textContent='';$('#stake').removeAttribute('aria-invalid');estimate();$('#betDialog').showModal();$('#stake').focus();
+}
+function estimate(){const n=Number($('#stake').value);$('#estimatedReturn').textContent=selectedBet&&Number.isFinite(n)&&n>=10?fmt(Math.round(n*selectedBet.odds*100)/100)+' 积分':'—';}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
+  if(b.dataset.view){location.hash=b.dataset.view;setView(b.dataset.view);}
+  if(b.dataset.select){selected=b.dataset.select;renderFixtures();renderDetail();if(matchMedia('(max-width:960px)').matches)$('#detailSection').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});}
+  if(b.dataset.favorite){const id=b.dataset.favorite,index=account.favorites.indexOf(id);if(index<0)account.favorites.push(id);else account.favorites.splice(index,1);const persisted=save();render();toast(persisted?(index<0?'已关注比赛':'已取消关注'):'本次已保存，但浏览器存储不可用，关闭后会丢失。');}
+  if(b.dataset.bet){const [id,outcome]=b.dataset.bet.split(',');openBet(id,Number(outcome));}
+});
+['#dateFilter','#leagueFilter','#statusFilter'].forEach(s=>$(s).addEventListener('change',render));$('#search').addEventListener('input',render);$('#clearDate').onclick=()=>{$('#dateFilter').value='';render();};$('#refreshButton').onclick=refresh;$('#walletButton').onclick=()=>{location.hash='records';setView('records');};$('#closeDialog').onclick=()=>$('#betDialog').close();$('#betDialog').addEventListener('close',()=>selectedBet=null);$('#stake').addEventListener('input',estimate);
+$('#betForm').addEventListener('submit',e=>{
+  e.preventDefault();if(!selectedBet)return;const m=data.matches.find(m=>m.id===selectedBet.matchId),stake=Number($('#stake').value);let error='';
+  if(!m||!canPredict(m))error='数据已过期或比赛已开赛，无法保存。';else if(!Number.isSafeInteger(stake)||stake<10)error='请输入至少 10 的整数积分。';else if(stake>account.balance)error='积分不足，请减少投入。';else if(account.records.some(r=>r.matchId===m.id))error='该比赛已经保存过预测。';else if(m.odds[selectedBet.outcome]!==selectedBet.odds){selectedBet.odds=m.odds[selectedBet.outcome];selectedBet.snapshotAt=m.listObservedAt;$('#betOdds').textContent='@ '+selectedBet.odds.toFixed(2);estimate();error='赔率已更新，请查看新赔率后再次确认。';}
+  if(error){$('#betError').textContent=error;$('#stake').setAttribute('aria-invalid','true');$('#stake').focus();return;}
+  account.balance=Math.round((account.balance-stake)*100)/100;account.records.push({...selectedBet,names:matchNames(m),stake,status:'pending',payout:0,created:new Date().toISOString()});const persisted=save();$('#betDialog').close();render();toast(persisted?'已保存本地预测，等待官方赛果。':'已保存到本次页面内存；浏览器存储不可用，关闭后会丢失。');
+});
+$('#settleButton').onclick=()=>{let count=0,total=0;account.records.forEach(r=>{if(r.status!=='pending')return;const m=data.matches.find(m=>m.id===r.matchId);if(!m)return;if(m.status==='cancelled'){r.status='refunded';r.payout=r.stake;}else if(m.status==='finished'&&m.score){const actual=m.score[0]>m.score[1]?0:m.score[0]===m.score[1]?1:2;r.status=actual===r.outcome?'won':'lost';r.payout=r.status==='won'?Math.round(r.stake*r.odds*100)/100:0;}else return;r.settledAt=new Date().toISOString();r.result=m.score;total+=r.payout;count++;});account.balance=Math.round((account.balance+total)*100)/100;const persisted=save();render();toast(`已结算 ${count} 条预测，返还 ${fmt(total)} 积分。${persisted?'':'浏览器存储不可用。'}`);};
+window.addEventListener('hashchange',()=>setView(location.hash.slice(1)));document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});setInterval(()=>{if(!document.hidden)refresh();},60000);setView(location.hash.slice(1));refresh();
