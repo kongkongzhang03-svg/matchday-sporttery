@@ -50,6 +50,16 @@ const path=require('node:path');
     assert.equal(await page.locator('.fixture').count(),0); // Live games are no longer offered as pregame markets.
     assert.doesNotMatch(await page.locator('body').textContent(),/中国竞彩网/);
     for(const width of [375,768,1024,1440]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`overflow at ${width}`);}
+    await page.setViewportSize({width:375,height:812});
+    await page.evaluate(()=>{const frame=document.createElement('iframe');frame.id='nl-badge-frame';frame.srcdoc='<p>Hosting badge</p>';frame.style.cssText='position:fixed;bottom:0;right:0;width:197px;height:64px;z-index:2147483645;border:0';document.body.append(frame);});
+    for(const tab of ['matches','favorites','records','overview']){
+      await page.evaluate(()=>window.scrollTo(0,document.body.scrollHeight));
+      await page.locator(`[data-view=${tab}]`).click();
+      await page.waitForFunction(tab=>location.hash==='#'+tab&&scrollY===0,tab);
+      assert.equal(await page.locator(`[data-view=${tab}]`).getAttribute('aria-current'),'page');
+      assert.equal(await page.locator('#recordsSection').isVisible(),tab==='records');
+    }
+    await page.evaluate(()=>document.querySelector('#nl-badge-frame').remove());
     await page.unroute('**/matches.json*');await page.unroute('**/sync.json*');await page.locator('#refreshButton').click();await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);
     fs.mkdirSync(path.resolve(__dirname,'../test-results'),{recursive:true});
     await page.screenshot({path:path.resolve(__dirname,'../test-results/desktop.png'),fullPage:true});

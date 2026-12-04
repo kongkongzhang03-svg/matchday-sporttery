@@ -102,7 +102,8 @@ function render() {
   document.querySelectorAll('[data-view]').forEach(b=>{b.classList.toggle('active',b.dataset.view===view);b.toggleAttribute('aria-current',b.dataset.view===view);if(b.dataset.view===view)b.setAttribute('aria-current','page');});
   $('#fixturesSection').hidden=view==='records';$('#recordsSection').hidden=view!=='records';$('#dateControl').hidden=view==='records';renderHealth();renderMetrics();renderFixtures();renderDetail();renderRecords();
 }
-function setView(v){visibleLimit=60;view=['overview','matches','favorites','records'].includes(v)?v:'overview';render();}
+function setView(v,navigating=false){visibleLimit=60;view=['overview','matches','favorites','records'].includes(v)?v:'overview';render();if(navigating){window.scrollTo({top:0,left:0,behavior:'instant'});$('#pageTitle').setAttribute('tabindex','-1');$('#pageTitle').focus({preventScroll:true});}}
+function navigate(v){if(location.hash==='#'+v)setView(v,true);else location.hash=v;}
 function validateData(payload) {
   if(payload?.schemaVersion!==1 || !Array.isArray(payload.matches)) return false;
   return payload.matches.every(m=> {
@@ -134,12 +135,12 @@ function openBet(id,outcome) {
 function estimate(){const n=Number($('#stake').value);$('#estimatedReturn').textContent=selectedBet&&Number.isFinite(n)&&n>=10?fmt(Math.round(n*selectedBet.odds*100)/100)+' 积分':'—';}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
   if(b.dataset.more){visibleLimit+=60;renderFixtures();return;}
-  if(b.dataset.view){location.hash=b.dataset.view;setView(b.dataset.view);}
+  if(b.dataset.view){navigate(b.dataset.view);return;}
   if(b.dataset.select){selected=b.dataset.select;renderFixtures();renderDetail();if(matchMedia('(max-width:960px)').matches)$('#detailSection').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});}
   if(b.dataset.favorite){const id=b.dataset.favorite,index=account.favorites.indexOf(id);if(index<0)account.favorites.push(id);else account.favorites.splice(index,1);const persisted=save();render();toast(persisted?(index<0?'已关注比赛':'已取消关注'):'本次已保存，但浏览器存储不可用，关闭后会丢失。');}
   if(b.dataset.bet){const [id,outcome]=b.dataset.bet.split(',');openBet(id,Number(outcome));}
 });
-['#dateFilter','#leagueFilter'].forEach(s=>$(s).addEventListener('change',render));$('#search').addEventListener('input',render);$('#clearDate').onclick=()=>{$('#dateFilter').value='';render();};$('#refreshButton').onclick=refresh;$('#walletButton').onclick=()=>{location.hash='records';setView('records');};$('#closeDialog').onclick=()=>$('#betDialog').close();$('#betDialog').addEventListener('close',()=>selectedBet=null);$('#stake').addEventListener('input',estimate);
+['#dateFilter','#leagueFilter'].forEach(s=>$(s).addEventListener('change',render));$('#search').addEventListener('input',render);$('#clearDate').onclick=()=>{$('#dateFilter').value='';render();};$('#refreshButton').onclick=refresh;$('#walletButton').onclick=()=>navigate('records');$('#closeDialog').onclick=()=>$('#betDialog').close();$('#betDialog').addEventListener('close',()=>selectedBet=null);$('#stake').addEventListener('input',estimate);
 $('#betForm').addEventListener('submit',e=>{
   e.preventDefault();if(!selectedBet)return;const m=data.matches.find(m=>m.id===selectedBet.matchId),stake=Number($('#stake').value);let error='';
   if(!m||!canPredict(m))error='数据已过期或比赛已开赛，无法保存。';else if(!Number.isSafeInteger(stake)||stake<10)error='请输入至少 10 的整数积分。';else if(stake>account.balance)error='积分不足，请减少投入。';else if(account.records.some(r=>r.matchId===m.id))error='该比赛已经保存过预测。';else if(m.odds[selectedBet.outcome]!==selectedBet.odds){selectedBet.odds=m.odds[selectedBet.outcome];selectedBet.snapshotAt=m.listObservedAt;$('#betOdds').textContent='@ '+selectedBet.odds.toFixed(2);estimate();error='赔率已更新，请查看新赔率后再次确认。';}
@@ -147,4 +148,4 @@ $('#betForm').addEventListener('submit',e=>{
   account.balance=Math.round((account.balance-stake)*100)/100;account.records.push({...selectedBet,names:matchNames(m),stake,status:'pending',payout:0,created:new Date().toISOString()});const persisted=save();$('#betDialog').close();render();toast(persisted?'已保存本地预测，等待确认赛果。':'已保存到本次页面内存；浏览器存储不可用，关闭后会丢失。');
 });
 $('#settleButton').onclick=()=>{let count=0,total=0;account.records.forEach(r=>{if(r.status!=='pending')return;const m=data.matches.find(m=>m.id===r.matchId);if(!m)return;if(m.status==='cancelled'){r.status='refunded';r.payout=r.stake;}else if(m.status==='finished'&&m.score){const actual=m.score[0]>m.score[1]?0:m.score[0]===m.score[1]?1:2;r.status=actual===r.outcome?'won':'lost';r.payout=r.status==='won'?Math.round(r.stake*r.odds*100)/100:0;}else return;r.settledAt=new Date().toISOString();r.result=m.score;total+=r.payout;count++;});account.balance=Math.round((account.balance+total)*100)/100;const persisted=save();render();toast(`已结算 ${count} 条预测，返还 ${fmt(total)} 积分。${persisted?'':'浏览器存储不可用。'}`);};
-window.addEventListener('hashchange',()=>setView(location.hash.slice(1)));document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});setInterval(()=>{if(!document.hidden)refresh();},60000);setView(location.hash.slice(1));refresh();
+window.addEventListener('hashchange',()=>setView(location.hash.slice(1),true));document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});setInterval(()=>{if(!document.hidden)refresh();},60000);setView(location.hash.slice(1));refresh();
