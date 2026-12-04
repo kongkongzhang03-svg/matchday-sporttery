@@ -46,6 +46,28 @@ jobs:
             git commit -m 'data: refresh Sporttery snapshot and source health'
             git push origin HEAD:main
           fi
+      - name: Summarize published source health
+        if: always() && steps.fetch.outcome != 'skipped'
+        shell: python
+        run: |
+          import json, os
+          from pathlib import Path
+          path = Path('site/data/sync.json')
+          if path.exists():
+              status = json.loads(path.read_text())
+              lines = ['## Official data sync',
+                       'Attempt (UTC): ' + str(status.get('lastAttemptAt')),
+                       'Source status: ' + str(status.get('status')),
+                       'Scheduled every 10 minutes; GitHub may delay scheduled runs.',
+                       '', '| Feed | Status | Count | Last success | Error |',
+                       '| --- | --- | --- | --- | --- |']
+              for name, feed in status.get('feeds', {}).items():
+                  cells = [name, feed.get('status'), feed.get('count'), feed.get('lastSuccessAt'), feed.get('error')]
+                  lines.append('| ' + ' | '.join(str('—' if v is None else v).replace('|', '/').replace('\n', ' ') for v in cells) + ' |')
+              lines += ['', '[Live dashboard](https://matchday-sporttery.netlify.app/)',
+                        '[Published health](https://matchday-sporttery.netlify.app/data/sync.json)']
+              with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+                  summary.write('\n'.join(lines) + '\n')
       - name: Report source fetch failure
         if: steps.fetch.outcome == 'failure'
         run: |

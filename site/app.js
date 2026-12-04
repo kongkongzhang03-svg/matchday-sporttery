@@ -28,8 +28,9 @@ function renderHealth() {
   const banner=$('#sourceBanner'), feeds=health.feeds||{}, complete=health.status==='ok', latest=feeds.fixtures?.lastSuccessAt;
   const stale=!fresh(latest), missing=!data.matches.length;
   banner.className='source-banner '+(!complete||stale?(missing?'error':'warning'):'');
-  const message=health.status==='loading'?'正在读取已发布的数据快照…':health.status==='load-error'?'无法读取网站数据文件，请稍后刷新。':health.status==='pending'?'等待首次抓取成功；当前没有真实赛事数据。':!complete?'官方数据同步未全部成功，保留上次成功快照。':stale?'数据已超过 30 分钟未更新，暂停新增积分预测。':'正在展示中国竞彩网最近一次成功采集的数据。';
-  banner.innerHTML=`${esc(message)}<small>赛程采集：${esc(timeText(latest))} · 赛果采集：${esc(timeText(feeds.results?.lastSuccessAt))}（北京时间）<br>计划间隔 10 分钟，任务可能延迟；未提供的字段显示“暂无数据”。${Object.values(feeds).filter(f=>f.status==='error').map(f=>' '+esc(f.error)).join('')}</small>`;
+  const message=health.status==='loading'?'正在读取已发布的数据快照…':health.status==='load-error'?'无法读取网站数据文件，请稍后刷新。':health.status==='pending'?'等待首次抓取成功；当前没有真实赛事数据。':!complete?(missing?'官方接口抓取失败，尚未取得真实赛事数据。':'官方数据同步未全部成功，保留上次成功快照。'):stale?'数据已超过 30 分钟未更新，暂停新增积分预测。':'正在展示中国竞彩网最近一次成功采集的数据。';
+  const delayed=health.lastAttemptAt && Date.now()-Date.parse(health.lastAttemptAt)>20*60*1000;
+  banner.innerHTML=`${esc(message)}<small>最近尝试抓取：${esc(health.lastAttemptAt?timeText(health.lastAttemptAt):'暂无记录')}${delayed?' · 已超过计划间隔，请查看任务运行记录':''}<br>赛程成功采集：${esc(timeText(latest))} · 赛果成功采集：${esc(timeText(feeds.results?.lastSuccessAt))}（北京时间）<br>计划每 10 分钟采集；本页每分钟检查新快照。任务可能延迟。${Object.values(feeds).filter(f=>f.status==='error').map(f=>' '+esc(f.error)).join('')} <a href="https://github.com/kongkongzhang03-svg/matchday-sporttery/actions/workflows/sync-data.yml" target="_blank" rel="noopener noreferrer">查看任务运行记录</a></small>`;
   $('#topStatus').textContent=health.status==='loading'?'读取中':missing?'等待真实数据':(!complete||stale)?'数据异常 / 已过期':'官方数据快照';
 }
 function renderMetrics() {
