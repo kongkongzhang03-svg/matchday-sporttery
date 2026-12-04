@@ -24,7 +24,7 @@ function filtered() {
   const date=$('#dateFilter').value, league=$('#leagueFilter').value, status=$('#statusFilter').value, query=$('#search').value.trim().toLowerCase();
   const matchesStatus=m=>!status||(status==='upcoming'?isUpcoming(m):status==='finished'?m.status==='finished':status==='live'?m.status==='live':status==='odds'?isUpcoming(m)&&!!m.odds:!isUpcoming(m)&&!['finished','live'].includes(m.status));
   const priority=m=>m.status==='live'?2:isUpcoming(m)?1:0;
-  return data.matches.filter(m=>(!date||m.kickoff.slice(0,10)===date)&&(!league||m.league===league)&&(!query||(matchNames(m)+m.number+m.league).toLowerCase().includes(query))&&(view!=='favorites'||account.favorites.includes(m.id))&&matchesStatus(m)).sort((a,b)=>priority(b)-priority(a)||(isUpcoming(a)?Date.parse(a.kickoff)-Date.parse(b.kickoff):Date.parse(b.kickoff)-Date.parse(a.kickoff)));
+  return data.matches.filter(m=>(!date||m.kickoff.slice(0,10)===date)&&(!league||m.league===league)&&(!query||[matchNames(m),m.home.nameOriginal,m.away.nameOriginal,m.home.searchAliases,m.away.searchAliases,m.number,m.league].join(' ').toLowerCase().includes(query))&&(view!=='favorites'||account.favorites.includes(m.id))&&matchesStatus(m)).sort((a,b)=>priority(b)-priority(a)||(isUpcoming(a)?Date.parse(a.kickoff)-Date.parse(b.kickoff):Date.parse(b.kickoff)-Date.parse(a.kickoff)));
 }
 function renderHealth() {
   const banner=$('#sourceBanner'), feeds=health.feeds||{}, complete=health.status==='ok', latest=feeds.fixtures?.lastSuccessAt;
@@ -83,7 +83,7 @@ function renderHistory(m) {
 function renderRecords() {
   const canSettle=account.records.some(r=>r.status==='pending'&&data.matches.some(m=>m.id===r.matchId&&['finished','cancelled'].includes(m.status)));
   $('#settleButton').disabled=!canSettle;
-  $('#records').innerHTML=account.records.length?[...account.records].reverse().map(r=>`<article class="record"><div><strong>${esc(r.names)}</strong><small>${esc(timeText(r.created))}</small></div><div>${labels[r.outcome]} <span class="num">@ ${r.odds.toFixed(2)}</span><small>投入 ${fmt(r.stake)} 积分</small></div><div class="record-result ${r.status==='won'?'positive':r.status==='lost'?'negative':''}"><strong>${{pending:'等待确认赛果',won:'猜中',lost:'未猜中',refunded:'比赛取消，已退还'}[r.status]}</strong><small>${r.status==='pending'?'不会自动使用模拟结果结算':'返还 '+fmt(r.payout)+' 积分'}</small></div></article>`).join(''):'<div class="empty">暂无本地预测记录。<br><small>数据新鲜且比赛未开赛时，可在赔率按钮中选择结果。</small></div>';
+  $('#records').innerHTML=account.records.length?[...account.records].reverse().map(r=>`<article class="record"><div><strong>${esc(window.MATCHDAY_I18N.recordNames(r.names))}</strong><small>${esc(timeText(r.created))}</small></div><div>${labels[r.outcome]} <span class="num">@ ${r.odds.toFixed(2)}</span><small>投入 ${fmt(r.stake)} 积分</small></div><div class="record-result ${r.status==='won'?'positive':r.status==='lost'?'negative':''}"><strong>${{pending:'等待确认赛果',won:'猜中',lost:'未猜中',refunded:'比赛取消，已退还'}[r.status]}</strong><small>${r.status==='pending'?'不会自动使用模拟结果结算':'返还 '+fmt(r.payout)+' 积分'}</small></div></article>`).join(''):'<div class="empty">暂无本地预测记录。<br><small>数据新鲜且比赛未开赛时，可在赔率按钮中选择结果。</small></div>';
 }
 function render() {
   const titles={overview:['看见比赛的另一面','赛事概览','焦点赛事'],matches:['让每一场比赛有据可查','全部赛事','全部赛事'],favorites:['你的主场，随时掌握','我的关注','已关注赛事'],records:['把判断，留在赛场','我的预测','']};const t=titles[view];
@@ -112,7 +112,7 @@ async function refresh() {
     if(responses.some(r=>!r.ok))throw Error('Data request failed');
     const [next,status]=await Promise.all(responses.map(r=>r.json()));
     if(!validateData(next)||status?.schemaVersion!==1||!status.feeds)throw Error('Invalid dataset');
-    data=next;health=status;const current=$('#leagueFilter').value;$('#leagueFilter').innerHTML='<option value="">全部联赛</option>'+[...new Set(data.matches.map(m=>m.league))].sort().map(l=>`<option value="${esc(l)}">${esc(l)}</option>`).join('');$('#leagueFilter').value=current;
+    data={...next,matches:next.matches.map(m=>({...m,home:window.MATCHDAY_I18N.team(m.home),away:window.MATCHDAY_I18N.team(m.away)}))};health=status;const current=$('#leagueFilter').value;$('#leagueFilter').innerHTML='<option value="">全部联赛</option>'+[...new Set(data.matches.map(m=>m.league))].sort().map(l=>`<option value="${esc(l)}">${esc(l)}</option>`).join('');$('#leagueFilter').value=current;
   } catch {health={...health,status:'load-error'};} finally {loading=false;$('#refreshButton').disabled=false;$('#refreshButton').textContent='刷新已发布数据';render();}
 }
 function openBet(id,outcome) {
