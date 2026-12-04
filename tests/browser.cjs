@@ -26,10 +26,10 @@ const path=require('node:path');
     await page.unroute('**/matches.json*');await page.unroute('**/sync.json*');
     const now=new Date().toISOString();
     const example={id:'991',number:'测试001',league:'测试联赛',home:{id:'1',name:'测试主队'},away:{id:'2',name:'测试客队'},kickoff:new Date(Date.now()+7200000).toISOString(),status:'scheduled',score:null,statistics:null,odds:[2.1,3.5,3],probability:[45.5,27.2,27.3],listObservedAt:now,inCurrentList:true,oddsHistory:[{at:now,odds:[2.1,3.5,3]}]};
-    let dataset={schemaVersion:1,matches:[example]},health={schemaVersion:1,status:'ok',feeds:{fixtures:{status:'ok',lastSuccessAt:now},results:{status:'ok',lastSuccessAt:now}}};
+    let dataset={schemaVersion:1,matches:[example,{...example,id:'no-odds',odds:null},{...example,id:'past',kickoff:new Date(Date.now()-3600000).toISOString()},{...example,id:'postponed',status:'postponed'}]},health={schemaVersion:1,status:'ok',feeds:{fixtures:{status:'ok',lastSuccessAt:now},results:{status:'ok',lastSuccessAt:now}}};
     await page.route('**/matches.json*',route=>route.fulfill({json:dataset}));
     await page.route('**/sync.json*',route=>route.fulfill({json:health}));
-    await page.locator('#refreshButton').click();await page.waitForSelector('.fixture');
+    await page.locator('#refreshButton').click();await page.waitForSelector('.fixture');assert.equal(await page.locator('.fixture').count(),1);assert.equal(await page.locator('#metricTotal').textContent(),'01');
     assert.match(await page.locator('#stats').textContent(),/暂无数据/);
     assert.match(await page.locator('#prediction').textContent(),/样本不足/);
     assert.match(await page.locator('#oddsChart').textContent(),/至少 2 个快照/);
@@ -39,8 +39,7 @@ const path=require('node:path');
     await page.locator('[data-bet="991,0"]').first().click();assert.equal(await page.locator('#betDialog').isVisible(),false);
     dataset.matches[0]={...example,status:'finished',score:[2,1],inCurrentList:false,statistics:{possession:[56.6,43.4],shots:[12,9],shotsOnTarget:[1,4],corners:[5,1]}};
     await page.locator('#refreshButton').click();await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);
-    assert.match(await page.locator('#stats').textContent(),/56.6%/);
-    assert.doesNotMatch(await page.locator('#stats').textContent(),/暂无数据/);
+    assert.equal(await page.locator('.fixture').count(),0); // Finished games remain available for settlement only.
     await page.locator('[data-view=records]').click();await page.locator('#settleButton').click();assert.equal(await page.locator('#balance').textContent(),'1,110');assert.equal(await page.locator('#settleButton').isDisabled(),true);
     await page.reload();await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);assert.equal(await page.locator('#balance').textContent(),'1,110');
     await page.locator('[data-view=overview]').click();
@@ -48,8 +47,7 @@ const path=require('node:path');
     await page.locator('#refreshButton').click();await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);assert.equal(await page.locator('[data-bet="992,0"]').first().isDisabled(),true);assert.match(await page.locator('#sourceBanner').textContent(),/超过 30 分钟/);
     dataset.matches[0]={...example,status:'live',score:[1,0],displayClock:"62'",inCurrentList:false};health.feeds.fixtures.lastSuccessAt=now;
     await page.locator('#refreshButton').click();await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);
-    assert.match(await page.locator('#scoreboard').textContent(),/进行中.*62'/);
-    assert.equal(await page.locator('[data-bet="991,0"]').first().isDisabled(),true);
+    assert.equal(await page.locator('.fixture').count(),0); // Live games are no longer offered as pregame markets.
     assert.doesNotMatch(await page.locator('body').textContent(),/中国竞彩网/);
     for(const width of [375,768,1024,1440]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`overflow at ${width}`);}
     await page.unroute('**/matches.json*');await page.unroute('**/sync.json*');await page.locator('#refreshButton').click();await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);
