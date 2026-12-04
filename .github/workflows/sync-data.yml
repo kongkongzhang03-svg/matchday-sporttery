@@ -33,6 +33,8 @@ jobs:
           python-version: '3.12'
       - name: Test normalization and failure recovery
         run: python -m unittest discover -s tests -v
+      - name: Test prediction boundaries
+        run: node tests/predictions.cjs
       - name: Fetch ESPN matches, odds and history
         id: fetch
         continue-on-error: true

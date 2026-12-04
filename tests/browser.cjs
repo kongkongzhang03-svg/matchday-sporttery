@@ -31,7 +31,7 @@ const path=require('node:path');
     await page.route('**/sync.json*',route=>route.fulfill({json:health}));
     await page.locator('#refreshButton').click();await page.waitForSelector('.fixture');
     assert.match(await page.locator('#stats').textContent(),/暂无数据/);
-    assert.match(await page.locator('#prediction').textContent(),/不是模型预测/);
+    assert.match(await page.locator('#prediction').textContent(),/样本不足/);
     assert.match(await page.locator('#oddsChart').textContent(),/至少 2 个快照/);
     await page.locator('[data-favorite="991"]').click();assert.equal(await page.locator('#favCount').textContent(),'1');
     await page.locator('[data-bet="991,0"]').first().click();await page.locator('#stake').fill('2000');await page.locator('#betForm button[type=submit]').click();assert.match(await page.locator('#betError').textContent(),/积分不足/);
