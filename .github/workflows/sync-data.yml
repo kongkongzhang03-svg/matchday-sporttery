@@ -1,4 +1,4 @@
-name: Sync Sporttery every 10 minutes
+name: Sync ESPN football every 10 minutes
 
 on:
   schedule:
@@ -21,7 +21,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     permissions:
       contents: write
     steps:
@@ -33,17 +33,17 @@ jobs:
           python-version: '3.12'
       - name: Test normalization and failure recovery
         run: python -m unittest discover -s tests -v
-      - name: Fetch official data
+      - name: Fetch ESPN matches, odds and history
         id: fetch
         continue-on-error: true
-        run: python scripts/fetch_sporttery.py
+        run: python scripts/fetch_espn.py
       - name: Save snapshot and health status
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- site/data/matches.json site/data/sync.json
           if ! git diff --cached --quiet; then
-            git commit -m 'data: refresh Sporttery snapshot and source health'
+            git commit -m 'data: refresh ESPN snapshot and source health'
             git push origin HEAD:main
           fi
       - name: Summarize published source health
@@ -55,7 +55,7 @@ jobs:
           path = Path('site/data/sync.json')
           if path.exists():
               status = json.loads(path.read_text())
-              lines = ['## Official data sync',
+              lines = ['## ESPN football data sync',
                        'Attempt (UTC): ' + str(status.get('lastAttemptAt')),
                        'Source status: ' + str(status.get('status')),
                        'Scheduled every 10 minutes; GitHub may delay scheduled runs.',
@@ -71,5 +71,5 @@ jobs:
       - name: Report source fetch failure
         if: steps.fetch.outcome == 'failure'
         run: |
-          echo 'Official fetch failed or was partial. Last good snapshot retained; failure status committed.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'ESPN fetch failed or was partial. Last good partitions retained; failure status committed.' >> "$GITHUB_STEP_SUMMARY"
           exit 1
