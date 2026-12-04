@@ -1,5 +1,7 @@
 # Frozen chronological backtest
 
+The later score-model replication and historical opening-odds sensitivity study is documented in [score-v3-README.md](score-v3-README.md). Its deployment gate failed; live v2 is retained. The original results below remain frozen and are not overwritten by the new experiment.
+
 Run `node scripts/backtest.cjs --verify` from the repository root to reproduce and compare the published artifacts exactly. The input snapshot is frozen in `backtest-input.json`; its SHA-256 is in `site/reports/backtest.json`. `test-predictions.json` contains every eligible final-test prediction, actual result, full-precision probabilities and reference scores. Frontend and backtest both call `site/predictions.js`.
 
 The chronological split uses whole UTC dates at the 20%, 55%, 75% record quantiles. Warmup supplies historical context. Model parameters are selected by lowest tuning-set log loss; temperature and draw intercept are selected independently by lowest calibration-set log loss. The final test is consulted only after both choices are frozen. Each target excludes itself and all games starting less than three hours earlier. Earlier test outcomes may inform later test forecasts (walk-forward), but cannot change parameters. Ineligible matches are omitted, with counts disclosed. Do not delete the snapshot and rerun repeatedly to select a favorable test result.

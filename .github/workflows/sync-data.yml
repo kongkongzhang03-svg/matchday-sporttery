@@ -12,6 +12,7 @@ on:
       - '.github/workflows/sync-data.yml'
       - 'site/predictions.js'
       - 'site/model-report.js'
+      - 'site/score-report.js'
       - 'research/**'
 
 permissions:
@@ -34,12 +35,17 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
       - name: Test normalization and failure recovery
         run: python -m unittest discover -s tests -v
       - name: Test prediction boundaries
         run: node tests/predictions.cjs
       - name: Reproduce frozen backtest
         run: node scripts/backtest.cjs --verify
+      - name: Reproduce frozen score and opening-odds experiment
+        run: node scripts/backtest_scores.cjs --verify
       - name: Fetch ESPN matches, odds and history
         id: fetch
         continue-on-error: true

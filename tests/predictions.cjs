@@ -25,3 +25,16 @@ assert.deepEqual(deployed.rawProbabilities,create(history,now,report.parameters)
 const calibrated=create(history,now,{...report.parameters,temperature:1.3,drawBias:.4})(match);
 assert.ok(Math.abs(calibrated.rawProbabilities.reduce((a,b)=>a+b,0)-1)<1e-12);
 assert.equal(calibrated.score.home>calibrated.score.away?0:calibrated.score.home===calibrated.score.away?1:2,calibrated.best);
+const scoreConfig={...report.parameters,goalScale:.85,rho:-.08,scoreTemperature:1.15,temperature:1.15,drawBias:.2,scoreMode:'modal',includeGrid:true};
+const scoreModel=create(history,now,scoreConfig)(match);
+assert.equal(scoreModel.grid.length,256);
+assert.ok(Math.abs(scoreModel.grid.reduce((s,v)=>s+v.p,0)-1)<1e-12);
+assert.ok(scoreModel.grid.every(v=>Number.isFinite(v.p)&&v.p>0));
+assert.equal(scoreModel.score.p,Math.max(...scoreModel.grid.map(v=>v.p)),'primary score is global mode');
+for(let i=0;i<3;i++)assert.ok(Math.abs(scoreModel.grid.filter(v=>v.outcome===i).reduce((s,v)=>s+v.p,0)-scoreModel.rawProbabilities[i])<1e-12);
+assert.deepEqual(create(leaked,now,scoreConfig)(match),scoreModel,'new score corrections retain temporal isolation');
+const symmetric=history.map((v,i)=>({...v,score:i%3?[1,1]:[2,2]}));
+const independent=create(symmetric,now,{...report.parameters,scoreMode:'modal'})(match);
+assert.equal(independent.score.home,independent.score.away);
+assert.notEqual(independent.best,1,'modal draw score can coexist with non-draw aggregate favorite');
+console.log('PASS: corrected score-grid positivity, normalization, WDL marginals, global mode and leakage.');

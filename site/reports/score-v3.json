@@ -1,0 +1,1349 @@
+{
+  "version": "score-v3-replication",
+  "inputSHA256": "cde086bba9948a833a8bc54e9fc775ae2dc1f808ea968a319be99f8deae0287c",
+  "oddsSHA256": "eb018485131ac070e0b1467eeff8623bc24758cc89ed3d462fa197fd091aaf37",
+  "retrievedAt": "2026-12-04T10:52:03.621965+00:00",
+  "parameters": {
+    "recent": 20,
+    "shrink": 1,
+    "h2hWeight": 0,
+    "marketWeight": 0,
+    "temperature": 0.85,
+    "drawBias": 0,
+    "goalScale": 1,
+    "rho": 0,
+    "scoreTemperature": 1,
+    "scoreMode": "modal"
+  },
+  "referenceParameters": {
+    "recent": 12,
+    "shrink": 1,
+    "h2hWeight": 0,
+    "marketWeight": 0,
+    "temperature": 1,
+    "drawBias": 0
+  },
+  "deploymentGatePassed": false,
+  "splits": {
+    "warmup": {
+      "total": 818,
+      "from": "2024-08-16T01:00:00+08:00",
+      "to": "2024-12-31T04:00:00+08:00"
+    },
+    "development": {
+      "total": 934,
+      "from": "2025-01-02T01:30:00+08:00",
+      "to": "2025-05-26T03:00:00+08:00"
+    },
+    "calibration": {
+      "total": 279,
+      "from": "2025-08-16T01:00:00+08:00",
+      "to": "2025-10-01T02:00:00+08:00"
+    },
+    "test": {
+      "total": 353,
+      "from": "2025-10-04T02:30:00+08:00",
+      "to": "2025-12-01T04:00:00+08:00"
+    }
+  },
+  "development": {
+    "candidateCount": 72,
+    "selected": {
+      "parameters": {
+        "recent": 20,
+        "shrink": 1,
+        "h2hWeight": 0,
+        "marketWeight": 0,
+        "temperature": 1,
+        "drawBias": 0,
+        "goalScale": 1,
+        "rho": 0,
+        "scoreTemperature": 1,
+        "scoreMode": "modal"
+      },
+      "metrics": {
+        "n": 934,
+        "correct": 481,
+        "exactHits": 116,
+        "accuracy": 0.5149892933618844,
+        "exactScore": 0.12419700214132762,
+        "top3Score": 0.33940042826552463,
+        "logLoss": 1.0079104099738696,
+        "scoreLogLoss": 2.908957854411716,
+        "brier": 0.6025557235661446,
+        "ece": 0.03883438080993325,
+        "scoreECE": 0.025551301207671084,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 140,
+            "confidence": 0.3860054571755397,
+            "hits": 62,
+            "accuracy": 0.44285714285714284
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 706,
+            "confidence": 0.47365223360632724,
+            "hits": 350,
+            "accuracy": 0.49575070821529743
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 88,
+            "confidence": 0.6396528112827243,
+            "hits": 69,
+            "accuracy": 0.7840909090909091
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 144,
+            "confidence": 0.09530175497697851,
+            "hits": 6,
+            "accuracy": 0.041666666666666664
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 790,
+            "confidence": 0.11880827517559507,
+            "hits": 110,
+            "accuracy": 0.13924050632911392
+          }
+        ]
+      }
+    }
+  },
+  "calibration": {
+    "candidateCount": 27,
+    "before": {
+      "n": 241,
+      "correct": 130,
+      "exactHits": 36,
+      "accuracy": 0.5394190871369294,
+      "exactScore": 0.14937759336099585,
+      "top3Score": 0.3651452282157676,
+      "logLoss": 1.0022327925680994,
+      "scoreLogLoss": 2.9025606830442108,
+      "brier": 0.5971626986750919,
+      "ece": 0.08013669464954903,
+      "scoreECE": 0.037088276794996954,
+      "reliability": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "n": 56,
+          "confidence": 0.3826624443048025,
+          "hits": 24,
+          "accuracy": 0.42857142857142855
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 170,
+          "confidence": 0.4689197646957132,
+          "hits": 94,
+          "accuracy": 0.5529411764705883
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "n": 15,
+          "confidence": 0.6361066473412333,
+          "hits": 12,
+          "accuracy": 0.8
+        }
+      ],
+      "scoreReliability": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "n": 28,
+          "confidence": 0.09491410149115405,
+          "hits": 2,
+          "accuracy": 0.07142857142857142
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "n": 212,
+          "confidence": 0.12234055132604385,
+          "hits": 34,
+          "accuracy": 0.16037735849056603
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "n": 1,
+          "confidence": 0.21687674696324974,
+          "hits": 0,
+          "accuracy": 0
+        }
+      ]
+    },
+    "selected": {
+      "parameters": {
+        "recent": 20,
+        "shrink": 1,
+        "h2hWeight": 0,
+        "marketWeight": 0,
+        "temperature": 0.85,
+        "drawBias": 0,
+        "goalScale": 1,
+        "rho": 0,
+        "scoreTemperature": 1,
+        "scoreMode": "modal"
+      },
+      "metrics": {
+        "n": 241,
+        "correct": 130,
+        "exactHits": 34,
+        "accuracy": 0.5394190871369294,
+        "exactScore": 0.14107883817427386,
+        "top3Score": 0.37344398340248963,
+        "logLoss": 0.9954227377507764,
+        "scoreLogLoss": 2.895750628226887,
+        "brier": 0.591870292912566,
+        "ece": 0.05797757356619471,
+        "scoreECE": 0.04033235227113157,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 41,
+            "confidence": 0.38527901821056243,
+            "hits": 16,
+            "accuracy": 0.3902439024390244
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 171,
+            "confidence": 0.47539028666952077,
+            "hits": 93,
+            "accuracy": 0.543859649122807
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 29,
+            "confidence": 0.6530767587388265,
+            "hits": 21,
+            "accuracy": 0.7241379310344828
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 28,
+            "confidence": 0.09560245410939716,
+            "hits": 1,
+            "accuracy": 0.03571428571428571
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 211,
+            "confidence": 0.12033480311347497,
+            "hits": 33,
+            "accuracy": 0.15639810426540285
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 2,
+            "confidence": 0.21693581961140318,
+            "hits": 0,
+            "accuracy": 0
+          }
+        ]
+      }
+    }
+  },
+  "test": {
+    "baseline": {
+      "n": 353,
+      "correct": 185,
+      "exactHits": 31,
+      "accuracy": 0.5240793201133145,
+      "exactScore": 0.08781869688385269,
+      "top3Score": 0.26628895184135976,
+      "logLoss": 1.0074664364225294,
+      "scoreLogLoss": 2.915336157741256,
+      "brier": 0.6021584511571968,
+      "ece": 0.05448298681080049,
+      "scoreECE": 0.02033667992554431,
+      "reliability": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "n": 61,
+          "confidence": 0.3821569599502164,
+          "hits": 25,
+          "accuracy": 0.4098360655737705
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 261,
+          "confidence": 0.46830621690736185,
+          "hits": 137,
+          "accuracy": 0.524904214559387
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "n": 30,
+          "confidence": 0.6473283916752077,
+          "hits": 22,
+          "accuracy": 0.7333333333333333
+        },
+        {
+          "lower": 0.8,
+          "upper": 1,
+          "n": 1,
+          "confidence": 0.8081567357465409,
+          "hits": 1,
+          "accuracy": 1
+        }
+      ],
+      "scoreReliability": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "n": 173,
+          "confidence": 0.09187553548343876,
+          "hits": 12,
+          "accuracy": 0.06936416184971098
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "n": 179,
+          "confidence": 0.1233446882403368,
+          "hits": 19,
+          "accuracy": 0.10614525139664804
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "n": 1,
+          "confidence": 0.2056811800619485,
+          "hits": 0,
+          "accuracy": 0
+        }
+      ]
+    },
+    "uncalibrated": {
+      "n": 353,
+      "correct": 190,
+      "exactHits": 34,
+      "accuracy": 0.5382436260623229,
+      "exactScore": 0.09631728045325778,
+      "top3Score": 0.29461756373937675,
+      "logLoss": 1.01063129689385,
+      "scoreLogLoss": 2.908464181169132,
+      "brier": 0.6040588819967124,
+      "ece": 0.07790157556283084,
+      "scoreECE": 0.023361979628364168,
+      "reliability": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "n": 75,
+          "confidence": 0.3820606667825002,
+          "hits": 34,
+          "accuracy": 0.4533333333333333
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 258,
+          "confidence": 0.4692357593667432,
+          "hits": 141,
+          "accuracy": 0.5465116279069767
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "n": 20,
+          "confidence": 0.6391683950506721,
+          "hits": 15,
+          "accuracy": 0.75
+        }
+      ],
+      "scoreReliability": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "n": 32,
+          "confidence": 0.09540375998498662,
+          "hits": 2,
+          "accuracy": 0.0625
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "n": 321,
+          "confidence": 0.1220992476301962,
+          "hits": 32,
+          "accuracy": 0.09968847352024922
+        }
+      ]
+    },
+    "candidate": {
+      "n": 353,
+      "correct": 190,
+      "exactHits": 31,
+      "accuracy": 0.5382436260623229,
+      "exactScore": 0.08781869688385269,
+      "top3Score": 0.29461756373937675,
+      "logLoss": 1.0051762107595668,
+      "scoreLogLoss": 2.9030090950348493,
+      "brier": 0.6000097016010439,
+      "ece": 0.05547038116442258,
+      "scoreECE": 0.03727726694231362,
+      "reliability": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "n": 55,
+          "confidence": 0.38462139678307494,
+          "hits": 26,
+          "accuracy": 0.4727272727272727
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 262,
+          "confidence": 0.47927508727878004,
+          "hits": 138,
+          "accuracy": 0.5267175572519084
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "n": 36,
+          "confidence": 0.6581862710791482,
+          "hits": 26,
+          "accuracy": 0.7222222222222222
+        }
+      ],
+      "scoreReliability": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "n": 51,
+          "confidence": 0.09601206206720313,
+          "hits": 6,
+          "accuracy": 0.11764705882352941
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "n": 301,
+          "confidence": 0.12240565128592024,
+          "hits": 25,
+          "accuracy": 0.08305647840531562
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "n": 1,
+          "confidence": 0.2113893590020795,
+          "hits": 0,
+          "accuracy": 0
+        }
+      ]
+    }
+  },
+  "pairedDateBootstrap95": {
+    "exactScore": [
+      -0.02926829268292683,
+      0.02830188679245283
+    ],
+    "scoreLogLoss": [
+      -0.02754954121043297,
+      0.0016275588782632066
+    ],
+    "logLoss": [
+      -0.011684672383282284,
+      0.0058488730929626975
+    ]
+  },
+  "byLeague": {
+    "德甲": {
+      "baseline": {
+        "n": 63,
+        "correct": 35,
+        "exactHits": 6,
+        "accuracy": 0.5555555555555556,
+        "exactScore": 0.09523809523809523,
+        "top3Score": 0.2698412698412698,
+        "logLoss": 0.9845768166250631,
+        "scoreLogLoss": 3.1555250269115716,
+        "brier": 0.5853707490561555,
+        "ece": 0.06436399684431116,
+        "scoreECE": 0.007413892915443393,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 5,
+            "confidence": 0.3961790314033071,
+            "hits": 2,
+            "accuracy": 0.4
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 50,
+            "confidence": 0.4695340373085585,
+            "hits": 27,
+            "accuracy": 0.54
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 7,
+            "confidence": 0.6684734915167708,
+            "hits": 5,
+            "accuracy": 0.7142857142857143
+          },
+          {
+            "lower": 0.8,
+            "upper": 1,
+            "n": 1,
+            "confidence": 0.8081567357465409,
+            "hits": 1,
+            "accuracy": 1
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 57,
+            "confidence": 0.08997636059185865,
+            "hits": 5,
+            "accuracy": 0.08771929824561403
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 6,
+            "confidence": 0.11026288334383492,
+            "hits": 1,
+            "accuracy": 0.16666666666666666
+          }
+        ]
+      },
+      "candidate": {
+        "n": 63,
+        "correct": 39,
+        "exactHits": 6,
+        "accuracy": 0.6190476190476191,
+        "exactScore": 0.09523809523809523,
+        "top3Score": 0.30158730158730157,
+        "logLoss": 0.9756710556684836,
+        "scoreLogLoss": 3.1244156646619974,
+        "brier": 0.5768043406128801,
+        "ece": 0.1365591282686418,
+        "scoreECE": 0.0913446976764577,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 7,
+            "confidence": 0.39031024674013853,
+            "hits": 5,
+            "accuracy": 0.7142857142857143
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 48,
+            "confidence": 0.4788586533105747,
+            "hits": 29,
+            "accuracy": 0.6041666666666666
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 8,
+            "confidence": 0.6650765208766237,
+            "hits": 5,
+            "accuracy": 0.625
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 25,
+            "confidence": 0.09537292856300389,
+            "hits": 5,
+            "accuracy": 0.2
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 38,
+            "confidence": 0.10892208336031399,
+            "hits": 1,
+            "accuracy": 0.02631578947368421
+          }
+        ]
+      }
+    },
+    "意甲": {
+      "baseline": {
+        "n": 79,
+        "correct": 34,
+        "exactHits": 5,
+        "accuracy": 0.43037974683544306,
+        "exactScore": 0.06329113924050633,
+        "top3Score": 0.27848101265822783,
+        "logLoss": 1.0557285034385013,
+        "scoreLogLoss": 2.7628473424389774,
+        "brier": 0.6376786947380559,
+        "ece": 0.041328349477313044,
+        "scoreECE": 0.06405472018282554,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 26,
+            "confidence": 0.37815737838053565,
+            "hits": 8,
+            "accuracy": 0.3076923076923077
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 51,
+            "confidence": 0.46651270823552826,
+            "hits": 25,
+            "accuracy": 0.49019607843137253
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 2,
+            "confidence": 0.6124979454128734,
+            "hits": 1,
+            "accuracy": 0.5
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 8,
+            "confidence": 0.09666746483772633,
+            "hits": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 70,
+            "confidence": 0.1297328856525637,
+            "hits": 5,
+            "accuracy": 0.07142857142857142
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 1,
+            "confidence": 0.2056811800619485,
+            "hits": 0,
+            "accuracy": 0
+          }
+        ]
+      },
+      "candidate": {
+        "n": 79,
+        "correct": 38,
+        "exactHits": 6,
+        "accuracy": 0.4810126582278481,
+        "exactScore": 0.0759493670886076,
+        "top3Score": 0.3037974683544304,
+        "logLoss": 1.0439702522357746,
+        "scoreLogLoss": 2.729833580826441,
+        "brier": 0.6290444151567701,
+        "ece": 0.038737333029582585,
+        "scoreECE": 0.06401908179676041,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 18,
+            "confidence": 0.3789231718969383,
+            "hits": 7,
+            "accuracy": 0.3888888888888889
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 60,
+            "confidence": 0.47916748386557234,
+            "hits": 31,
+            "accuracy": 0.5166666666666667
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 1,
+            "confidence": 0.630915435416251,
+            "hits": 0,
+            "accuracy": 0
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 78,
+            "confidence": 0.13905279619156402,
+            "hits": 6,
+            "accuracy": 0.07692307692307693
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 1,
+            "confidence": 0.2113893590020795,
+            "hits": 0,
+            "accuracy": 0
+          }
+        ]
+      }
+    },
+    "法甲": {
+      "baseline": {
+        "n": 72,
+        "correct": 38,
+        "exactHits": 5,
+        "accuracy": 0.5277777777777778,
+        "exactScore": 0.06944444444444445,
+        "top3Score": 0.2222222222222222,
+        "logLoss": 1.0386819695104528,
+        "scoreLogLoss": 3.069891394606756,
+        "brier": 0.6222221923657466,
+        "ece": 0.062042068329722116,
+        "scoreECE": 0.028109630583753008,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 9,
+            "confidence": 0.3820242955814732,
+            "hits": 4,
+            "accuracy": 0.4444444444444444
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 54,
+            "confidence": 0.47919821875308116,
+            "hits": 29,
+            "accuracy": 0.5370370370370371
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 9,
+            "confidence": 0.6424390436266257,
+            "hits": 5,
+            "accuracy": 0.5555555555555556
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 55,
+            "confidence": 0.09236813547846966,
+            "hits": 4,
+            "accuracy": 0.07272727272727272
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 17,
+            "confidence": 0.11433211474790503,
+            "hits": 1,
+            "accuracy": 0.058823529411764705
+          }
+        ]
+      },
+      "candidate": {
+        "n": 72,
+        "correct": 36,
+        "exactHits": 5,
+        "accuracy": 0.5,
+        "exactScore": 0.06944444444444445,
+        "top3Score": 0.20833333333333334,
+        "logLoss": 1.0624119429255847,
+        "scoreLogLoss": 3.0861347843834883,
+        "brier": 0.6387587265949147,
+        "ece": 0.04826455778613724,
+        "scoreECE": 0.0370028060329423,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 4,
+            "confidence": 0.39386543244465927,
+            "hits": 3,
+            "accuracy": 0.75
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 54,
+            "confidence": 0.48023716072207445,
+            "hits": 24,
+            "accuracy": 0.4444444444444444
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 14,
+            "confidence": 0.6512645150991784,
+            "hits": 9,
+            "accuracy": 0.6428571428571429
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 20,
+            "confidence": 0.09660372633762548,
+            "hits": 1,
+            "accuracy": 0.05
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 52,
+            "confidence": 0.11023322130037184,
+            "hits": 4,
+            "accuracy": 0.07692307692307693
+          }
+        ]
+      }
+    },
+    "英超": {
+      "baseline": {
+        "n": 70,
+        "correct": 41,
+        "exactHits": 5,
+        "accuracy": 0.5857142857142857,
+        "exactScore": 0.07142857142857142,
+        "top3Score": 0.2,
+        "logLoss": 0.9612956120655998,
+        "scoreLogLoss": 2.8901404625837968,
+        "brier": 0.5692140735863804,
+        "ece": 0.15515112407040346,
+        "scoreECE": 0.03656315019637903,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 8,
+            "confidence": 0.38085880004134315,
+            "hits": 2,
+            "accuracy": 0.25
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 59,
+            "confidence": 0.46224109184989953,
+            "hits": 36,
+            "accuracy": 0.6101694915254238
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 3,
+            "confidence": 0.6380224320861445,
+            "hits": 3,
+            "accuracy": 1
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 30,
+            "confidence": 0.09273977835333233,
+            "hits": 2,
+            "accuracy": 0.06666666666666667
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 40,
+            "confidence": 0.11943067907866405,
+            "hits": 3,
+            "accuracy": 0.075
+          }
+        ]
+      },
+      "candidate": {
+        "n": 70,
+        "correct": 42,
+        "exactHits": 5,
+        "accuracy": 0.6,
+        "exactScore": 0.07142857142857142,
+        "top3Score": 0.2571428571428571,
+        "logLoss": 0.9443113953469007,
+        "scoreLogLoss": 2.8742308274022608,
+        "brier": 0.5581823154207838,
+        "ece": 0.1334151406367646,
+        "scoreECE": 0.0454998015615527,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 12,
+            "confidence": 0.38710771930722393,
+            "hits": 5,
+            "accuracy": 0.4166666666666667
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 55,
+            "confidence": 0.4742223135612279,
+            "hits": 34,
+            "accuracy": 0.6181818181818182
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 3,
+            "confidence": 0.6444734259574186,
+            "hits": 3,
+            "accuracy": 1
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 4,
+            "confidence": 0.09736852496308519,
+            "hits": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 66,
+            "confidence": 0.1181138183250962,
+            "hits": 5,
+            "accuracy": 0.07575757575757576
+          }
+        ]
+      }
+    },
+    "西甲": {
+      "baseline": {
+        "n": 69,
+        "correct": 37,
+        "exactHits": 10,
+        "accuracy": 0.5362318840579711,
+        "exactScore": 0.14492753623188406,
+        "top3Score": 0.36231884057971014,
+        "logLoss": 0.9873763215766339,
+        "scoreLogLoss": 2.7349077411884393,
+        "brier": 0.5893040026415363,
+        "ece": 0.11561048064010718,
+        "scoreECE": 0.06543605476615212,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 13,
+            "confidence": 0.38565373088374905,
+            "hits": 9,
+            "accuracy": 0.6923076923076923
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 47,
+            "confidence": 0.4640456254376841,
+            "hits": 20,
+            "accuracy": 0.425531914893617
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 9,
+            "confidence": 0.6466136366572243,
+            "hits": 8,
+            "accuracy": 0.8888888888888888
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 23,
+            "confidence": 0.09261019844701525,
+            "hits": 1,
+            "accuracy": 0.043478260869565216
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 46,
+            "confidence": 0.12206406055254031,
+            "hits": 9,
+            "accuracy": 0.1956521739130435
+          }
+        ]
+      },
+      "candidate": {
+        "n": 69,
+        "correct": 35,
+        "exactHits": 9,
+        "accuracy": 0.5072463768115942,
+        "exactScore": 0.13043478260869565,
+        "top3Score": 0.4057971014492754,
+        "logLoss": 0.989722005789293,
+        "scoreLogLoss": 2.737236353544024,
+        "brier": 0.5899543770272955,
+        "ece": 0.06879835136089396,
+        "scoreECE": 0.012455638773841123,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 14,
+            "confidence": 0.38433097430556706,
+            "hits": 6,
+            "accuracy": 0.42857142857142855
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 45,
+            "confidence": 0.4848838789186435,
+            "hits": 20,
+            "accuracy": 0.4444444444444444
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 10,
+            "confidence": 0.6692054667159336,
+            "hits": 9,
+            "accuracy": 0.9
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 2,
+            "confidence": 0.09537166237370512,
+            "hits": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 67,
+            "confidence": 0.12434782461719959,
+            "hits": 9,
+            "accuracy": 0.13432835820895522
+          }
+        ]
+      }
+    }
+  },
+  "openingOdds": {
+    "scoreMetricsExploratory": true,
+    "scoreConstruction": "Mixed WDL marginals with statistical conditional score probabilities; not market-only score prices.",
+    "source": "ESPN / provider-labelled opening moneyline",
+    "timingVerified": false,
+    "requested": 322,
+    "available": 322,
+    "providers": [
+      "ESPN BET"
+    ],
+    "selectedWeight": 0.75,
+    "development": [
+      {
+        "weight": 0.75,
+        "logLoss": 0.9563592274686338,
+        "n": 192
+      },
+      {
+        "weight": 1,
+        "logLoss": 0.9572151493810718,
+        "n": 192
+      },
+      {
+        "weight": 0.5,
+        "logLoss": 0.9586370801400489,
+        "n": 192
+      },
+      {
+        "weight": 0.25,
+        "logLoss": 0.963848772739869,
+        "n": 192
+      },
+      {
+        "weight": 0,
+        "logLoss": 0.9719520152566236,
+        "n": 192
+      }
+    ],
+    "calibration": {
+      "n": 52,
+      "correct": 23,
+      "exactHits": 7,
+      "accuracy": 0.4423076923076923,
+      "exactScore": 0.1346153846153846,
+      "top3Score": 0.34615384615384615,
+      "logLoss": 1.0337864570306352,
+      "scoreLogLoss": 2.874154668737025,
+      "brier": 0.620106401169018,
+      "ece": 0.10572494303485677,
+      "scoreECE": 0.014964917796325708,
+      "reliability": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "n": 11,
+          "confidence": 0.37832235115258117,
+          "hits": 2,
+          "accuracy": 0.18181818181818182
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 36,
+          "confidence": 0.48874144961620414,
+          "hits": 16,
+          "accuracy": 0.4444444444444444
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "n": 5,
+          "confidence": 0.6517082022098382,
+          "hits": 5,
+          "accuracy": 1
+        }
+      ],
+      "scoreReliability": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "n": 1,
+          "confidence": 0.09810505608165637,
+          "hits": 0,
+          "accuracy": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "n": 51,
+          "confidence": 0.12392018295436706,
+          "hits": 7,
+          "accuracy": 0.13725490196078433
+        }
+      ]
+    },
+    "test": {
+      "model": {
+        "n": 70,
+        "correct": 42,
+        "exactHits": 5,
+        "accuracy": 0.6,
+        "exactScore": 0.07142857142857142,
+        "top3Score": 0.2571428571428571,
+        "logLoss": 0.9443113953469007,
+        "scoreLogLoss": 2.8742308274022608,
+        "brier": 0.5581823154207838,
+        "ece": 0.1334151406367646,
+        "scoreECE": 0.045499801561552713,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 12,
+            "confidence": 0.38710771930722393,
+            "hits": 5,
+            "accuracy": 0.4166666666666667
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 55,
+            "confidence": 0.4742223135612279,
+            "hits": 34,
+            "accuracy": 0.6181818181818182
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 3,
+            "confidence": 0.6444734259574186,
+            "hits": 3,
+            "accuracy": 1
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0,
+            "upper": 0.1,
+            "n": 4,
+            "confidence": 0.09736852496308519,
+            "hits": 0,
+            "accuracy": 0
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 66,
+            "confidence": 0.11811381832509621,
+            "hits": 5,
+            "accuracy": 0.07575757575757576
+          }
+        ]
+      },
+      "mixed": {
+        "n": 70,
+        "correct": 43,
+        "exactHits": 8,
+        "accuracy": 0.6142857142857143,
+        "exactScore": 0.11428571428571428,
+        "top3Score": 0.2571428571428571,
+        "logLoss": 0.92043494334429,
+        "scoreLogLoss": 2.8503543753996494,
+        "brier": 0.5382795460752081,
+        "ece": 0.12180882708585475,
+        "scoreECE": 0.014663327516962518,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 11,
+            "confidence": 0.38229124026852174,
+            "hits": 4,
+            "accuracy": 0.36363636363636365
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 49,
+            "confidence": 0.491237426191326,
+            "hits": 32,
+            "accuracy": 0.6530612244897959
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 10,
+            "confidence": 0.660795186356893,
+            "hits": 7,
+            "accuracy": 0.7
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 70,
+            "confidence": 0.1289490418026768,
+            "hits": 8,
+            "accuracy": 0.11428571428571428
+          }
+        ]
+      },
+      "market": {
+        "n": 70,
+        "correct": 42,
+        "exactHits": 8,
+        "accuracy": 0.6,
+        "exactScore": 0.11428571428571428,
+        "top3Score": 0.2714285714285714,
+        "logLoss": 0.9222232232405659,
+        "scoreLogLoss": 2.852142655295926,
+        "brier": 0.5375388972680089,
+        "ece": 0.14094955574873683,
+        "scoreECE": 0.020086774511779135,
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 13,
+            "confidence": 0.37576114024090723,
+            "hits": 3,
+            "accuracy": 0.23076923076923078
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 41,
+            "confidence": 0.4968377213279227,
+            "hits": 28,
+            "accuracy": 0.6829268292682927
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 16,
+            "confidence": 0.6655049591422117,
+            "hits": 11,
+            "accuracy": 0.6875
+          }
+        ],
+        "scoreReliability": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 69,
+            "confidence": 0.13334971595894568,
+            "hits": 8,
+            "accuracy": 0.11594202898550725
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 1,
+            "confidence": 0.20494381465728764,
+            "hits": 0,
+            "accuracy": 0
+          }
+        ]
+      }
+    },
+    "deployedWeight": 0
+  },
+  "limitations": [
+    "New historical replication, not prospective: the v2 reference was previously selected on later calendar data.",
+    "One retrospective test; deployment gate is not statistical significance. Date-cluster bootstrap intervals are descriptive.",
+    "Historical results may have corrections. Completion uses a three-hour heuristic.",
+    "ESPN opening fields have no independently verified quote time; this sensitivity cohort is not a time-verified pregame benchmark.",
+    "DraftKings prices are not Chinese Sporttery fixed bonuses. Market mixing remains disabled.",
+    "The 0–15 goal grid is normalized; higher scores use a tiny floor for evaluation."
+  ]
+}

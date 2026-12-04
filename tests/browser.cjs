@@ -48,7 +48,13 @@ const path=require('node:path');
     dataset.matches[0]={...example,status:'live',score:[1,0],displayClock:"62'",inCurrentList:false};health.feeds.fixtures.lastSuccessAt=now;
     await page.locator('#refreshButton').click();await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);
     assert.equal(await page.locator('.fixture').count(),0); // Live games are no longer offered as pregame markets.
-    assert.doesNotMatch(await page.locator('body').textContent(),/中国竞彩网/);
+    assert.match(await page.locator('#sourceBanner').textContent(),/ESPN/);
+    assert.match(await page.locator('.score-research').textContent(),/线上继续使用 v2/);
+    assert.match(await page.locator('.score-research').textContent(),/31\/353/);
+    await page.locator('.score-research summary').click();
+    assert.match(await page.locator('.score-research').textContent(),/没有独立的报价时间/);
+    assert.match(await page.locator('.score-research').textContent(),/不是|不能代表中国竞彩赔率/);
+    assert.ok(await page.locator('.score-research [tabindex="0"]').count()>=2);
     for(const width of [375,768,1024,1440]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`overflow at ${width}`);}
     await page.setViewportSize({width:375,height:812});
     await page.evaluate(()=>{const frame=document.createElement('iframe');frame.id='nl-badge-frame';frame.srcdoc='<p>Hosting badge</p>';frame.style.cssText='position:fixed;bottom:0;right:0;width:197px;height:64px;z-index:2147483645;border:0';document.body.append(frame);});
