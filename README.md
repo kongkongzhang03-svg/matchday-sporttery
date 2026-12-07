@@ -1,6 +1,6 @@
 # MATCHDAY · 足球数据看板
 
-网站：https://matchday-sporttery.netlify.app/
+网站：https://kongkongzhang03-svg.github.io/matchday-sporttery/
 
 独立仓库：`kongkongzhang03-svg/matchday-sporttery`。保留原仓库与站点地址，当前数据源已切换至 **ESPN**，不再标注为中国竞彩网数据。
 
@@ -25,7 +25,11 @@ GitHub Actions 工作流 `.github/workflows/sync-data.yml` 每小时第 7、17�
 
 成功数据在 `site/data/matches.json`，源状态在 `site/data/sync.json`。异常不会清空最近成功的分区；测试通过、快照提交成功和源抓取成功分开报告，抓取不完整时工作流仍会显示失败。
 
-Netlify 发布目录为 `site/`。`site/_redirects` 将两个 `/data/*.json` 固定路径代理到本仓库 `main/site/data/`，覆盖部署时的旧文件。看板每分钟检查新快照，隐藏标签页暂停；数据提交无需整站重部署。GitHub/CDN 缓存和调度会影响最终到达时间。本站无需访客登录。
+GitHub Pages 使用 Actions 发布 `site/`，网站和三份数据文件 `matches.json`、`sync.json`、`outcome-monitor.json` 使用同一份已提交快照。现有定时工作流完成抓取、预测留档、评分和提交后，直接运行 Pages 发布任务；不依赖机器人提交再次触发工作流。发布任务固定到已保存的提交 SHA，避免拿到未提交的记录。抓取失败但成功保存状态时，仍发布错误状态和上次有效数据；验证或推送失败时不发布。
+
+页面使用相对路径，支持 `/matchday-sporttery/` 项目子路径，每分钟检查新快照，隐藏标签页暂停。GitHub 调度、Pages 部署和 CDN 缓存会影响最终到达时间，不能承诺严格每 10 分钟准点更新。本站无需访客登录。旧 Netlify 站点保留既有版本，后续网站更新以 GitHub Pages 为准；Pages 不依赖 `_redirects` / `_headers` 文件。
+
+赛前预测和赛后评分继续保存在同一仓库的 `research/outcome-shadow-ledger.json`，模型版本和既有预测校验值保持不变。完整研究档案留在仓库；Pages 只发布 `site/`，不将工作区工具或凭据打包。个人积分和关注仍使用浏览器本地存储，旧域名的个人记录不会自动跨域迁移。
 
 `site/index.html` 为真实数据入口；`site/demo.html` 是明确标注虚构数据的独立演示版，不会作为真实数据自动后备。
 

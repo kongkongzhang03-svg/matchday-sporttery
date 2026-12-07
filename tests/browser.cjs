@@ -6,8 +6,14 @@ const path=require('node:path');
 
 (async()=>{
   const root=path.resolve(__dirname,'../site');
+  const prefix=process.env.TEST_BASE_PATH||'';
   const server=http.createServer((req,res)=>{
-    const relative=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
+    let relative=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
+    if(prefix){
+      if(relative===prefix){res.writeHead(301,{Location:prefix+'/'});res.end();return;}
+      if(!relative.startsWith(prefix+'/')){res.writeHead(404);res.end();return;}
+      relative=relative.slice(prefix.length);
+    }
     const file=path.resolve(root,'.'+(relative==='/'?'/index.html':relative));
     if(!file.startsWith(root+path.sep)){res.writeHead(403);res.end();return;}
     fs.readFile(file,(error,body)=>{if(error){res.writeHead(404);res.end();return;}res.setHeader('Content-Type',file.endsWith('.js')?'text/javascript':file.endsWith('.css')?'text/css':file.endsWith('.json')?'application/json':'text/html');res.end(body);});
@@ -17,7 +23,7 @@ const path=require('node:path');
   try{
     const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
-    const url=`http://127.0.0.1:${server.address().port}`;
+    const url=`http://127.0.0.1:${server.address().port}${prefix}`;
     await page.route('**/matches.json*',route=>route.fulfill({json:{schemaVersion:1,matches:[]}}));
     await page.route('**/sync.json*',route=>route.fulfill({json:{schemaVersion:1,status:'pending',feeds:{}}}));
     await page.goto(url);await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);

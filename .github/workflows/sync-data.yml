@@ -10,10 +10,8 @@ on:
       - 'scripts/**'
       - 'tests/**'
       - '.github/workflows/sync-data.yml'
-      - 'site/predictions.js'
-      - 'site/model-report.js'
-      - 'site/score-report.js'
-      - 'site/outcome-report.js'
+      - 'site/**'
+      - '!site/data/**'
       - 'research/**'
 
 permissions:
@@ -27,6 +25,9 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    outputs:
+      published: ${{ steps.save.outputs.published }}
+      commit: ${{ steps.save.outputs.commit }}
     permissions:
       contents: write
     steps:
@@ -61,6 +62,7 @@ jobs:
         if: steps.fetch.outcome == 'success'
         run: node scripts/monitor_outcomes.cjs
       - name: Save snapshot and health status
+        id: save
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -72,6 +74,8 @@ jobs:
             git commit -m 'data: refresh ESPN snapshot and source health'
             git push origin HEAD:main
           fi
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "published=true" >> "$GITHUB_OUTPUT"
       - name: Summarize published source health
         if: always() && steps.fetch.outcome != 'skipped'
         shell: python
@@ -90,8 +94,8 @@ jobs:
               for name, feed in status.get('feeds', {}).items():
                   cells = [name, feed.get('status'), feed.get('count'), feed.get('lastSuccessAt'), feed.get('error')]
                   lines.append('| ' + ' | '.join(str('—' if v is None else v).replace('|', '/').replace('\n', ' ') for v in cells) + ' |')
-              lines += ['', '[Live dashboard](https://matchday-sporttery.netlify.app/)',
-                        '[Published health](https://matchday-sporttery.netlify.app/data/sync.json)']
+              lines += ['', '[Live dashboard](https://kongkongzhang03-svg.github.io/matchday-sporttery/)',
+                        '[Published health](https://kongkongzhang03-svg.github.io/matchday-sporttery/data/sync.json)']
               with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
                   summary.write('\n'.join(lines) + '\n')
       - name: Report source fetch failure
@@ -104,3 +108,34 @@ jobs:
         run: |
           echo 'Shadow prediction recording failed. Source snapshots are published independently; previous monitoring artifacts retained.' >> "$GITHUB_STEP_SUMMARY"
           exit 1
+
+  deploy:
+    name: Publish dashboard to GitHub Pages
+    needs: refresh
+    # Publish the saved health report even if a source/monitor failed after saving.
+    # A failed validation or failed push never exposes an unpublished snapshot.
+    if: always() && needs.refresh.outputs.published == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout the exact published data commit
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.refresh.outputs.commit }}
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload dashboard and current data
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+          retention-days: 1
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
