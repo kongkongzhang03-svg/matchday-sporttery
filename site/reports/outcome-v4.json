@@ -1,0 +1,2514 @@
+{
+  "version": "outcome-v4",
+  "primaryTask": "home/draw/away",
+  "modelId": "outcome-v4-1b71cf7c73ef",
+  "productionStatus": "retained-v2",
+  "parameters": {
+    "recent": 8,
+    "shrink": 1,
+    "h2hWeight": 0,
+    "marketWeight": 1,
+    "temperature": 0.9,
+    "drawBias": -0.15
+  },
+  "referenceParameters": {
+    "recent": 12,
+    "shrink": 1,
+    "h2hWeight": 0,
+    "marketWeight": 0,
+    "temperature": 1,
+    "drawBias": 0
+  },
+  "trainingHashes": {
+    "history": "cde086bba9948a833a8bc54e9fc775ae2dc1f808ea968a319be99f8deae0287c",
+    "openingOdds": "eb018485131ac070e0b1467eeff8623bc24758cc89ed3d462fa197fd091aaf37"
+  },
+  "replaySHA256": "b312e2d6ea5965de04c7921c97a6c270ac51ab9a4910f590a64e4425da9f4c37",
+  "protocolSHA256": "3150bb501baf51c52694df449eda858cac8055a61453bd82912f2bca52b830ec",
+  "asOf": "2026-12-07T05:57:01+00:00",
+  "development": {
+    "n": 192,
+    "candidates": 30,
+    "selected": {
+      "parameters": {
+        "recent": 8,
+        "shrink": 1,
+        "h2hWeight": 0,
+        "marketWeight": 1,
+        "temperature": 1,
+        "drawBias": 0
+      },
+      "metrics": {
+        "n": 192,
+        "correct": 111,
+        "accuracy": 0.578125,
+        "logLoss": 0.9572151493810718,
+        "brier": 0.568765308290206,
+        "ece": 0.04767129584082117,
+        "classECE": 0.04700766178154948,
+        "confusion": [
+          [
+            70,
+            0,
+            9
+          ],
+          [
+            25,
+            0,
+            16
+          ],
+          [
+            31,
+            0,
+            41
+          ]
+        ],
+        "byClass": [
+          {
+            "label": "home",
+            "support": 79,
+            "predicted": 126,
+            "correct": 70,
+            "precision": 0.5555555555555556,
+            "recall": 0.8860759493670886,
+            "ece": 0.04470403994515985,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 15,
+                "confidence": 0.15162581094310817,
+                "hits": 0,
+                "frequency": 0
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 66,
+                "confidence": 0.3051632162370474,
+                "hits": 16,
+                "frequency": 0.24242424242424243
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 68,
+                "confidence": 0.49168774111265184,
+                "hits": 34,
+                "frequency": 0.5
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.8,
+                "n": 40,
+                "confidence": 0.6769049890400044,
+                "hits": 26,
+                "frequency": 0.65
+              },
+              {
+                "lower": 0.8,
+                "upper": 1,
+                "n": 3,
+                "confidence": 0.8244723107536361,
+                "hits": 3,
+                "frequency": 1
+              }
+            ]
+          },
+          {
+            "label": "draw",
+            "support": 41,
+            "predicted": 0,
+            "correct": 0,
+            "precision": null,
+            "recall": 0,
+            "ece": 0.022013785062363178,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 37,
+                "confidence": 0.16829610776858317,
+                "hits": 6,
+                "frequency": 0.16216216216216217
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 155,
+                "confidence": 0.2516109080292655,
+                "hits": 35,
+                "frequency": 0.22580645161290322
+              }
+            ]
+          },
+          {
+            "label": "away",
+            "support": 72,
+            "predicted": 66,
+            "correct": 41,
+            "precision": 0.6212121212121212,
+            "recall": 0.5694444444444444,
+            "ece": 0.07430516033712542,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 54,
+                "confidence": 0.14481853451334434,
+                "hits": 6,
+                "frequency": 0.1111111111111111
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 86,
+                "confidence": 0.30012142270803427,
+                "hits": 34,
+                "frequency": 0.3953488372093023
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 40,
+                "confidence": 0.49321638930283535,
+                "hits": 22,
+                "frequency": 0.55
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.8,
+                "n": 12,
+                "confidence": 0.667876012832346,
+                "hits": 10,
+                "frequency": 0.8333333333333334
+              }
+            ]
+          }
+        ],
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 29,
+            "confidence": 0.38343312354963294,
+            "hits": 16,
+            "frequency": 0.5517241379310345
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 108,
+            "confidence": 0.4922539071090161,
+            "hits": 56,
+            "frequency": 0.5185185185185185
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 52,
+            "confidence": 0.6748213791459293,
+            "hits": 36,
+            "frequency": 0.6923076923076923
+          },
+          {
+            "lower": 0.8,
+            "upper": 1,
+            "n": 3,
+            "confidence": 0.8244723107536361,
+            "hits": 3,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "leaderboard": [
+      {
+        "parameters": {
+          "recent": 8,
+          "shrink": 1,
+          "h2hWeight": 0,
+          "marketWeight": 1,
+          "temperature": 1,
+          "drawBias": 0
+        },
+        "metrics": {
+          "n": 192,
+          "correct": 111,
+          "accuracy": 0.578125,
+          "logLoss": 0.9572151493810718,
+          "brier": 0.568765308290206,
+          "ece": 0.04767129584082117,
+          "classECE": 0.04700766178154948,
+          "confusion": [
+            [
+              70,
+              0,
+              9
+            ],
+            [
+              25,
+              0,
+              16
+            ],
+            [
+              31,
+              0,
+              41
+            ]
+          ],
+          "byClass": [
+            {
+              "label": "home",
+              "support": 79,
+              "predicted": 126,
+              "correct": 70,
+              "precision": 0.5555555555555556,
+              "recall": 0.8860759493670886,
+              "ece": 0.04470403994515985,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 15,
+                  "confidence": 0.15162581094310817,
+                  "hits": 0,
+                  "frequency": 0
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 66,
+                  "confidence": 0.3051632162370474,
+                  "hits": 16,
+                  "frequency": 0.24242424242424243
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.6,
+                  "n": 68,
+                  "confidence": 0.49168774111265184,
+                  "hits": 34,
+                  "frequency": 0.5
+                },
+                {
+                  "lower": 0.6,
+                  "upper": 0.8,
+                  "n": 40,
+                  "confidence": 0.6769049890400044,
+                  "hits": 26,
+                  "frequency": 0.65
+                },
+                {
+                  "lower": 0.8,
+                  "upper": 1,
+                  "n": 3,
+                  "confidence": 0.8244723107536361,
+                  "hits": 3,
+                  "frequency": 1
+                }
+              ]
+            },
+            {
+              "label": "draw",
+              "support": 41,
+              "predicted": 0,
+              "correct": 0,
+              "precision": null,
+              "recall": 0,
+              "ece": 0.022013785062363178,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 37,
+                  "confidence": 0.16829610776858317,
+                  "hits": 6,
+                  "frequency": 0.16216216216216217
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 155,
+                  "confidence": 0.2516109080292655,
+                  "hits": 35,
+                  "frequency": 0.22580645161290322
+                }
+              ]
+            },
+            {
+              "label": "away",
+              "support": 72,
+              "predicted": 66,
+              "correct": 41,
+              "precision": 0.6212121212121212,
+              "recall": 0.5694444444444444,
+              "ece": 0.07430516033712542,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 54,
+                  "confidence": 0.14481853451334434,
+                  "hits": 6,
+                  "frequency": 0.1111111111111111
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 86,
+                  "confidence": 0.30012142270803427,
+                  "hits": 34,
+                  "frequency": 0.3953488372093023
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.6,
+                  "n": 40,
+                  "confidence": 0.49321638930283535,
+                  "hits": 22,
+                  "frequency": 0.55
+                },
+                {
+                  "lower": 0.6,
+                  "upper": 0.8,
+                  "n": 12,
+                  "confidence": 0.667876012832346,
+                  "hits": 10,
+                  "frequency": 0.8333333333333334
+                }
+              ]
+            }
+          ],
+          "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 29,
+              "confidence": 0.38343312354963294,
+              "hits": 16,
+              "frequency": 0.5517241379310345
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 108,
+              "confidence": 0.4922539071090161,
+              "hits": 56,
+              "frequency": 0.5185185185185185
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 52,
+              "confidence": 0.6748213791459293,
+              "hits": 36,
+              "frequency": 0.6923076923076923
+            },
+            {
+              "lower": 0.8,
+              "upper": 1,
+              "n": 3,
+              "confidence": 0.8244723107536361,
+              "hits": 3,
+              "frequency": 1
+            }
+          ]
+        }
+      },
+      {
+        "parameters": {
+          "recent": 8,
+          "shrink": 6,
+          "h2hWeight": 0,
+          "marketWeight": 1,
+          "temperature": 1,
+          "drawBias": 0
+        },
+        "metrics": {
+          "n": 192,
+          "correct": 111,
+          "accuracy": 0.578125,
+          "logLoss": 0.9572151493810718,
+          "brier": 0.568765308290206,
+          "ece": 0.04767129584082117,
+          "classECE": 0.04700766178154948,
+          "confusion": [
+            [
+              70,
+              0,
+              9
+            ],
+            [
+              25,
+              0,
+              16
+            ],
+            [
+              31,
+              0,
+              41
+            ]
+          ],
+          "byClass": [
+            {
+              "label": "home",
+              "support": 79,
+              "predicted": 126,
+              "correct": 70,
+              "precision": 0.5555555555555556,
+              "recall": 0.8860759493670886,
+              "ece": 0.04470403994515985,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 15,
+                  "confidence": 0.15162581094310817,
+                  "hits": 0,
+                  "frequency": 0
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 66,
+                  "confidence": 0.3051632162370474,
+                  "hits": 16,
+                  "frequency": 0.24242424242424243
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.6,
+                  "n": 68,
+                  "confidence": 0.49168774111265184,
+                  "hits": 34,
+                  "frequency": 0.5
+                },
+                {
+                  "lower": 0.6,
+                  "upper": 0.8,
+                  "n": 40,
+                  "confidence": 0.6769049890400044,
+                  "hits": 26,
+                  "frequency": 0.65
+                },
+                {
+                  "lower": 0.8,
+                  "upper": 1,
+                  "n": 3,
+                  "confidence": 0.8244723107536361,
+                  "hits": 3,
+                  "frequency": 1
+                }
+              ]
+            },
+            {
+              "label": "draw",
+              "support": 41,
+              "predicted": 0,
+              "correct": 0,
+              "precision": null,
+              "recall": 0,
+              "ece": 0.022013785062363178,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 37,
+                  "confidence": 0.16829610776858317,
+                  "hits": 6,
+                  "frequency": 0.16216216216216217
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 155,
+                  "confidence": 0.2516109080292655,
+                  "hits": 35,
+                  "frequency": 0.22580645161290322
+                }
+              ]
+            },
+            {
+              "label": "away",
+              "support": 72,
+              "predicted": 66,
+              "correct": 41,
+              "precision": 0.6212121212121212,
+              "recall": 0.5694444444444444,
+              "ece": 0.07430516033712542,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 54,
+                  "confidence": 0.14481853451334434,
+                  "hits": 6,
+                  "frequency": 0.1111111111111111
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 86,
+                  "confidence": 0.30012142270803427,
+                  "hits": 34,
+                  "frequency": 0.3953488372093023
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.6,
+                  "n": 40,
+                  "confidence": 0.49321638930283535,
+                  "hits": 22,
+                  "frequency": 0.55
+                },
+                {
+                  "lower": 0.6,
+                  "upper": 0.8,
+                  "n": 12,
+                  "confidence": 0.667876012832346,
+                  "hits": 10,
+                  "frequency": 0.8333333333333334
+                }
+              ]
+            }
+          ],
+          "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 29,
+              "confidence": 0.38343312354963294,
+              "hits": 16,
+              "frequency": 0.5517241379310345
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 108,
+              "confidence": 0.4922539071090161,
+              "hits": 56,
+              "frequency": 0.5185185185185185
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 52,
+              "confidence": 0.6748213791459293,
+              "hits": 36,
+              "frequency": 0.6923076923076923
+            },
+            {
+              "lower": 0.8,
+              "upper": 1,
+              "n": 3,
+              "confidence": 0.8244723107536361,
+              "hits": 3,
+              "frequency": 1
+            }
+          ]
+        }
+      },
+      {
+        "parameters": {
+          "recent": 12,
+          "shrink": 1,
+          "h2hWeight": 0,
+          "marketWeight": 1,
+          "temperature": 1,
+          "drawBias": 0
+        },
+        "metrics": {
+          "n": 192,
+          "correct": 111,
+          "accuracy": 0.578125,
+          "logLoss": 0.9572151493810718,
+          "brier": 0.568765308290206,
+          "ece": 0.04767129584082117,
+          "classECE": 0.04700766178154948,
+          "confusion": [
+            [
+              70,
+              0,
+              9
+            ],
+            [
+              25,
+              0,
+              16
+            ],
+            [
+              31,
+              0,
+              41
+            ]
+          ],
+          "byClass": [
+            {
+              "label": "home",
+              "support": 79,
+              "predicted": 126,
+              "correct": 70,
+              "precision": 0.5555555555555556,
+              "recall": 0.8860759493670886,
+              "ece": 0.04470403994515985,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 15,
+                  "confidence": 0.15162581094310817,
+                  "hits": 0,
+                  "frequency": 0
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 66,
+                  "confidence": 0.3051632162370474,
+                  "hits": 16,
+                  "frequency": 0.24242424242424243
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.6,
+                  "n": 68,
+                  "confidence": 0.49168774111265184,
+                  "hits": 34,
+                  "frequency": 0.5
+                },
+                {
+                  "lower": 0.6,
+                  "upper": 0.8,
+                  "n": 40,
+                  "confidence": 0.6769049890400044,
+                  "hits": 26,
+                  "frequency": 0.65
+                },
+                {
+                  "lower": 0.8,
+                  "upper": 1,
+                  "n": 3,
+                  "confidence": 0.8244723107536361,
+                  "hits": 3,
+                  "frequency": 1
+                }
+              ]
+            },
+            {
+              "label": "draw",
+              "support": 41,
+              "predicted": 0,
+              "correct": 0,
+              "precision": null,
+              "recall": 0,
+              "ece": 0.022013785062363178,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 37,
+                  "confidence": 0.16829610776858317,
+                  "hits": 6,
+                  "frequency": 0.16216216216216217
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 155,
+                  "confidence": 0.2516109080292655,
+                  "hits": 35,
+                  "frequency": 0.22580645161290322
+                }
+              ]
+            },
+            {
+              "label": "away",
+              "support": 72,
+              "predicted": 66,
+              "correct": 41,
+              "precision": 0.6212121212121212,
+              "recall": 0.5694444444444444,
+              "ece": 0.07430516033712542,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 54,
+                  "confidence": 0.14481853451334434,
+                  "hits": 6,
+                  "frequency": 0.1111111111111111
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 86,
+                  "confidence": 0.30012142270803427,
+                  "hits": 34,
+                  "frequency": 0.3953488372093023
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.6,
+                  "n": 40,
+                  "confidence": 0.49321638930283535,
+                  "hits": 22,
+                  "frequency": 0.55
+                },
+                {
+                  "lower": 0.6,
+                  "upper": 0.8,
+                  "n": 12,
+                  "confidence": 0.667876012832346,
+                  "hits": 10,
+                  "frequency": 0.8333333333333334
+                }
+              ]
+            }
+          ],
+          "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 29,
+              "confidence": 0.38343312354963294,
+              "hits": 16,
+              "frequency": 0.5517241379310345
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 108,
+              "confidence": 0.4922539071090161,
+              "hits": 56,
+              "frequency": 0.5185185185185185
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 52,
+              "confidence": 0.6748213791459293,
+              "hits": 36,
+              "frequency": 0.6923076923076923
+            },
+            {
+              "lower": 0.8,
+              "upper": 1,
+              "n": 3,
+              "confidence": 0.8244723107536361,
+              "hits": 3,
+              "frequency": 1
+            }
+          ]
+        }
+      },
+      {
+        "parameters": {
+          "recent": 12,
+          "shrink": 6,
+          "h2hWeight": 0,
+          "marketWeight": 1,
+          "temperature": 1,
+          "drawBias": 0
+        },
+        "metrics": {
+          "n": 192,
+          "correct": 111,
+          "accuracy": 0.578125,
+          "logLoss": 0.9572151493810718,
+          "brier": 0.568765308290206,
+          "ece": 0.04767129584082117,
+          "classECE": 0.04700766178154948,
+          "confusion": [
+            [
+              70,
+              0,
+              9
+            ],
+            [
+              25,
+              0,
+              16
+            ],
+            [
+              31,
+              0,
+              41
+            ]
+          ],
+          "byClass": [
+            {
+              "label": "home",
+              "support": 79,
+              "predicted": 126,
+              "correct": 70,
+              "precision": 0.5555555555555556,
+              "recall": 0.8860759493670886,
+              "ece": 0.04470403994515985,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 15,
+                  "confidence": 0.15162581094310817,
+                  "hits": 0,
+                  "frequency": 0
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 66,
+                  "confidence": 0.3051632162370474,
+                  "hits": 16,
+                  "frequency": 0.24242424242424243
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.6,
+                  "n": 68,
+                  "confidence": 0.49168774111265184,
+                  "hits": 34,
+                  "frequency": 0.5
+                },
+                {
+                  "lower": 0.6,
+                  "upper": 0.8,
+                  "n": 40,
+                  "confidence": 0.6769049890400044,
+                  "hits": 26,
+                  "frequency": 0.65
+                },
+                {
+                  "lower": 0.8,
+                  "upper": 1,
+                  "n": 3,
+                  "confidence": 0.8244723107536361,
+                  "hits": 3,
+                  "frequency": 1
+                }
+              ]
+            },
+            {
+              "label": "draw",
+              "support": 41,
+              "predicted": 0,
+              "correct": 0,
+              "precision": null,
+              "recall": 0,
+              "ece": 0.022013785062363178,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 37,
+                  "confidence": 0.16829610776858317,
+                  "hits": 6,
+                  "frequency": 0.16216216216216217
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 155,
+                  "confidence": 0.2516109080292655,
+                  "hits": 35,
+                  "frequency": 0.22580645161290322
+                }
+              ]
+            },
+            {
+              "label": "away",
+              "support": 72,
+              "predicted": 66,
+              "correct": 41,
+              "precision": 0.6212121212121212,
+              "recall": 0.5694444444444444,
+              "ece": 0.07430516033712542,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 54,
+                  "confidence": 0.14481853451334434,
+                  "hits": 6,
+                  "frequency": 0.1111111111111111
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 86,
+                  "confidence": 0.30012142270803427,
+                  "hits": 34,
+                  "frequency": 0.3953488372093023
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.6,
+                  "n": 40,
+                  "confidence": 0.49321638930283535,
+                  "hits": 22,
+                  "frequency": 0.55
+                },
+                {
+                  "lower": 0.6,
+                  "upper": 0.8,
+                  "n": 12,
+                  "confidence": 0.667876012832346,
+                  "hits": 10,
+                  "frequency": 0.8333333333333334
+                }
+              ]
+            }
+          ],
+          "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 29,
+              "confidence": 0.38343312354963294,
+              "hits": 16,
+              "frequency": 0.5517241379310345
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 108,
+              "confidence": 0.4922539071090161,
+              "hits": 56,
+              "frequency": 0.5185185185185185
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 52,
+              "confidence": 0.6748213791459293,
+              "hits": 36,
+              "frequency": 0.6923076923076923
+            },
+            {
+              "lower": 0.8,
+              "upper": 1,
+              "n": 3,
+              "confidence": 0.8244723107536361,
+              "hits": 3,
+              "frequency": 1
+            }
+          ]
+        }
+      },
+      {
+        "parameters": {
+          "recent": 20,
+          "shrink": 1,
+          "h2hWeight": 0,
+          "marketWeight": 1,
+          "temperature": 1,
+          "drawBias": 0
+        },
+        "metrics": {
+          "n": 192,
+          "correct": 111,
+          "accuracy": 0.578125,
+          "logLoss": 0.9572151493810718,
+          "brier": 0.568765308290206,
+          "ece": 0.04767129584082117,
+          "classECE": 0.04700766178154948,
+          "confusion": [
+            [
+              70,
+              0,
+              9
+            ],
+            [
+              25,
+              0,
+              16
+            ],
+            [
+              31,
+              0,
+              41
+            ]
+          ],
+          "byClass": [
+            {
+              "label": "home",
+              "support": 79,
+              "predicted": 126,
+              "correct": 70,
+              "precision": 0.5555555555555556,
+              "recall": 0.8860759493670886,
+              "ece": 0.04470403994515985,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 15,
+                  "confidence": 0.15162581094310817,
+                  "hits": 0,
+                  "frequency": 0
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 66,
+                  "confidence": 0.3051632162370474,
+                  "hits": 16,
+                  "frequency": 0.24242424242424243
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.6,
+                  "n": 68,
+                  "confidence": 0.49168774111265184,
+                  "hits": 34,
+                  "frequency": 0.5
+                },
+                {
+                  "lower": 0.6,
+                  "upper": 0.8,
+                  "n": 40,
+                  "confidence": 0.6769049890400044,
+                  "hits": 26,
+                  "frequency": 0.65
+                },
+                {
+                  "lower": 0.8,
+                  "upper": 1,
+                  "n": 3,
+                  "confidence": 0.8244723107536361,
+                  "hits": 3,
+                  "frequency": 1
+                }
+              ]
+            },
+            {
+              "label": "draw",
+              "support": 41,
+              "predicted": 0,
+              "correct": 0,
+              "precision": null,
+              "recall": 0,
+              "ece": 0.022013785062363178,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 37,
+                  "confidence": 0.16829610776858317,
+                  "hits": 6,
+                  "frequency": 0.16216216216216217
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 155,
+                  "confidence": 0.2516109080292655,
+                  "hits": 35,
+                  "frequency": 0.22580645161290322
+                }
+              ]
+            },
+            {
+              "label": "away",
+              "support": 72,
+              "predicted": 66,
+              "correct": 41,
+              "precision": 0.6212121212121212,
+              "recall": 0.5694444444444444,
+              "ece": 0.07430516033712542,
+              "reliability": [
+                {
+                  "lower": 0,
+                  "upper": 0.2,
+                  "n": 54,
+                  "confidence": 0.14481853451334434,
+                  "hits": 6,
+                  "frequency": 0.1111111111111111
+                },
+                {
+                  "lower": 0.2,
+                  "upper": 0.4,
+                  "n": 86,
+                  "confidence": 0.30012142270803427,
+                  "hits": 34,
+                  "frequency": 0.3953488372093023
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.6,
+                  "n": 40,
+                  "confidence": 0.49321638930283535,
+                  "hits": 22,
+                  "frequency": 0.55
+                },
+                {
+                  "lower": 0.6,
+                  "upper": 0.8,
+                  "n": 12,
+                  "confidence": 0.667876012832346,
+                  "hits": 10,
+                  "frequency": 0.8333333333333334
+                }
+              ]
+            }
+          ],
+          "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 29,
+              "confidence": 0.38343312354963294,
+              "hits": 16,
+              "frequency": 0.5517241379310345
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 108,
+              "confidence": 0.4922539071090161,
+              "hits": 56,
+              "frequency": 0.5185185185185185
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 52,
+              "confidence": 0.6748213791459293,
+              "hits": 36,
+              "frequency": 0.6923076923076923
+            },
+            {
+              "lower": 0.8,
+              "upper": 1,
+              "n": 3,
+              "confidence": 0.8244723107536361,
+              "hits": 3,
+              "frequency": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "calibration": {
+    "n": 122,
+    "candidates": 25,
+    "minimumImprovement": 0.005,
+    "before": {
+      "n": 122,
+      "correct": 64,
+      "accuracy": 0.5245901639344263,
+      "logLoss": 0.9693651010057036,
+      "brier": 0.5733221128079444,
+      "ece": 0.0951344703655774,
+      "classECE": 0.040554101897054,
+      "confusion": [
+        [
+          47,
+          0,
+          12
+        ],
+        [
+          14,
+          0,
+          11
+        ],
+        [
+          21,
+          0,
+          17
+        ]
+      ],
+      "byClass": [
+        {
+          "label": "home",
+          "support": 59,
+          "predicted": 82,
+          "correct": 47,
+          "precision": 0.573170731707317,
+          "recall": 0.7966101694915254,
+          "ece": 0.056596166876962097,
+          "reliability": [
+            {
+              "lower": 0,
+              "upper": 0.2,
+              "n": 9,
+              "confidence": 0.16631486311095095,
+              "hits": 2,
+              "frequency": 0.2222222222222222
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 43,
+              "confidence": 0.3177193177412495,
+              "hits": 13,
+              "frequency": 0.3023255813953488
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 50,
+              "confidence": 0.49790914482927023,
+              "hits": 29,
+              "frequency": 0.58
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 20,
+              "confidence": 0.6682453647211141,
+              "hits": 15,
+              "frequency": 0.75
+            }
+          ]
+        },
+        {
+          "label": "draw",
+          "support": 25,
+          "predicted": 0,
+          "correct": 0,
+          "precision": null,
+          "recall": 0,
+          "ece": 0.04391059417757394,
+          "reliability": [
+            {
+              "lower": 0,
+              "upper": 0.2,
+              "n": 10,
+              "confidence": 0.17708533807306368,
+              "hits": 0,
+              "frequency": 0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 112,
+              "confidence": 0.2552342777583338,
+              "hits": 25,
+              "frequency": 0.22321428571428573
+            }
+          ]
+        },
+        {
+          "label": "away",
+          "support": 38,
+          "predicted": 40,
+          "correct": 17,
+          "precision": 0.425,
+          "recall": 0.4473684210526316,
+          "ece": 0.021155544636625955,
+          "reliability": [
+            {
+              "lower": 0,
+              "upper": 0.2,
+              "n": 28,
+              "confidence": 0.147540771442193,
+              "hits": 4,
+              "frequency": 0.14285714285714285
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 65,
+              "confidence": 0.2964805522191035,
+              "hits": 18,
+              "frequency": 0.27692307692307694
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 25,
+              "confidence": 0.48857425879635685,
+              "hits": 13,
+              "frequency": 0.52
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 4,
+              "confidence": 0.6517611447614612,
+              "hits": 3,
+              "frequency": 0.75
+            }
+          ]
+        }
+      ],
+      "reliability": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "n": 23,
+          "confidence": 0.3777465638887385,
+          "hits": 4,
+          "frequency": 0.17391304347826086
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 75,
+          "confidence": 0.49479751615163226,
+          "hits": 42,
+          "frequency": 0.56
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "n": 24,
+          "confidence": 0.6654979947278387,
+          "hits": 18,
+          "frequency": 0.75
+        }
+      ]
+    },
+    "best": {
+      "parameters": {
+        "recent": 8,
+        "shrink": 1,
+        "h2hWeight": 0,
+        "marketWeight": 1,
+        "temperature": 0.9,
+        "drawBias": -0.15
+      },
+      "metrics": {
+        "n": 122,
+        "correct": 64,
+        "accuracy": 0.5245901639344263,
+        "logLoss": 0.962694732976633,
+        "brier": 0.5694114346636678,
+        "ece": 0.039009911132234995,
+        "classECE": 0.03232850354351016,
+        "confusion": [
+          [
+            47,
+            0,
+            12
+          ],
+          [
+            14,
+            0,
+            11
+          ],
+          [
+            21,
+            0,
+            17
+          ]
+        ],
+        "byClass": [
+          {
+            "label": "home",
+            "support": 59,
+            "predicted": 82,
+            "correct": 47,
+            "precision": 0.573170731707317,
+            "recall": 0.7966101694915254,
+            "ece": 0.047405294774356094,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 9,
+                "confidence": 0.15585529022969288,
+                "hits": 2,
+                "frequency": 0.2222222222222222
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 41,
+                "confidence": 0.32362112851022495,
+                "hits": 12,
+                "frequency": 0.2926829268292683
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 43,
+                "confidence": 0.509109809645713,
+                "hits": 25,
+                "frequency": 0.5813953488372093
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.8,
+                "n": 27,
+                "confidence": 0.6824754196266635,
+                "hits": 18,
+                "frequency": 0.6666666666666666
+              },
+              {
+                "lower": 0.8,
+                "upper": 1,
+                "n": 2,
+                "confidence": 0.8087186047674015,
+                "hits": 2,
+                "frequency": 1
+              }
+            ]
+          },
+          {
+            "label": "draw",
+            "support": 25,
+            "predicted": 0,
+            "correct": 0,
+            "precision": null,
+            "recall": 0,
+            "ece": 0.017389586316593826,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 38,
+                "confidence": 0.1722411681093837,
+                "hits": 5,
+                "frequency": 0.13157894736842105
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 84,
+                "confidence": 0.23123374830395396,
+                "hits": 20,
+                "frequency": 0.23809523809523808
+              }
+            ]
+          },
+          {
+            "label": "away",
+            "support": 38,
+            "predicted": 40,
+            "correct": 17,
+            "precision": 0.425,
+            "recall": 0.4473684210526316,
+            "ece": 0.032190629539580566,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 31,
+                "confidence": 0.14183153906623186,
+                "hits": 5,
+                "frequency": 0.16129032258064516
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 55,
+                "confidence": 0.2956754481230709,
+                "hits": 16,
+                "frequency": 0.2909090909090909
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 28,
+                "confidence": 0.47905355409634787,
+                "hits": 11,
+                "frequency": 0.39285714285714285
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.8,
+                "n": 8,
+                "confidence": 0.668951830823078,
+                "hits": 6,
+                "frequency": 0.75
+              }
+            ]
+          }
+        ],
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 14,
+            "confidence": 0.3900227624025304,
+            "hits": 2,
+            "frequency": 0.14285714285714285
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 71,
+            "confidence": 0.49725663844314666,
+            "hits": 36,
+            "frequency": 0.5070422535211268
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 35,
+            "confidence": 0.6793843136144154,
+            "hits": 24,
+            "frequency": 0.6857142857142857
+          },
+          {
+            "lower": 0.8,
+            "upper": 1,
+            "n": 2,
+            "confidence": 0.8087186047674015,
+            "hits": 2,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "applied": true,
+    "selected": {
+      "n": 122,
+      "correct": 64,
+      "accuracy": 0.5245901639344263,
+      "logLoss": 0.962694732976633,
+      "brier": 0.5694114346636678,
+      "ece": 0.039009911132234995,
+      "classECE": 0.03232850354351016,
+      "confusion": [
+        [
+          47,
+          0,
+          12
+        ],
+        [
+          14,
+          0,
+          11
+        ],
+        [
+          21,
+          0,
+          17
+        ]
+      ],
+      "byClass": [
+        {
+          "label": "home",
+          "support": 59,
+          "predicted": 82,
+          "correct": 47,
+          "precision": 0.573170731707317,
+          "recall": 0.7966101694915254,
+          "ece": 0.047405294774356094,
+          "reliability": [
+            {
+              "lower": 0,
+              "upper": 0.2,
+              "n": 9,
+              "confidence": 0.15585529022969288,
+              "hits": 2,
+              "frequency": 0.2222222222222222
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 41,
+              "confidence": 0.32362112851022495,
+              "hits": 12,
+              "frequency": 0.2926829268292683
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 43,
+              "confidence": 0.509109809645713,
+              "hits": 25,
+              "frequency": 0.5813953488372093
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 27,
+              "confidence": 0.6824754196266635,
+              "hits": 18,
+              "frequency": 0.6666666666666666
+            },
+            {
+              "lower": 0.8,
+              "upper": 1,
+              "n": 2,
+              "confidence": 0.8087186047674015,
+              "hits": 2,
+              "frequency": 1
+            }
+          ]
+        },
+        {
+          "label": "draw",
+          "support": 25,
+          "predicted": 0,
+          "correct": 0,
+          "precision": null,
+          "recall": 0,
+          "ece": 0.017389586316593826,
+          "reliability": [
+            {
+              "lower": 0,
+              "upper": 0.2,
+              "n": 38,
+              "confidence": 0.1722411681093837,
+              "hits": 5,
+              "frequency": 0.13157894736842105
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 84,
+              "confidence": 0.23123374830395396,
+              "hits": 20,
+              "frequency": 0.23809523809523808
+            }
+          ]
+        },
+        {
+          "label": "away",
+          "support": 38,
+          "predicted": 40,
+          "correct": 17,
+          "precision": 0.425,
+          "recall": 0.4473684210526316,
+          "ece": 0.032190629539580566,
+          "reliability": [
+            {
+              "lower": 0,
+              "upper": 0.2,
+              "n": 31,
+              "confidence": 0.14183153906623186,
+              "hits": 5,
+              "frequency": 0.16129032258064516
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 55,
+              "confidence": 0.2956754481230709,
+              "hits": 16,
+              "frequency": 0.2909090909090909
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 28,
+              "confidence": 0.47905355409634787,
+              "hits": 11,
+              "frequency": 0.39285714285714285
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.8,
+              "n": 8,
+              "confidence": 0.668951830823078,
+              "hits": 6,
+              "frequency": 0.75
+            }
+          ]
+        }
+      ],
+      "reliability": [
+        {
+          "lower": 0.2,
+          "upper": 0.4,
+          "n": 14,
+          "confidence": 0.3900227624025304,
+          "hits": 2,
+          "frequency": 0.14285714285714285
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 71,
+          "confidence": 0.49725663844314666,
+          "hits": 36,
+          "frequency": 0.5070422535211268
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.8,
+          "n": 35,
+          "confidence": 0.6793843136144154,
+          "hits": 24,
+          "frequency": 0.6857142857142857
+        },
+        {
+          "lower": 0.8,
+          "upper": 1,
+          "n": 2,
+          "confidence": 0.8087186047674015,
+          "hits": 2,
+          "frequency": 1
+        }
+      ]
+    }
+  },
+  "replay": {
+    "eligibleCompleted": 45,
+    "archivedInputs": 44,
+    "predicted": 44,
+    "excluded": [
+      {
+        "id": "espn:401879210",
+        "reason": "No same-event, same-kickoff, complete fresh pregame quote in the prescribed committed window"
+      }
+    ],
+    "snapshots": 13,
+    "dates": 3,
+    "providers": [
+      "DraftKings"
+    ],
+    "leadMinutes": {
+      "min": 17.233333333333334,
+      "max": 195.16666666666666,
+      "mean": 89.62954545454541
+    },
+    "heldout": {
+      "baseline": {
+        "n": 44,
+        "correct": 17,
+        "accuracy": 0.38636363636363635,
+        "logLoss": 1.0988641847476068,
+        "brier": 0.668913911084345,
+        "ece": 0.1249943400355785,
+        "classECE": 0.069153330658593,
+        "confusion": [
+          [
+            14,
+            0,
+            4
+          ],
+          [
+            10,
+            0,
+            3
+          ],
+          [
+            10,
+            0,
+            3
+          ]
+        ],
+        "byClass": [
+          {
+            "label": "home",
+            "support": 18,
+            "predicted": 34,
+            "correct": 14,
+            "precision": 0.4117647058823529,
+            "recall": 0.7777777777777778,
+            "ece": 0.10434753664954277,
+            "reliability": [
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 13,
+                "confidence": 0.32818496631423,
+                "hits": 5,
+                "frequency": 0.38461538461538464
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 21,
+                "confidence": 0.49406075315470394,
+                "hits": 8,
+                "frequency": 0.38095238095238093
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.8,
+                "n": 10,
+                "confidence": 0.6482420358416089,
+                "hits": 5,
+                "frequency": 0.5
+              }
+            ]
+          },
+          {
+            "label": "draw",
+            "support": 13,
+            "predicted": 0,
+            "correct": 0,
+            "precision": null,
+            "recall": 0,
+            "ece": 0.06767603634425404,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 8,
+                "confidence": 0.17862089924408256,
+                "hits": 2,
+                "frequency": 0.25
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 36,
+                "confidence": 0.23870242241389342,
+                "hits": 11,
+                "frequency": 0.3055555555555556
+              }
+            ]
+          },
+          {
+            "label": "away",
+            "support": 13,
+            "predicted": 10,
+            "correct": 3,
+            "precision": 0.3,
+            "recall": 0.23076923076923078,
+            "ece": 0.035436418981982194,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 13,
+                "confidence": 0.17349605888123268,
+                "hits": 3,
+                "frequency": 0.23076923076923078
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 23,
+                "confidence": 0.29964228035387075,
+                "hits": 7,
+                "frequency": 0.30434782608695654
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 8,
+                "confidence": 0.4633029561002835,
+                "hits": 3,
+                "frequency": 0.375
+              }
+            ]
+          }
+        ],
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 5,
+            "confidence": 0.38712622761966325,
+            "hits": 1,
+            "frequency": 0.2
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 29,
+            "confidence": 0.48557584362244993,
+            "hits": 11,
+            "frequency": 0.3793103448275862
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 10,
+            "confidence": 0.6482420358416089,
+            "hits": 5,
+            "frequency": 0.5
+          }
+        ]
+      },
+      "uncalibrated": {
+        "n": 44,
+        "correct": 17,
+        "accuracy": 0.38636363636363635,
+        "logLoss": 1.1313680974876028,
+        "brier": 0.6853402275033663,
+        "ece": 0.19198250050904136,
+        "classECE": 0.11743682198788546,
+        "confusion": [
+          [
+            14,
+            0,
+            4
+          ],
+          [
+            8,
+            0,
+            5
+          ],
+          [
+            10,
+            0,
+            3
+          ]
+        ],
+        "byClass": [
+          {
+            "label": "home",
+            "support": 18,
+            "predicted": 32,
+            "correct": 14,
+            "precision": 0.4375,
+            "recall": 0.7777777777777778,
+            "ece": 0.1099444109307183,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 4,
+                "confidence": 0.15924509072725063,
+                "hits": 1,
+                "frequency": 0.25
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 10,
+                "confidence": 0.27808719383172315,
+                "hits": 3,
+                "frequency": 0.3
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 15,
+                "confidence": 0.47366598407202176,
+                "hits": 7,
+                "frequency": 0.4666666666666667
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.8,
+                "n": 13,
+                "confidence": 0.6741970508238124,
+                "hits": 5,
+                "frequency": 0.38461538461538464
+              },
+              {
+                "lower": 0.8,
+                "upper": 1,
+                "n": 2,
+                "confidence": 0.807072519806024,
+                "hits": 2,
+                "frequency": 1
+              }
+            ]
+          },
+          {
+            "label": "draw",
+            "support": 13,
+            "predicted": 0,
+            "correct": 0,
+            "precision": null,
+            "recall": 0,
+            "ece": 0.06420330768932693,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 11,
+                "confidence": 0.16940159520404824,
+                "hits": 2,
+                "frequency": 0.18181818181818182
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 33,
+                "confidence": 0.2518677852856086,
+                "hits": 11,
+                "frequency": 0.3333333333333333
+              }
+            ]
+          },
+          {
+            "label": "away",
+            "support": 13,
+            "predicted": 12,
+            "correct": 3,
+            "precision": 0.25,
+            "recall": 0.23076923076923078,
+            "ece": 0.17816274734361115,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 16,
+                "confidence": 0.127632371643229,
+                "hits": 6,
+                "frequency": 0.375
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 16,
+                "confidence": 0.27648556585817813,
+                "hits": 4,
+                "frequency": 0.25
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 8,
+                "confidence": 0.48635467388790926,
+                "hits": 2,
+                "frequency": 0.25
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.8,
+                "n": 4,
+                "confidence": 0.6416680961441076,
+                "hits": 1,
+                "frequency": 0.25
+              }
+            ]
+          }
+        ],
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 2,
+            "confidence": 0.36715693227013807,
+            "hits": 0,
+            "frequency": 0
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 23,
+            "confidence": 0.47807944139928693,
+            "hits": 9,
+            "frequency": 0.391304347826087
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 17,
+            "confidence": 0.6665431791344703,
+            "hits": 6,
+            "frequency": 0.35294117647058826
+          },
+          {
+            "lower": 0.8,
+            "upper": 1,
+            "n": 2,
+            "confidence": 0.807072519806024,
+            "hits": 2,
+            "frequency": 1
+          }
+        ]
+      },
+      "candidate": {
+        "n": 44,
+        "correct": 17,
+        "accuracy": 0.38636363636363635,
+        "logLoss": 1.1654872660835838,
+        "brier": 0.7090794622649093,
+        "ece": 0.23706001361606088,
+        "classECE": 0.15276091460131833,
+        "confusion": [
+          [
+            14,
+            0,
+            4
+          ],
+          [
+            8,
+            0,
+            5
+          ],
+          [
+            10,
+            0,
+            3
+          ]
+        ],
+        "byClass": [
+          {
+            "label": "home",
+            "support": 18,
+            "predicted": 32,
+            "correct": 14,
+            "precision": 0.4375,
+            "recall": 0.7777777777777778,
+            "ece": 0.16306557348480927,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 6,
+                "confidence": 0.16292806244418245,
+                "hits": 2,
+                "frequency": 0.3333333333333333
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 7,
+                "confidence": 0.2896712031193741,
+                "hits": 2,
+                "frequency": 0.2857142857142857
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 16,
+                "confidence": 0.5013232213438081,
+                "hits": 7,
+                "frequency": 0.4375
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.8,
+                "n": 12,
+                "confidence": 0.7178144169534093,
+                "hits": 4,
+                "frequency": 0.3333333333333333
+              },
+              {
+                "lower": 0.8,
+                "upper": 1,
+                "n": 3,
+                "confidence": 0.8367297862602526,
+                "hits": 3,
+                "frequency": 1
+              }
+            ]
+          },
+          {
+            "label": "draw",
+            "support": 13,
+            "predicted": 0,
+            "correct": 0,
+            "precision": null,
+            "recall": 0,
+            "ece": 0.10020674067161137,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 20,
+                "confidence": 0.15334895289911982,
+                "hits": 5,
+                "frequency": 0.25
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 24,
+                "confidence": 0.2301635146861126,
+                "hits": 8,
+                "frequency": 0.3333333333333333
+              }
+            ]
+          },
+          {
+            "label": "away",
+            "support": 13,
+            "predicted": 12,
+            "correct": 3,
+            "precision": 0.25,
+            "recall": 0.23076923076923078,
+            "ece": 0.1950104296475344,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 16,
+                "confidence": 0.11494490577612733,
+                "hits": 6,
+                "frequency": 0.375
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 16,
+                "confidence": 0.28009016741446785,
+                "hits": 4,
+                "frequency": 0.25
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 7,
+                "confidence": 0.5095055942479843,
+                "hits": 1,
+                "frequency": 0.14285714285714285
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.8,
+                "n": 5,
+                "confidence": 0.6743191117084351,
+                "hits": 2,
+                "frequency": 0.4
+              }
+            ]
+          }
+        ],
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 1,
+            "confidence": 0.3677506946675284,
+            "hits": 0,
+            "frequency": 0
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 23,
+            "confidence": 0.503813508749427,
+            "hits": 8,
+            "frequency": 0.34782608695652173
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 17,
+            "confidence": 0.7050216801166522,
+            "hits": 6,
+            "frequency": 0.35294117647058826
+          },
+          {
+            "lower": 0.8,
+            "upper": 1,
+            "n": 3,
+            "confidence": 0.8367297862602526,
+            "hits": 3,
+            "frequency": 1
+          }
+        ]
+      },
+      "market": {
+        "n": 44,
+        "correct": 17,
+        "accuracy": 0.38636363636363635,
+        "logLoss": 1.1313680974876028,
+        "brier": 0.6853402275033663,
+        "ece": 0.1919825005090413,
+        "classECE": 0.11743682198788548,
+        "confusion": [
+          [
+            14,
+            0,
+            4
+          ],
+          [
+            8,
+            0,
+            5
+          ],
+          [
+            10,
+            0,
+            3
+          ]
+        ],
+        "byClass": [
+          {
+            "label": "home",
+            "support": 18,
+            "predicted": 32,
+            "correct": 14,
+            "precision": 0.4375,
+            "recall": 0.7777777777777778,
+            "ece": 0.10994441093071833,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 4,
+                "confidence": 0.15924509072725063,
+                "hits": 1,
+                "frequency": 0.25
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 10,
+                "confidence": 0.27808719383172315,
+                "hits": 3,
+                "frequency": 0.3
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 15,
+                "confidence": 0.4736659840720218,
+                "hits": 7,
+                "frequency": 0.4666666666666667
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.8,
+                "n": 13,
+                "confidence": 0.6741970508238124,
+                "hits": 5,
+                "frequency": 0.38461538461538464
+              },
+              {
+                "lower": 0.8,
+                "upper": 1,
+                "n": 2,
+                "confidence": 0.807072519806024,
+                "hits": 2,
+                "frequency": 1
+              }
+            ]
+          },
+          {
+            "label": "draw",
+            "support": 13,
+            "predicted": 0,
+            "correct": 0,
+            "precision": null,
+            "recall": 0,
+            "ece": 0.06420330768932697,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 11,
+                "confidence": 0.16940159520404824,
+                "hits": 2,
+                "frequency": 0.18181818181818182
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 33,
+                "confidence": 0.25186778528560855,
+                "hits": 11,
+                "frequency": 0.3333333333333333
+              }
+            ]
+          },
+          {
+            "label": "away",
+            "support": 13,
+            "predicted": 12,
+            "correct": 3,
+            "precision": 0.25,
+            "recall": 0.23076923076923078,
+            "ece": 0.17816274734361115,
+            "reliability": [
+              {
+                "lower": 0,
+                "upper": 0.2,
+                "n": 16,
+                "confidence": 0.127632371643229,
+                "hits": 6,
+                "frequency": 0.375
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.4,
+                "n": 16,
+                "confidence": 0.27648556585817813,
+                "hits": 4,
+                "frequency": 0.25
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.6,
+                "n": 8,
+                "confidence": 0.48635467388790926,
+                "hits": 2,
+                "frequency": 0.25
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.8,
+                "n": 4,
+                "confidence": 0.6416680961441076,
+                "hits": 1,
+                "frequency": 0.25
+              }
+            ]
+          }
+        ],
+        "reliability": [
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 2,
+            "confidence": 0.36715693227013807,
+            "hits": 0,
+            "frequency": 0
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 23,
+            "confidence": 0.47807944139928693,
+            "hits": 9,
+            "frequency": 0.391304347826087
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 17,
+            "confidence": 0.66654317913447,
+            "hits": 6,
+            "frequency": 0.35294117647058826
+          },
+          {
+            "lower": 0.8,
+            "upper": 1,
+            "n": 2,
+            "confidence": 0.807072519806024,
+            "hits": 2,
+            "frequency": 1
+          }
+        ]
+      }
+    },
+    "uncertainty": {
+      "unit": "UTC kickoff date",
+      "dates": 3,
+      "resamples": 2000,
+      "seed": 20261207,
+      "intervals": {
+        "accuracy": [
+          0,
+          0
+        ],
+        "logLoss": [
+          -0.09477864622889032,
+          0.14133307515477989
+        ],
+        "brier": [
+          -0.06320731082851783,
+          0.08624663518759135
+        ],
+        "ece": [
+          0.05274436929763006,
+          0.20035406731471556
+        ]
+      }
+    }
+  },
+  "promotion": {
+    "passed": false,
+    "requirements": {
+      "minimumMatches": 200,
+      "minimumDates": 20
+    },
+    "checks": {
+      "sampleSize": false,
+      "distinctDates": false,
+      "accuracyImproves": false,
+      "logLossImproves": false,
+      "brierImproves": false,
+      "eceImproves": false,
+      "accuracyIntervalPositive": false,
+      "logLossIntervalNegative": false,
+      "notWorseThanMarket": false
+    }
+  },
+  "limitations": [
+    "Historical training opening quotes are source-labelled ESPN BET fields without independently verified quote times.",
+    "Test prices and features are reconstructed from pregame Git commits, but candidate predictions were computed after games finished; this is retrospective replay, not prospective publishing.",
+    "Training is historical English Premier League; replay covers five leagues with DraftKings quotes, a provider and league distribution shift.",
+    "Only a few match dates: bootstrap intervals are descriptive and cannot establish cross-season stability.",
+    "Probabilities are not Chinese Sporttery fixed bonuses; no official odds equivalence or profitability claim."
+  ]
+}

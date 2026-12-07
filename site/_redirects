@@ -1,3 +1,4 @@
 # Always read current GitHub snapshots, including when an older file exists in this deploy.
 /data/matches.json https://raw.githubusercontent.com/kongkongzhang03-svg/matchday-sporttery/main/site/data/matches.json 200!
 /data/sync.json https://raw.githubusercontent.com/kongkongzhang03-svg/matchday-sporttery/main/site/data/sync.json 200!
+/data/outcome-monitor.json https://raw.githubusercontent.com/kongkongzhang03-svg/matchday-sporttery/main/site/data/outcome-monitor.json 200!

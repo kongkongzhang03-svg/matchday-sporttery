@@ -49,6 +49,12 @@ const path=require('node:path');
     await page.locator('#refreshButton').click();await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);
     assert.equal(await page.locator('.fixture').count(),0); // Live games are no longer offered as pregame markets.
     assert.match(await page.locator('#sourceBanner').textContent(),/ESPN/);
+    assert.match(await page.locator('.outcome-research').textContent(),/17\/44/);
+    assert.match(await page.locator('.outcome-research').textContent(),/未发现可靠改善/);
+    await page.locator('.outcome-research > details > summary').last().click();
+    await page.waitForFunction(()=>document.querySelector('#outcomeMonitor').textContent.includes('已留档'));
+    assert.match(await page.locator('#outcomeMonitor').textContent(),/尚无已评分|已评分/);
+    await page.locator('.older-research > summary').click();
     assert.match(await page.locator('.score-research').textContent(),/线上继续使用 v2/);
     assert.match(await page.locator('.score-research').textContent(),/31\/353/);
     await page.locator('.score-research summary').click();

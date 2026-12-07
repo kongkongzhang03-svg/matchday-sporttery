@@ -1,5 +1,9 @@
 # Frozen inputs and generated reports must hash identically on Windows and Linux.
 research/*.json text eol=lf
+research/*.md text eol=lf
 site/reports/*.json text eol=lf
 site/model-report.js text eol=lf
 site/score-report.js text eol=lf
+site/predictions.js text eol=lf
+site/outcome-report.js text eol=lf
+site/data/*.json text eol=lf

@@ -13,6 +13,7 @@ on:
       - 'site/predictions.js'
       - 'site/model-report.js'
       - 'site/score-report.js'
+      - 'site/outcome-report.js'
       - 'research/**'
 
 permissions:
@@ -41,20 +42,32 @@ jobs:
       - name: Test normalization and failure recovery
         run: python -m unittest discover -s tests -v
       - name: Test prediction boundaries
-        run: node tests/predictions.cjs
+        run: |
+          node tests/predictions.cjs
+          node tests/outcomes.cjs
       - name: Reproduce frozen backtest
         run: node scripts/backtest.cjs --verify
       - name: Reproduce frozen score and opening-odds experiment
         run: node scripts/backtest_scores.cjs --verify
+      - name: Reproduce archived pregame outcome replay
+        run: node scripts/backtest_outcomes.cjs --verify
       - name: Fetch ESPN matches, odds and history
         id: fetch
         continue-on-error: true
         run: python scripts/fetch_espn.py
+      - name: Record prospective shadow predictions and evaluate settled games
+        id: shadow
+        continue-on-error: true
+        if: steps.fetch.outcome == 'success'
+        run: node scripts/monitor_outcomes.cjs
       - name: Save snapshot and health status
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- site/data/matches.json site/data/sync.json
+          if [ "${{ steps.shadow.outcome }}" = "success" ]; then
+            git add -- site/data/outcome-monitor.json research/outcome-shadow-ledger.json
+          fi
           if ! git diff --cached --quiet; then
             git commit -m 'data: refresh ESPN snapshot and source health'
             git push origin HEAD:main
@@ -85,4 +98,9 @@ jobs:
         if: steps.fetch.outcome == 'failure'
         run: |
           echo 'ESPN fetch failed or was partial. Last good partitions retained; failure status committed.' >> "$GITHUB_STEP_SUMMARY"
+          exit 1
+      - name: Report shadow recording failure
+        if: always() && steps.shadow.outcome == 'failure'
+        run: |
+          echo 'Shadow prediction recording failed. Source snapshots are published independently; previous monitoring artifacts retained.' >> "$GITHUB_STEP_SUMMARY"
           exit 1

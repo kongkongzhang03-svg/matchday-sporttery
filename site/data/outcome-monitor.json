@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modelId": "outcome-v4-1b71cf7c73ef",
+  "status": "shadow",
+  "updatedAt": "2026-12-07T06:23:16.677Z",
+  "windowMinutes": [
+    15,
+    120
+  ],
+  "total": 0,
+  "pending": 0,
+  "settled": 0,
+  "excluded": [],
+  "metrics": {
+    "baseline": null,
+    "candidate": null,
+    "market": null
+  },
+  "note": "Prospective records are separate from historical replay. No automatic model promotion."
+}

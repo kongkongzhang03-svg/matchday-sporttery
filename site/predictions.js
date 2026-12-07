@@ -3,6 +3,10 @@
 (() => {
   const outcome=(h,a)=>h>a?0:h===a?1:2;
   const normalize=a=>{const total=a.reduce((s,v)=>s+v,0);return a.map(v=>v/total);};
+  const blendOutcomes=(statistical,market,{marketWeight=0,temperature=1,drawBias=0}={})=>{
+    const mixed=market?statistical.map((v,i)=>(1-marketWeight)*v+marketWeight*market[i]):statistical;
+    return normalize(mixed.map((v,i)=>Math.exp(Math.log(Math.max(v,1e-12))/temperature+(i===1?drawBias:0))));
+  };
   const roundPercent=a=>{const p=a.map(v=>Math.round(v*1000)/10);p[p.indexOf(Math.max(...p))]+=100-p.reduce((s,v)=>s+v,0);return p.map(v=>Math.round(v*10)/10);};
   const poisson=lambda=>{const p=[Math.exp(-lambda)];for(let i=1;i<=15;i++)p.push(p[i-1]*lambda/i);return p;};
   function create(matches,now=Date.now(),options={}) {
@@ -41,16 +45,16 @@
       lh=Math.min(4.5,Math.max(.2,lh*cfg.goalScale));la=Math.min(4.5,Math.max(.2,la*cfg.goalScale));
       const hp=poisson(lh),ap=poisson(la),grid=[],raw=[0,0,0];
       hp.forEach((ph,i)=>ap.forEach((pa,j)=>{const correction=i===0&&j===0?1-lh*la*cfg.rho:i===0&&j===1?1+lh*cfg.rho:i===1&&j===0?1+la*cfg.rho:i===1&&j===1?1-cfg.rho:1;const p=Math.pow(ph*pa*Math.max(.001,correction),1/cfg.scoreTemperature),o=outcome(i,j);grid.push({home:i,away:j,p,outcome:o});raw[o]+=p;}));
-      const statistical=normalize(raw),mixed=market?statistical.map((v,i)=>(1-cfg.marketWeight)*v+cfg.marketWeight*market[i]):statistical;
-      const blend=normalize(mixed.map((v,i)=>Math.exp(Math.log(Math.max(v,1e-12))/cfg.temperature+(i===1?cfg.drawBias:0))));
+      const statistical=normalize(raw),blend=blendOutcomes(statistical,market,cfg);
       grid.forEach(v=>v.p=v.p/raw[v.outcome]*blend[v.outcome]);grid.sort((x,y)=>y.p-x.p);
       const best=blend.indexOf(Math.max(...blend));
       const result={...base,available:true,rawProbabilities:blend,probabilities:roundPercent(blend),best,score:cfg.scoreMode==='modal'?grid[0]:grid.find(v=>v.outcome===best),alternatives:grid.slice(0,3),expectedGoals:[lh,la],sample:past.length};
       if(cfg.includeGrid)result.grid=grid;
+      if(cfg.includeStatistical)result.statisticalProbabilities=statistical;
       if(cfg.scoreMode==='modal')reasons.push(`比分取整个分布中概率最高的一项，可能与汇总的胜平负倾向不同；进球缩放 ${cfg.goalScale.toFixed(2)}，低比分相关修正 ${cfg.rho.toFixed(2)}，比分温度 ${cfg.scoreTemperature.toFixed(2)}。`);
-      reasons.push(`以此前 ${past.length} 场联赛估计主客场基准；近期进失球向联赛均值收缩，预期进球约 ${lh.toFixed(2)} : ${la.toFixed(2)}。${cfg.marketWeight>0&&market?`统计模型 ${(1-cfg.marketWeight)*100}% + 赔率参考 ${cfg.marketWeight*100}%。`:'统计模型权重 100%；赔率仅作对照（缺少历史赛前报价，未验证融合权重）。'} 概率校准温度 ${cfg.temperature.toFixed(2)}，平局修正 ${cfg.drawBias.toFixed(2)}。`);
+      reasons.push(`以此前 ${past.length} 场联赛估计主客场基准；近期进失球向联赛均值收缩，预期进球约 ${lh.toFixed(2)} : ${la.toFixed(2)}。${cfg.marketWeight>0&&market?`统计模型 ${(1-cfg.marketWeight)*100}% + 赔率参考 ${cfg.marketWeight*100}%。`:'统计模型权重 100%；赔率仅作对照（历史赔率融合尚未验证出可靠改善）。'} 概率校准温度 ${cfg.temperature.toFixed(2)}，平局修正 ${cfg.drawBias.toFixed(2)}。`);
       cache.set(m.id,result);return result;
     };
   }
-  const api={create};if(typeof module!=='undefined'&&module.exports)module.exports=api;else window.MATCHDAY_PREDICTIONS=api;
+  const api={create,blendOutcomes};if(typeof module!=='undefined'&&module.exports)module.exports=api;else window.MATCHDAY_PREDICTIONS=api;
 })();

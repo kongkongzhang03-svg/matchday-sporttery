@@ -13,3 +13,5 @@
 @media(max-width:600px){#nl-badge-frame{bottom:calc(66px + env(safe-area-inset-bottom))!important}.toast{bottom:calc(145px + env(safe-area-inset-bottom))}}
 .score-research summary{min-height:44px;padding:10px 0;cursor:pointer}.score-research h3{margin:8px 0}.score-research .table-wrap{margin-top:12px;max-width:100%}.score-research a{text-decoration:underline;text-underline-offset:3px}
 .score-research table{min-width:760px}.score-research table th,.score-research table td{white-space:nowrap;padding:12px 16px}.score-research table th:first-child,.score-research table td:first-child{min-width:130px}
+
+.outcome-research h3{margin:6px 0 12px}.outcome-research .table-wrap{max-width:100%;margin:12px 0}.outcome-research table{min-width:720px}.outcome-research table th,.outcome-research table td{white-space:nowrap;padding:12px 16px}.outcome-research summary,.older-research>summary{min-height:44px;padding:10px 0;cursor:pointer}.outcome-research a{text-decoration:underline;text-underline-offset:3px}.older-research{margin-top:16px;border-top:1px solid var(--line);padding-top:10px}

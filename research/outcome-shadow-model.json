@@ -1,0 +1,32 @@
+{
+  "version": "outcome-v4-1b71cf7c73ef",
+  "status": "shadow",
+  "primaryTask": "home/draw/away",
+  "parameters": {
+    "recent": 8,
+    "shrink": 1,
+    "h2hWeight": 0,
+    "marketWeight": 1,
+    "temperature": 0.9,
+    "drawBias": -0.15
+  },
+  "baselineParameters": {
+    "recent": 12,
+    "shrink": 1,
+    "h2hWeight": 0,
+    "marketWeight": 0,
+    "temperature": 1,
+    "drawBias": 0
+  },
+  "trainingHashes": {
+    "history": "cde086bba9948a833a8bc54e9fc775ae2dc1f808ea968a319be99f8deae0287c",
+    "openingOdds": "eb018485131ac070e0b1467eeff8623bc24758cc89ed3d462fa197fd091aaf37"
+  },
+  "engineSHA256": "42a08f90392fd50688d64cfd3f3e4105fd4b7e608db777614ede61666edbc783",
+  "prospectiveWindow": {
+    "minLeadMinutes": 15,
+    "maxLeadMinutes": 120,
+    "maxQuoteAgeMinutes": 30
+  },
+  "promotionAutomatic": false
+}
