@@ -2,19 +2,301 @@
   "version": 1,
   "modelId": "outcome-v4-1b71cf7c73ef",
   "status": "shadow",
-  "updatedAt": "2026-12-07T18:42:17.665Z",
+  "updatedAt": "2026-12-07T20:11:37.053Z",
   "windowMinutes": [
     15,
     120
   ],
   "total": 3,
-  "pending": 3,
-  "settled": 0,
+  "pending": 2,
+  "settled": 1,
   "excluded": [],
   "metrics": {
-    "baseline": null,
-    "candidate": null,
-    "market": null
+    "baseline": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1,
+      "logLoss": 0.877042262657615,
+      "brier": 0.5173653550396962,
+      "ece": 0.5839884533174399,
+      "classECE": 0.38932563554495997,
+      "confusion": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "byClass": [
+        {
+          "label": "home",
+          "support": 1,
+          "predicted": 1,
+          "correct": 1,
+          "precision": 1,
+          "recall": 1,
+          "ece": 0.5839884533174399,
+          "reliability": [
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 1,
+              "confidence": 0.41601154668256013,
+              "hits": 1,
+              "frequency": 1
+            }
+          ]
+        },
+        {
+          "label": "draw",
+          "support": 0,
+          "predicted": 0,
+          "correct": 0,
+          "precision": null,
+          "recall": null,
+          "ece": 0.23813522264104134,
+          "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 1,
+              "confidence": 0.23813522264104134,
+              "hits": 0,
+              "frequency": 0
+            }
+          ]
+        },
+        {
+          "label": "away",
+          "support": 0,
+          "predicted": 0,
+          "correct": 0,
+          "precision": null,
+          "recall": null,
+          "ece": 0.3458532306763986,
+          "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 1,
+              "confidence": 0.3458532306763986,
+              "hits": 0,
+              "frequency": 0
+            }
+          ]
+        }
+      ],
+      "reliability": [
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 1,
+          "confidence": 0.41601154668256013,
+          "hits": 1,
+          "frequency": 1
+        }
+      ]
+    },
+    "candidate": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1,
+      "logLoss": 0.8307959049294371,
+      "brier": 0.479282284800891,
+      "ece": 0.5642976293806533,
+      "classECE": 0.37619841958710215,
+      "confusion": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "byClass": [
+        {
+          "label": "home",
+          "support": 1,
+          "predicted": 1,
+          "correct": 1,
+          "precision": 1,
+          "recall": 1,
+          "ece": 0.5642976293806533,
+          "reliability": [
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 1,
+              "confidence": 0.4357023706193467,
+              "hits": 1,
+              "frequency": 1
+            }
+          ]
+        },
+        {
+          "label": "draw",
+          "support": 0,
+          "predicted": 0,
+          "correct": 0,
+          "precision": null,
+          "recall": null,
+          "ece": 0.2535606789173058,
+          "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 1,
+              "confidence": 0.2535606789173058,
+              "hits": 0,
+              "frequency": 0
+            }
+          ]
+        },
+        {
+          "label": "away",
+          "support": 0,
+          "predicted": 0,
+          "correct": 0,
+          "precision": null,
+          "recall": null,
+          "ece": 0.31073695046334737,
+          "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 1,
+              "confidence": 0.31073695046334737,
+              "hits": 0,
+              "frequency": 0
+            }
+          ]
+        }
+      ],
+      "reliability": [
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 1,
+          "confidence": 0.4357023706193467,
+          "hits": 1,
+          "frequency": 1
+        }
+      ]
+    },
+    "market": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1,
+      "logLoss": 0.8923381118152054,
+      "brier": 0.5227873078035942,
+      "ece": 0.5903032847098333,
+      "classECE": 0.39353552313988877,
+      "confusion": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "byClass": [
+        {
+          "label": "home",
+          "support": 1,
+          "predicted": 1,
+          "correct": 1,
+          "precision": 1,
+          "recall": 1,
+          "ece": 0.5903032847098333,
+          "reliability": [
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 1,
+              "confidence": 0.40969671529016677,
+              "hits": 1,
+              "frequency": 1
+            }
+          ]
+        },
+        {
+          "label": "draw",
+          "support": 0,
+          "predicted": 0,
+          "correct": 0,
+          "precision": null,
+          "recall": null,
+          "ece": 0.2880680029383985,
+          "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 1,
+              "confidence": 0.2880680029383985,
+              "hits": 0,
+              "frequency": 0
+            }
+          ]
+        },
+        {
+          "label": "away",
+          "support": 0,
+          "predicted": 0,
+          "correct": 0,
+          "precision": null,
+          "recall": null,
+          "ece": 0.30223528177143455,
+          "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 1,
+              "confidence": 0.30223528177143455,
+              "hits": 0,
+              "frequency": 0
+            }
+          ]
+        }
+      ],
+      "reliability": [
+        {
+          "lower": 0.4,
+          "upper": 0.6,
+          "n": 1,
+          "confidence": 0.40969671529016677,
+          "hits": 1,
+          "frequency": 1
+        }
+      ]
+    }
   },
   "note": "Prospective records are separate from historical replay. No automatic model promotion."
 }
