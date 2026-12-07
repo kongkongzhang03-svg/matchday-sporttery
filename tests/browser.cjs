@@ -51,6 +51,22 @@ const path=require('node:path');
     await page.locator('[data-view=overview]').click();
     dataset.matches[0]={...example,id:'992',listObservedAt:new Date(Date.now()-3600000).toISOString()};health.feeds.fixtures.lastSuccessAt=dataset.matches[0].listObservedAt;
     await page.locator('#refreshButton').click();await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);assert.equal(await page.locator('[data-bet="992,0"]').first().isDisabled(),true);assert.match(await page.locator('#sourceBanner').textContent(),/超过 30 分钟/);
+    assert.equal(await page.locator('.fixture').count(),1); // Stale data must remain visible.
+    assert.equal(await page.locator('#metricTotal').textContent(),'01');
+    assert.equal(await page.locator('#metricFinished').textContent(),'00');
+    assert.match(await page.locator('#predictionAvailability').textContent(),/仍可查看比赛/);
+    assert.match(await page.locator('#topStatus').textContent(),/更新延迟/);
+    await page.route('**/matches.json*',route=>route.abort());
+    await page.locator('#refreshButton').click();await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);
+    assert.equal(await page.locator('.fixture').count(),1); // Transient fetch failures cannot clear loaded matches.
+    assert.match(await page.locator('#sourceBanner').textContent(),/继续展示上次/);
+    await page.unroute('**/matches.json*');await page.route('**/matches.json*',route=>route.fulfill({json:dataset}));
+    await page.locator('#search').fill('不存在的球队');
+    assert.equal(await page.locator('.fixture').count(),0);
+    assert.match(await page.locator('#fixtures').textContent(),/仍有 1 场/);
+    await page.locator('[data-reset-filters]').click();await page.waitForSelector('.fixture');
+    assert.equal(await page.locator('#search').inputValue(),'');
+    await page.locator('[data-view=overview]').click();
     dataset.matches[0]={...example,status:'live',score:[1,0],displayClock:"62'",inCurrentList:false};health.feeds.fixtures.lastSuccessAt=now;
     await page.locator('#refreshButton').click();await page.waitForFunction(()=>document.querySelector('#refreshButton').disabled===false);
     assert.equal(await page.locator('.fixture').count(),0); // Live games are no longer offered as pregame markets.

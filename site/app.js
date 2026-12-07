@@ -31,14 +31,15 @@ function renderHealth() {
   const banner=$('#sourceBanner'), feeds=health.feeds||{}, complete=health.status==='ok', latest=feeds.fixtures?.lastSuccessAt;
   const stale=!fresh(latest), missing=!data.matches.length;
   banner.className='source-banner '+(!complete||stale?(missing?'error':'warning'):'');
-  const message=health.status==='loading'?'正在读取已发布的数据快照…':health.status==='load-error'?'无法读取网站数据文件，请稍后刷新。':health.status==='pending'?'等待首次抓取成功；当前没有真实赛事数据。':!complete?(missing?'ESPN 接口抓取失败，尚未取得真实赛事数据。':'ESPN 数据同步未全部成功，保留上次成功快照。'):stale?'数据已超过 30 分钟未更新，暂停新增积分预测。':'正在展示 ESPN 最近一次成功采集的数据。';
+  const message=health.status==='loading'?'正在读取已发布的数据快照…':health.status==='load-error'?(missing?'暂时无法读取网站数据文件，请稍后刷新。':'本次读取失败，继续展示上次成功读取的比赛和赔率。'):health.status==='pending'?'等待首次抓取成功；当前没有真实赛事数据。':!complete?(missing?'ESPN 接口抓取失败，尚未取得真实赛事数据。':'ESPN 数据同步未全部成功，保留上次成功快照。'):stale?'更新延迟：数据已超过 30 分钟未更新。比赛、赔率和模型分析仍可查看，仅暂停新增积分预测。':'正在展示 ESPN 最近一次成功采集的数据。';
   const delayed=health.lastAttemptAt && Date.now()-Date.parse(health.lastAttemptAt)>20*60*1000;
   banner.innerHTML=`${esc(message)}<small>最近尝试抓取：${esc(health.lastAttemptAt?timeText(health.lastAttemptAt):'暂无记录')}${delayed?' · 已超过计划间隔，请查看任务运行记录':''}<br>赛程检查成功：${esc(timeText(latest))} · 历史缓存最早校验：${esc(timeText(feeds.results?.lastSuccessAt))}（北京时间）<br>计划每 10 分钟采集；本页每分钟检查新快照。任务可能延迟。${Object.values(feeds).filter(f=>f.status==='error').map(f=>' '+esc(f.error)).join('')} <a href="https://github.com/kongkongzhang03-svg/matchday-sporttery/actions/workflows/sync-data.yml" target="_blank" rel="noopener noreferrer">查看任务运行记录</a></small>`;
-  $('#topStatus').textContent=health.status==='loading'?'读取中':missing?'等待真实数据':(!complete||stale)?'数据异常 / 已过期':'ESPN 数据快照';
+  $('#topStatus').textContent=health.status==='loading'?'读取中':missing?'等待真实数据':!complete?'读取异常 · 保留快照':stale?'更新延迟 · 保留快照':'ESPN 数据快照';
 }
 function renderMetrics() {
   const available=data.matches.filter(offered);
   $('#metricTotal').textContent=String(available.length).padStart(2,'0');$('#metricFinished').textContent=String(available.filter(canPredict).length).padStart(2,'0');$('#metricUpcoming').textContent=String(new Set(available.flatMap(m=>[m.home.id,m.away.id])).size).padStart(2,'0');$('#leagueCount').textContent=`${new Set(available.map(m=>m.league)).size} 个联赛`;
+  $('#predictionAvailability').textContent=available.length&&!available.some(canPredict)?'新鲜度不足，仍可查看比赛':'赔率与数据有效';
   $('#allCount').textContent=available.length;$('#balance').textContent=fmt(account.balance);$('#favCount').textContent=available.filter(m=>account.favorites.includes(m.id)).length;$('#metricPredictions').textContent=String(account.records.length).padStart(2,'0');$('#metricPending').textContent=`${account.records.filter(r=>r.status==='pending').length} 条待结算`;
 }
 function forecastCard(m) {
@@ -50,7 +51,12 @@ function renderFixtures() {
   $('#fixtureCount').textContent=`${list.length} / ${all.length} 场`;
   if (!list.some(m=>m.id===selected)) selected=list[0]?.id??null;
   $('#detailSection').hidden=!selected||view==='records';
-  if(!list.length) {$('#fixtures').innerHTML=`<div class="empty no-data-splash"><h2>${data.matches.length?(data.matches.some(offered)?'没有符合筛选条件的比赛':'暂无已开赔率的赛前比赛'):'等待真实数据连接'}</h2><p>${data.matches.length?'仅展示未开赛且有完整胜平负赔率的比赛，可调整筛选或等待下一次更新。':'还没有成功采集到真实赛程。访问防护或网络异常不会被替换为模拟数据。'}</p><p class="meta">${data.matches.length?'已关注比赛也受当前日期和联赛筛选影响。':'可先体验独立演示版；真实看板将在成功同步后显示球队、赔率与赛果。'}</p><a class="primary" style="display:inline-block;margin-top:12px" href="demo.html">查看独立演示版</a></div>`;return;}
+  if(!list.length) {
+    const available=data.matches.filter(offered).length;
+    const title=!data.matches.length?'等待真实数据连接':available?(view==='favorites'?'当前没有符合条件的已关注比赛':'没有符合筛选条件的比赛'):'暂无已开赔率的赛前比赛';
+    const explanation=!data.matches.length?'暂未读取到真实赛程，请查看上方的数据连接状态。':available?`当前快照仍有 ${available} 场带赔率的赛前比赛；日期、联赛、搜索或关注条件限制了显示范围。`:'当前采集范围内暂无符合条件的比赛。比赛开赛后会从赛前列表移除，历史数据仍保留用于分析和评分。';
+    $('#fixtures').innerHTML=`<div class="empty no-data-splash"><h2>${title}</h2><p>${explanation}</p>${available?'<button class="primary" data-reset-filters="true">清除筛选，查看全部赔率赛事</button>':'<p class="meta">仅展示未开赛且有完整胜平负赔率的真实比赛；本页会自动检查下一份快照。</p>'}${!data.matches.length?'<a class="text-button" href="demo.html">查看独立演示版</a>':''}</div>`;return;
+  }
   $('#fixtures').innerHTML=list.map(m=>`<article class="fixture ${m.id===selected?'selected':''}"><div class="fixture-top"><span>${esc(m.league)} · ${esc(m.number)}</span><button class="favorite ${account.favorites.includes(m.id)?'on':''}" data-favorite="${esc(m.id)}" aria-label="${account.favorites.includes(m.id)?'取消关注':'关注'}${esc(matchNames(m))}" aria-pressed="${account.favorites.includes(m.id)}">${icon('star')}</button></div><small>${esc(timeText(m.kickoff))} · ${statusText(m)}</small><button class="match-select" data-select="${esc(m.id)}" aria-pressed="${m.id===selected}" aria-label="查看${esc(matchNames(m))}详情"><span class="team-row">${badge(m.home)}<span>${esc(m.home.name)}</span><b>${m.score?.[0]??'—'}</b></span><span class="team-row">${badge(m.away,1)}<span>${esc(m.away.name)}</span><b>${m.score?.[1]??'—'}</b></span></button><div class="odds">${labels.map((l,i)=>`<button class="odd" data-bet="${esc(m.id)},${i}" ${canPredict(m)?'':'disabled'} aria-label="${esc(matchNames(m))}${l}积分预测"><span>${l}</span><b>${m.odds?.[i]?.toFixed(2)??'—'}</b></button>`).join('')}</div><div class="odds-update">${canPredict(m)?'胜平负赔率 · 可保存本地积分预测':'赔率仅供查询 · 当前不可提交预测'}</div>${forecastCard(m)}</article>`).join('');
   if(view!=='overview'&&list.length<all.length)$('#fixtures').insertAdjacentHTML('beforeend','<button class="load-button" style="grid-column:1/-1" data-more="true">再显示 60 场</button>');
 }
@@ -139,6 +145,7 @@ function openBet(id,outcome) {
 }
 function estimate(){const n=Number($('#stake').value);$('#estimatedReturn').textContent=selectedBet&&Number.isFinite(n)&&n>=10?fmt(Math.round(n*selectedBet.odds*100)/100)+' 积分':'—';}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
+  if(b.dataset.resetFilters){$('#dateFilter').value='';$('#leagueFilter').value='';$('#search').value='';navigate('matches');return;}
   if(b.dataset.more){visibleLimit+=60;renderFixtures();return;}
   if(b.dataset.view){navigate(b.dataset.view);return;}
   if(b.dataset.select){selected=b.dataset.select;renderFixtures();renderDetail();if(matchMedia('(max-width:960px)').matches)$('#detailSection').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});}
