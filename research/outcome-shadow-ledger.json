@@ -1,6 +1,54 @@
 {
   "version": 1,
   "modelId": "outcome-v4-1b71cf7c73ef",
-  "records": [],
-  "updatedAt": "2026-12-07T14:44:54.513Z"
+  "records": [
+    {
+      "id": "espn:401875011",
+      "forecast": {
+        "id": "espn:401875011",
+        "league": "意甲",
+        "home": {
+          "id": "espn:17530",
+          "name": "Venezia"
+        },
+        "away": {
+          "id": "espn:3997",
+          "name": "Sassuolo"
+        },
+        "kickoff": "2026-12-08T01:30:00+08:00",
+        "recordedAt": "2026-12-07T15:47:58.227Z",
+        "quoteObservedAt": "2026-12-07T15:47:57+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.25,
+          3.2,
+          3.05
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "268c92202fd0012f346adc508750babbc6b0c7e1cb264f3aa30c4a2ce20eabe5",
+        "sourceObservedAt": "2026-12-07T15:47:57+00:00",
+        "leadMinutes": 102.02955,
+        "baseline": [
+          0.41601154668256013,
+          0.23813522264104134,
+          0.3458532306763986
+        ],
+        "candidate": [
+          0.4357023706193467,
+          0.2535606789173058,
+          0.31073695046334737
+        ],
+        "market": [
+          0.40969671529016677,
+          0.2880680029383985,
+          0.30223528177143455
+        ]
+      },
+      "forecastSHA256": "9baeac2d23203ae9646ef09a4bf5018116fce9ae1452ea2f28ed5c5e00ca2fa7",
+      "status": "pending",
+      "committedBeforeResult": false
+    }
+  ],
+  "updatedAt": "2026-12-07T15:47:58.227Z"
 }
