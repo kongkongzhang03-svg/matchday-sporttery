@@ -152,7 +152,195 @@
       "forecastSHA256": "acd9daff2ec8063b9dc42879d9c2c596f70ec8e4b16cdc94b67b1b2e3983f78d",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884704",
+      "forecast": {
+        "id": "espn:401884704",
+        "league": "德甲",
+        "home": {
+          "id": "espn:127",
+          "name": "Hamburg SV"
+        },
+        "away": {
+          "id": "espn:133",
+          "name": "Schalke 04"
+        },
+        "kickoff": "2026-12-12T03:30:00+08:00",
+        "recordedAt": "2026-12-11T18:27:10.753Z",
+        "quoteObservedAt": "2026-12-11T18:27:10+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.15,
+          3.4,
+          3.1
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "fd0f7f5ebf7daa7d439b5d760c53ad96275189e57ee75aaf7be6144c265bd083",
+        "sourceObservedAt": "2026-12-11T18:27:10+00:00",
+        "leadMinutes": 62.82078333333333,
+        "baseline": [
+          0.4730682105028386,
+          0.2521014816872185,
+          0.2748303078099429
+        ],
+        "candidate": [
+          0.4580508204822005,
+          0.23692638586676348,
+          0.3050227936510361
+        ],
+        "market": [
+          0.4299408525392617,
+          0.2718743626351214,
+          0.298184784825617
+        ]
+      },
+      "forecastSHA256": "6da76ce2649b84b990a1722825d06599e20e66f326e909c2580a223158d17f0c",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401874775",
+      "forecast": {
+        "id": "espn:401874775",
+        "league": "意甲",
+        "home": {
+          "id": "espn:118",
+          "name": "Udinese"
+        },
+        "away": {
+          "id": "espn:4057",
+          "name": "Frosinone"
+        },
+        "kickoff": "2026-12-12T03:45:00+08:00",
+        "recordedAt": "2026-12-11T18:27:10.753Z",
+        "quoteObservedAt": "2026-12-11T18:27:10+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.9,
+          3.45,
+          2.25
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "fd0f7f5ebf7daa7d439b5d760c53ad96275189e57ee75aaf7be6144c265bd083",
+        "sourceObservedAt": "2026-12-11T18:27:10+00:00",
+        "leadMinutes": 77.82078333333334,
+        "baseline": [
+          0.26673410739433306,
+          0.20980524391133018,
+          0.5234606486943367
+        ],
+        "candidate": [
+          0.3294440245449815,
+          0.23379555144887562,
+          0.43676042400614284
+        ],
+        "market": [
+          0.31954306884841005,
+          0.26860142019141714,
+          0.41185551096017287
+        ]
+      },
+      "forecastSHA256": "f024a163812d6fd0dcd98d9c1ce13f0dad2bc2451cef7dbc26c62f33f3d9b840",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401876375",
+      "forecast": {
+        "id": "espn:401876375",
+        "league": "法甲",
+        "home": {
+          "id": "espn:172",
+          "name": "AJ Auxerre"
+        },
+        "away": {
+          "id": "espn:179",
+          "name": "Toulouse"
+        },
+        "kickoff": "2026-12-12T03:45:00+08:00",
+        "recordedAt": "2026-12-11T18:27:10.753Z",
+        "quoteObservedAt": "2026-12-11T18:27:10+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          4.2,
+          3.8,
+          1.833333
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "fd0f7f5ebf7daa7d439b5d760c53ad96275189e57ee75aaf7be6144c265bd083",
+        "sourceObservedAt": "2026-12-11T18:27:10+00:00",
+        "leadMinutes": 77.82078333333334,
+        "baseline": [
+          0.3242652373366353,
+          0.24310271122372648,
+          0.43263205143963834
+        ],
+        "candidate": [
+          0.22351941972703412,
+          0.21501378498445212,
+          0.5614667952885137
+        ],
+        "market": [
+          0.22747059229173636,
+          0.25141486516455075,
+          0.5211145425437129
+        ]
+      },
+      "forecastSHA256": "cb09cc4a0f34027bd50884359b559ced5ad90a55d3fc43e41dfdd187b67ac09a",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882773",
+      "forecast": {
+        "id": "espn:401882773",
+        "league": "西甲",
+        "home": {
+          "id": "espn:3751",
+          "name": "Elche"
+        },
+        "away": {
+          "id": "espn:243",
+          "name": "Sevilla"
+        },
+        "kickoff": "2026-12-12T04:00:00+08:00",
+        "recordedAt": "2026-12-11T18:27:10.753Z",
+        "quoteObservedAt": "2026-12-11T18:27:10+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          4.1,
+          3.6,
+          1.909091
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "fd0f7f5ebf7daa7d439b5d760c53ad96275189e57ee75aaf7be6144c265bd083",
+        "sourceObservedAt": "2026-12-11T18:27:10+00:00",
+        "leadMinutes": 92.82078333333334,
+        "baseline": [
+          0.40589716787407804,
+          0.24642963743104299,
+          0.347673194694879
+        ],
+        "candidate": [
+          0.23081353126566542,
+          0.22954833937681177,
+          0.5396381293575228
+        ],
+        "market": [
+          0.2332901370229771,
+          0.26569154494283503,
+          0.501018318034188
+        ]
+      },
+      "forecastSHA256": "c370b303d1130bf6e95d095c3f3712bcdb0e14cfdf9a2e09929eabcef9ff0397",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-11T17:06:05.235Z"
+  "updatedAt": "2026-12-11T18:27:10.753Z"
 }
