@@ -2,24 +2,24 @@
   "version": 1,
   "modelId": "outcome-v4-1b71cf7c73ef",
   "status": "shadow",
-  "updatedAt": "2026-12-11T20:56:21.737Z",
+  "updatedAt": "2026-12-11T21:55:05.386Z",
   "windowMinutes": [
     15,
     120
   ],
   "total": 7,
-  "pending": 6,
-  "settled": 1,
+  "pending": 5,
+  "settled": 2,
   "excluded": [],
   "metrics": {
     "baseline": {
-      "n": 1,
+      "n": 2,
       "correct": 1,
-      "accuracy": 1,
-      "logLoss": 0.877042262657615,
-      "brier": 0.5173653550396962,
-      "ece": 0.5839884533174399,
-      "classECE": 0.38932563554495997,
+      "accuracy": 0.5,
+      "logLoss": 1.1388605177159152,
+      "brier": 0.6854314037897731,
+      "ece": 0.08904564272168092,
+      "classECE": 0.23117547512375922,
       "confusion": [
         [
           1,
@@ -27,7 +27,7 @@
           0
         ],
         [
-          0,
+          1,
           0,
           0
         ],
@@ -41,38 +41,38 @@
         {
           "label": "home",
           "support": 1,
-          "predicted": 1,
+          "predicted": 2,
           "correct": 1,
-          "precision": 1,
+          "precision": 0.5,
           "recall": 1,
-          "ece": 0.5839884533174399,
+          "ece": 0.08904564272168092,
           "reliability": [
             {
               "lower": 0.4,
               "upper": 0.6,
-              "n": 1,
-              "confidence": 0.41601154668256013,
+              "n": 2,
+              "confidence": 0.4109543572783191,
               "hits": 1,
-              "frequency": 1
+              "frequency": 0.5
             }
           ]
         },
         {
           "label": "draw",
-          "support": 0,
+          "support": 1,
           "predicted": 0,
           "correct": 0,
           "precision": null,
-          "recall": null,
-          "ece": 0.23813522264104134,
+          "recall": 0,
+          "ece": 0.25771756996395784,
           "reliability": [
             {
               "lower": 0.2,
               "upper": 0.4,
-              "n": 1,
-              "confidence": 0.23813522264104134,
-              "hits": 0,
-              "frequency": 0
+              "n": 2,
+              "confidence": 0.24228243003604216,
+              "hits": 1,
+              "frequency": 0.5
             }
           ]
         },
@@ -83,13 +83,13 @@
           "correct": 0,
           "precision": null,
           "recall": null,
-          "ece": 0.3458532306763986,
+          "ece": 0.3467632126856388,
           "reliability": [
             {
               "lower": 0.2,
               "upper": 0.4,
-              "n": 1,
-              "confidence": 0.3458532306763986,
+              "n": 2,
+              "confidence": 0.3467632126856388,
               "hits": 0,
               "frequency": 0
             }
@@ -100,21 +100,21 @@
         {
           "lower": 0.4,
           "upper": 0.6,
-          "n": 1,
-          "confidence": 0.41601154668256013,
+          "n": 2,
+          "confidence": 0.4109543572783191,
           "hits": 1,
-          "frequency": 1
+          "frequency": 0.5
         }
       ]
     },
     "candidate": {
-      "n": 1,
+      "n": 2,
       "correct": 1,
-      "accuracy": 1,
-      "logLoss": 0.8307959049294371,
-      "brier": 0.479282284800891,
-      "ece": 0.5642976293806533,
-      "classECE": 0.37619841958710215,
+      "accuracy": 0.5,
+      "logLoss": 1.1512187737486528,
+      "brier": 0.7086811215148661,
+      "ece": 0.012329750011565277,
+      "classECE": 0.3603962036955119,
       "confusion": [
         [
           1,
@@ -124,7 +124,7 @@
         [
           0,
           0,
-          0
+          1
         ],
         [
           0,
@@ -140,8 +140,16 @@
           "correct": 1,
           "precision": 1,
           "recall": 1,
-          "ece": 0.5642976293806533,
+          "ece": 0.39755558032315935,
           "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 1,
+              "confidence": 0.23081353126566542,
+              "hits": 0,
+              "frequency": 0
+            },
             {
               "lower": 0.4,
               "upper": 0.6,
@@ -154,37 +162,45 @@
         },
         {
           "label": "draw",
-          "support": 0,
+          "support": 1,
           "predicted": 0,
           "correct": 0,
           "precision": null,
-          "recall": null,
-          "ece": 0.2535606789173058,
+          "recall": 0,
+          "ece": 0.2584454908529412,
           "reliability": [
             {
               "lower": 0.2,
               "upper": 0.4,
-              "n": 1,
-              "confidence": 0.2535606789173058,
-              "hits": 0,
-              "frequency": 0
+              "n": 2,
+              "confidence": 0.24155450914705878,
+              "hits": 1,
+              "frequency": 0.5
             }
           ]
         },
         {
           "label": "away",
           "support": 0,
-          "predicted": 0,
+          "predicted": 1,
           "correct": 0,
-          "precision": null,
+          "precision": 0,
           "recall": null,
-          "ece": 0.31073695046334737,
+          "ece": 0.42518753991043506,
           "reliability": [
             {
               "lower": 0.2,
               "upper": 0.4,
               "n": 1,
               "confidence": 0.31073695046334737,
+              "hits": 0,
+              "frequency": 0
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 1,
+              "confidence": 0.5396381293575228,
               "hits": 0,
               "frequency": 0
             }
@@ -195,21 +211,21 @@
         {
           "lower": 0.4,
           "upper": 0.6,
-          "n": 1,
-          "confidence": 0.4357023706193467,
+          "n": 2,
+          "confidence": 0.4876702499884347,
           "hits": 1,
-          "frequency": 1
+          "frequency": 0.5
         }
       ]
     },
     "market": {
-      "n": 1,
+      "n": 2,
       "correct": 1,
-      "accuracy": 1,
-      "logLoss": 0.8923381118152054,
-      "brier": 0.5227873078035942,
-      "ece": 0.5903032847098333,
-      "classECE": 0.39353552313988877,
+      "accuracy": 0.5,
+      "logLoss": 1.10887868017818,
+      "brier": 0.6837199290050204,
+      "ece": 0.044642483337822614,
+      "classECE": 0.34551457894286647,
       "confusion": [
         [
           1,
@@ -219,7 +235,7 @@
         [
           0,
           0,
-          0
+          1
         ],
         [
           0,
@@ -235,8 +251,16 @@
           "correct": 1,
           "precision": 1,
           "recall": 1,
-          "ece": 0.5903032847098333,
+          "ece": 0.4117967108664052,
           "reliability": [
+            {
+              "lower": 0.2,
+              "upper": 0.4,
+              "n": 1,
+              "confidence": 0.2332901370229771,
+              "hits": 0,
+              "frequency": 0
+            },
             {
               "lower": 0.4,
               "upper": 0.6,
@@ -249,37 +273,45 @@
         },
         {
           "label": "draw",
-          "support": 0,
+          "support": 1,
           "predicted": 0,
           "correct": 0,
           "precision": null,
-          "recall": null,
-          "ece": 0.2880680029383985,
+          "recall": 0,
+          "ece": 0.2231202260593832,
           "reliability": [
             {
               "lower": 0.2,
               "upper": 0.4,
-              "n": 1,
-              "confidence": 0.2880680029383985,
-              "hits": 0,
-              "frequency": 0
+              "n": 2,
+              "confidence": 0.2768797739406168,
+              "hits": 1,
+              "frequency": 0.5
             }
           ]
         },
         {
           "label": "away",
           "support": 0,
-          "predicted": 0,
+          "predicted": 1,
           "correct": 0,
-          "precision": null,
+          "precision": 0,
           "recall": null,
-          "ece": 0.30223528177143455,
+          "ece": 0.40162679990281125,
           "reliability": [
             {
               "lower": 0.2,
               "upper": 0.4,
               "n": 1,
               "confidence": 0.30223528177143455,
+              "hits": 0,
+              "frequency": 0
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.6,
+              "n": 1,
+              "confidence": 0.501018318034188,
               "hits": 0,
               "frequency": 0
             }
@@ -290,10 +322,10 @@
         {
           "lower": 0.4,
           "upper": 0.6,
-          "n": 1,
-          "confidence": 0.40969671529016677,
+          "n": 2,
+          "confidence": 0.4553575166621774,
           "hits": 1,
-          "frequency": 1
+          "frequency": 0.5
         }
       ]
     }
