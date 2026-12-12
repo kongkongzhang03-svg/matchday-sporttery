@@ -350,7 +350,54 @@
       ],
       "settledAt": "2026-12-11T21:55:05.386Z",
       "resultObservedAt": "2026-12-11T21:55:04+00:00"
+    },
+    {
+      "id": "espn:401882771",
+      "forecast": {
+        "id": "espn:401882771",
+        "league": "西甲",
+        "home": {
+          "id": "espn:1538",
+          "name": "Levante"
+        },
+        "away": {
+          "id": "espn:96",
+          "name": "Alavés"
+        },
+        "kickoff": "2026-12-12T21:00:00+08:00",
+        "recordedAt": "2026-12-12T11:02:48.027Z",
+        "quoteObservedAt": "2026-12-12T11:02:47+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.7,
+          3.5,
+          2.55
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "547d370436250370443a84168fef136a7ee3ac0dff51dcbc3ba85208cbc8e2ee",
+        "sourceObservedAt": "2026-12-12T11:02:47+00:00",
+        "leadMinutes": 117.19955,
+        "baseline": [
+          0.4271748944593313,
+          0.24135069779352236,
+          0.33147440774714637
+        ],
+        "candidate": [
+          0.368912192624379,
+          0.23798624612116312,
+          0.39310156125445794
+        ],
+        "market": [
+          0.3533254156769596,
+          0.2725653206650831,
+          0.37410926365795727
+        ]
+      },
+      "forecastSHA256": "229517f59d37f15e2f12da9d04d3de4c2df73ae564b04cdf013effc971f90664",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-12T10:03:08.208Z"
+  "updatedAt": "2026-12-12T11:02:48.027Z"
 }
