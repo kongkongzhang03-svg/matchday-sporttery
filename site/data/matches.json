@@ -5,7 +5,7 @@
     "name": "ESPN",
     "url": "https://www.espn.com/soccer/scoreboard"
   },
-  "lastSuccessAt": "2026-12-12T15:41:05+00:00",
+  "lastSuccessAt": "2026-12-12T16:42:12+00:00",
   "coverage": {
     "historyFrom": "2025-12-01",
     "leagues": [
@@ -92679,7 +92679,7 @@
       "kickoff": "2026-12-02T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879221",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -92706,8 +92706,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -92733,7 +92733,7 @@
       "kickoff": "2026-12-03T02:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882698",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+3'",
@@ -92760,8 +92760,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -92787,7 +92787,7 @@
       "kickoff": "2026-12-03T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879218",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -92814,8 +92814,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -92841,7 +92841,7 @@
       "kickoff": "2026-12-03T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879219",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+9'",
@@ -92868,8 +92868,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -92895,7 +92895,7 @@
       "kickoff": "2026-12-03T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879220",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+6'",
@@ -92922,8 +92922,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -92949,7 +92949,7 @@
       "kickoff": "2026-12-03T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879222",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+8'",
@@ -92976,8 +92976,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -93003,7 +93003,7 @@
       "kickoff": "2026-12-03T04:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878750",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -93030,8 +93030,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -93057,7 +93057,7 @@
       "kickoff": "2026-12-03T04:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878751",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+6'",
@@ -93084,8 +93084,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -93111,7 +93111,7 @@
       "kickoff": "2026-12-03T04:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879217",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -93138,8 +93138,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -93165,7 +93165,7 @@
       "kickoff": "2026-12-03T04:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879223",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+3'",
@@ -93192,8 +93192,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -93219,7 +93219,7 @@
       "kickoff": "2026-12-03T04:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882700",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+7'",
@@ -93246,8 +93246,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -93273,7 +93273,7 @@
       "kickoff": "2026-12-04T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878749",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -93300,8 +93300,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": null,
       "oddsProvider": null,
       "oddsMarket": "常规时间胜平负（1X2）",
@@ -93327,7 +93327,7 @@
       "kickoff": "2026-12-05T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884718",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -93354,8 +93354,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.166667,
         7.5,
@@ -93558,7 +93558,7 @@
       "kickoff": "2026-12-05T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874984",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -93585,8 +93585,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         4.0,
         3.35,
@@ -93789,7 +93789,7 @@
       "kickoff": "2026-12-05T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876378",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -93816,8 +93816,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         8.0,
         5.75,
@@ -94020,7 +94020,7 @@
       "kickoff": "2026-12-05T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882786",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+12'",
@@ -94047,8 +94047,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.8,
         3.6,
@@ -94259,7 +94259,7 @@
       "kickoff": "2026-12-05T20:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879213",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+6'",
@@ -94286,8 +94286,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         3.35,
         3.85,
@@ -94634,7 +94634,7 @@
       "kickoff": "2026-12-05T21:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882780",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+6'",
@@ -94661,8 +94661,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.35,
         3.65,
@@ -95009,7 +95009,7 @@
       "kickoff": "2026-12-05T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874975",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -95036,8 +95036,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         6.5,
         4.5,
@@ -95392,7 +95392,7 @@
       "kickoff": "2026-12-05T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884712",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+6'",
@@ -95419,8 +95419,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.35,
         3.3,
@@ -95783,7 +95783,7 @@
       "kickoff": "2026-12-05T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884713",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -95810,8 +95810,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.952381,
         3.75,
@@ -96174,7 +96174,7 @@
       "kickoff": "2026-12-05T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884715",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+7'",
@@ -96201,8 +96201,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.833333,
         3.8,
@@ -96565,7 +96565,7 @@
       "kickoff": "2026-12-05T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884716",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+7'",
@@ -96592,8 +96592,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.357143,
         5.25,
@@ -96956,7 +96956,7 @@
       "kickoff": "2026-12-05T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884717",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+6'",
@@ -96983,8 +96983,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.689655,
         4.1,
@@ -97347,7 +97347,7 @@
       "kickoff": "2026-12-05T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879211",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -97374,8 +97374,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.425532,
         4.7,
@@ -97738,7 +97738,7 @@
       "kickoff": "2026-12-05T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879215",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+7'",
@@ -97765,8 +97765,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.571429,
         4.3,
@@ -98129,7 +98129,7 @@
       "kickoff": "2026-12-05T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879216",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+7'",
@@ -98156,8 +98156,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.344828,
         5.0,
@@ -98520,7 +98520,7 @@
       "kickoff": "2026-12-05T23:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882779",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+8'",
@@ -98547,8 +98547,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.869565,
         3.8,
@@ -98919,7 +98919,7 @@
       "kickoff": "2026-12-06T00:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876384",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -98946,8 +98946,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.392157,
         4.9,
@@ -99326,7 +99326,7 @@
       "kickoff": "2026-12-06T00:35:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879210",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -99353,8 +99353,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.625,
         4.2,
@@ -99717,7 +99717,7 @@
       "kickoff": "2026-12-06T01:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875023",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+6'",
@@ -99744,8 +99744,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         5.5,
         4.9,
@@ -100132,7 +100132,7 @@
       "kickoff": "2026-12-06T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878747",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -100159,8 +100159,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         3.1,
         3.25,
@@ -100555,7 +100555,7 @@
       "kickoff": "2026-12-06T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882777",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -100582,8 +100582,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.0,
         4.0,
@@ -100978,7 +100978,7 @@
       "kickoff": "2026-12-06T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884714",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -101005,8 +101005,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.0,
         3.75,
@@ -101401,7 +101401,7 @@
       "kickoff": "2026-12-06T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874788",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+6'",
@@ -101428,8 +101428,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.3125,
         5.25,
@@ -101840,7 +101840,7 @@
       "kickoff": "2026-12-06T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876379",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+7'",
@@ -101867,8 +101867,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.05,
         3.4,
@@ -102279,7 +102279,7 @@
       "kickoff": "2026-12-06T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876381",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+7'",
@@ -102306,8 +102306,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.444444,
         4.8,
@@ -102718,7 +102718,7 @@
       "kickoff": "2026-12-06T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876382",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -102745,8 +102745,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.222222,
         6.5,
@@ -103157,7 +103157,7 @@
       "kickoff": "2026-12-06T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876385",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+7'",
@@ -103184,8 +103184,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.384615,
         5.25,
@@ -103596,7 +103596,7 @@
       "kickoff": "2026-12-06T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879214",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+7'",
@@ -103623,8 +103623,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         3.45,
         3.9,
@@ -104035,7 +104035,7 @@
       "kickoff": "2026-12-06T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882783",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -104062,8 +104062,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.173913,
         8.0,
@@ -104474,7 +104474,7 @@
       "kickoff": "2026-12-06T19:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875017",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -104501,8 +104501,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.25,
         2.95,
@@ -105057,7 +105057,7 @@
       "kickoff": "2026-12-06T21:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882781",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -105084,8 +105084,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.833333,
         3.55,
@@ -105648,7 +105648,7 @@
       "kickoff": "2026-12-06T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875029",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+8'",
@@ -105675,8 +105675,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.909091,
         3.65,
@@ -106247,7 +106247,7 @@
       "kickoff": "2026-12-06T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876377",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -106274,8 +106274,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         3.8,
         3.5,
@@ -106846,7 +106846,7 @@
       "kickoff": "2026-12-06T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878748",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -106873,8 +106873,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.714286,
         3.75,
@@ -107445,7 +107445,7 @@
       "kickoff": "2026-12-06T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879212",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -107472,8 +107472,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.25,
         3.25,
@@ -108044,7 +108044,7 @@
       "kickoff": "2026-12-06T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884711",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -108071,8 +108071,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         4.7,
         3.9,
@@ -108651,7 +108651,7 @@
       "kickoff": "2026-12-06T23:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882785",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -108678,8 +108678,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         5.75,
         4.6,
@@ -109266,7 +109266,7 @@
       "kickoff": "2026-12-07T00:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876380",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+9'",
@@ -109293,8 +109293,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.909091,
         3.8,
@@ -109889,7 +109889,7 @@
       "kickoff": "2026-12-07T00:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879209",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -109916,8 +109916,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         3.9,
         3.55,
@@ -110520,7 +110520,7 @@
       "kickoff": "2026-12-07T00:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884710",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -110547,8 +110547,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.95,
         3.75,
@@ -111151,7 +111151,7 @@
       "kickoff": "2026-12-07T01:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875006",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+1'",
@@ -111178,8 +111178,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.444444,
         4.0,
@@ -111782,7 +111782,7 @@
       "kickoff": "2026-12-07T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882782",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+6'",
@@ -111809,8 +111809,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.7,
         2.85,
@@ -112421,7 +112421,7 @@
       "kickoff": "2026-12-07T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874995",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+6'",
@@ -112448,8 +112448,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.235294,
         5.5,
@@ -113084,7 +113084,7 @@
       "kickoff": "2026-12-07T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876383",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+9'",
@@ -113111,8 +113111,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.1,
         3.6,
@@ -113747,7 +113747,7 @@
       "kickoff": "2026-12-07T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882784",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+10'",
@@ -113774,8 +113774,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.625,
         4.1,
@@ -114410,7 +114410,7 @@
       "kickoff": "2026-12-08T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875011",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+8'",
@@ -114437,8 +114437,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.2,
         3.3,
@@ -115257,7 +115257,7 @@
       "kickoff": "2026-12-08T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875107",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+5'",
@@ -115284,8 +115284,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.666667,
         3.65,
@@ -116120,7 +116120,7 @@
       "kickoff": "2026-12-08T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882778",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+3'",
@@ -116147,8 +116147,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.454545,
         4.6,
@@ -116983,7 +116983,7 @@
       "kickoff": "2026-12-10T03:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882849",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+3'",
@@ -117010,8 +117010,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         3.05,
         3.25,
@@ -118142,7 +118142,7 @@
       "kickoff": "2026-12-12T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884704",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -118169,8 +118169,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.15,
         3.4,
@@ -119357,7 +119357,7 @@
       "kickoff": "2026-12-12T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874775",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+8'",
@@ -119384,8 +119384,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.8,
         3.5,
@@ -120572,7 +120572,7 @@
       "kickoff": "2026-12-12T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876375",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -120599,8 +120599,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         4.1,
         3.6,
@@ -121787,7 +121787,7 @@
       "kickoff": "2026-12-12T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882773",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+4'",
@@ -121814,8 +121814,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         3.95,
         3.5,
@@ -123002,7 +123002,7 @@
       "kickoff": "2026-12-12T21:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882771",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "finished",
       "rawStatus": "STATUS_FULL_TIME",
       "displayClock": "90'+15'",
@@ -123029,8 +123029,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.6,
         3.4,
@@ -124217,18 +124217,18 @@
       "kickoff": "2026-12-12T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874820",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
-      "status": "live",
-      "rawStatus": "STATUS_SECOND_HALF",
-      "displayClock": "85'",
+      "observedAt": "2026-12-12T16:42:12+00:00",
+      "status": "finished",
+      "rawStatus": "STATUS_FULL_TIME",
+      "displayClock": "90'+4'",
       "score": [
         0,
         0
       ],
       "statistics": {
         "possession": [
-          54.3,
-          45.7
+          54.1,
+          45.9
         ],
         "shots": [
           16.0,
@@ -124244,8 +124244,8 @@
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": null,
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.85,
         3.05,
@@ -125432,35 +125432,35 @@
       "kickoff": "2026-12-12T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884701",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
-      "status": "live",
-      "rawStatus": "STATUS_SECOND_HALF",
-      "displayClock": "48'",
+      "observedAt": "2026-12-12T16:42:12+00:00",
+      "status": "finished",
+      "rawStatus": "STATUS_FULL_TIME",
+      "displayClock": "90'+4'",
       "score": [
-        0,
-        2
+        1,
+        4
       ],
       "statistics": {
         "possession": [
-          47.0,
-          53.0
+          60.2,
+          39.8
         ],
         "shots": [
-          5.0,
-          13.0
+          15.0,
+          19.0
         ],
         "shotsOnTarget": [
-          0.0,
-          5.0
+          4.0,
+          9.0
         ],
         "corners": [
-          0.0,
-          6.0
+          2.0,
+          8.0
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": null,
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         2.5,
         3.6,
@@ -126647,35 +126647,35 @@
       "kickoff": "2026-12-12T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884703",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
-      "status": "live",
-      "rawStatus": "STATUS_SECOND_HALF",
-      "displayClock": "52'",
+      "observedAt": "2026-12-12T16:42:12+00:00",
+      "status": "finished",
+      "rawStatus": "STATUS_FULL_TIME",
+      "displayClock": "90'+2'",
       "score": [
-        3,
+        4,
         1
       ],
       "statistics": {
         "possession": [
-          33.4,
-          66.6
+          32.8,
+          67.2
         ],
         "shots": [
-          9.0,
-          10.0
+          16.0,
+          30.0
         ],
         "shotsOnTarget": [
-          4.0,
-          2.0
+          9.0,
+          8.0
         ],
         "corners": [
-          3.0,
-          6.0
+          4.0,
+          13.0
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": null,
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         3.75,
         4.0,
@@ -127862,35 +127862,35 @@
       "kickoff": "2026-12-12T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884708",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
-      "status": "live",
-      "rawStatus": "STATUS_SECOND_HALF",
-      "displayClock": "51'",
+      "observedAt": "2026-12-12T16:42:12+00:00",
+      "status": "finished",
+      "rawStatus": "STATUS_FULL_TIME",
+      "displayClock": "90'+6'",
       "score": [
-        1,
-        0
+        2,
+        1
       ],
       "statistics": {
         "possession": [
-          62.3,
-          37.7
+          65.7,
+          34.3
         ],
         "shots": [
-          11.0,
-          3.0
+          27.0,
+          7.0
         ],
         "shotsOnTarget": [
-          4.0,
-          0.0
+          9.0,
+          1.0
         ],
         "corners": [
-          2.0,
-          2.0
+          9.0,
+          3.0
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": null,
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.465116,
         4.7,
@@ -129077,35 +129077,35 @@
       "kickoff": "2026-12-12T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884709",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
-      "status": "live",
-      "rawStatus": "STATUS_SECOND_HALF",
-      "displayClock": "50'",
+      "observedAt": "2026-12-12T16:42:12+00:00",
+      "status": "finished",
+      "rawStatus": "STATUS_FULL_TIME",
+      "displayClock": "90'+5'",
       "score": [
         4,
-        1
+        2
       ],
       "statistics": {
         "possession": [
-          58.8,
-          41.2
+          54.0,
+          46.0
         ],
         "shots": [
-          6.0,
-          6.0
+          11.0,
+          18.0
         ],
         "shotsOnTarget": [
-          5.0,
-          1.0
+          7.0,
+          6.0
         ],
         "corners": [
-          9.0,
-          1.0
+          10.0,
+          8.0
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
-      "resultObservedAt": null,
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
+      "resultObservedAt": "2026-12-12T16:42:12+00:00",
       "odds": [
         1.526316,
         4.5,
@@ -130292,10 +130292,10 @@
       "kickoff": "2026-12-12T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878743",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "live",
-      "rawStatus": "STATUS_FIRST_HALF",
-      "displayClock": "41'",
+      "rawStatus": "STATUS_SECOND_HALF",
+      "displayClock": "83'",
       "score": [
         0,
         0
@@ -130306,20 +130306,20 @@
           49.6
         ],
         "shots": [
-          4.0,
-          4.0
+          12.0,
+          11.0
         ],
         "shotsOnTarget": [
-          1.0,
+          4.0,
           1.0
         ],
         "corners": [
-          4.0,
-          1.0
+          7.0,
+          2.0
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.0,
@@ -130328,7 +130328,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         47.9,
@@ -131507,34 +131507,34 @@
       "kickoff": "2026-12-12T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878744",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "live",
-      "rawStatus": "STATUS_FIRST_HALF",
-      "displayClock": "41'",
+      "rawStatus": "STATUS_SECOND_HALF",
+      "displayClock": "85'",
       "score": [
         0,
         3
       ],
       "statistics": {
         "possession": [
-          51.0,
-          49.0
+          48.0,
+          52.0
         ],
         "shots": [
-          3.0,
-          5.0
+          8.0,
+          12.0
         ],
         "shotsOnTarget": [
-          0.0,
+          1.0,
           3.0
         ],
         "corners": [
-          2.0,
-          2.0
+          3.0,
+          4.0
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         3.7,
@@ -131543,7 +131543,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         25.7,
@@ -132722,34 +132722,34 @@
       "kickoff": "2026-12-12T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879206",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "live",
-      "rawStatus": "STATUS_FIRST_HALF",
-      "displayClock": "41'",
+      "rawStatus": "STATUS_SECOND_HALF",
+      "displayClock": "80'",
       "score": [
         0,
         2
       ],
       "statistics": {
         "possession": [
-          40.3,
-          59.7
+          48.2,
+          51.8
         ],
         "shots": [
-          3.0,
-          6.0
+          14.0,
+          11.0
         ],
         "shotsOnTarget": [
-          0.0,
-          3.0
+          4.0,
+          4.0
         ],
         "corners": [
-          2.0,
-          0.0
+          5.0,
+          1.0
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         3.05,
@@ -132758,7 +132758,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         31.4,
@@ -133937,34 +133937,34 @@
       "kickoff": "2026-12-12T23:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882767",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "live",
-      "rawStatus": "STATUS_FIRST_HALF",
-      "displayClock": "26'",
+      "rawStatus": "STATUS_SECOND_HALF",
+      "displayClock": "69'",
       "score": [
         1,
         0
       ],
       "statistics": {
         "possession": [
-          65.9,
-          34.1
+          67.8,
+          32.2
         ],
         "shots": [
-          5.0,
-          5.0
+          20.0,
+          10.0
         ],
         "shotsOnTarget": [
-          1.0,
-          0.0
+          6.0,
+          1.0
         ],
         "corners": [
-          3.0,
-          2.0
+          9.0,
+          3.0
         ]
       },
       "inCurrentList": false,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.645161,
@@ -133973,7 +133973,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         58.2,
@@ -135152,28 +135152,48 @@
       "kickoff": "2026-12-13T00:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876370",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
-      "status": "scheduled",
-      "rawStatus": "STATUS_SCHEDULED",
-      "displayClock": "0'",
-      "score": null,
-      "statistics": null,
-      "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
+      "status": "live",
+      "rawStatus": "STATUS_FIRST_HALF",
+      "displayClock": "27'",
+      "score": [
+        1,
+        0
+      ],
+      "statistics": {
+        "possession": [
+          60.1,
+          39.9
+        ],
+        "shots": [
+          7.0,
+          2.0
+        ],
+        "shotsOnTarget": [
+          1.0,
+          1.0
+        ],
+        "corners": [
+          2.0,
+          2.0
+        ]
+      },
+      "inCurrentList": false,
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
-        1.571429,
-        4.5,
-        5.25
+        1.645161,
+        4.2,
+        5.0
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
-        60.6,
-        21.2,
-        18.2
+        58.1,
+        22.8,
+        19.1
       ],
       "oddsHistory": [
         {
@@ -136347,38 +136367,30 @@
       "kickoff": "2026-12-13T01:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874982",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
-        2.8,
+        2.7,
         3.15,
-        2.45
+        2.6
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
-        33.0,
-        29.3,
-        37.7
+        34.5,
+        29.6,
+        35.9
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            2.6,
-            3.4,
-            2.4
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -137522,6 +137534,14 @@
             3.15,
             2.45
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.7,
+            3.15,
+            2.6
+          ]
         }
       ]
     },
@@ -137542,38 +137562,30 @@
       "kickoff": "2026-12-13T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878742",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
-        1.666667,
-        4.3,
-        4.6
+        1.645161,
+        4.4,
+        4.7
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
-        57.2,
-        22.1,
-        20.7
+        58.0,
+        21.7,
+        20.3
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.512821,
-            4.8,
-            5.5
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -138717,6 +138729,14 @@
             4.3,
             4.6
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.645161,
+            4.4,
+            4.7
+          ]
         }
       ]
     },
@@ -138737,38 +138757,30 @@
       "kickoff": "2026-12-13T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882770",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
-        15.0,
+        17.0,
         9.5,
-        1.142857
+        1.133333
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
-        6.4,
+        5.6,
         10.1,
-        83.5
+        84.3
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            12.0,
-            9.0,
-            1.166667
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -139911,6 +139923,14 @@
             15.0,
             9.5,
             1.142857
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            17.0,
+            9.5,
+            1.133333
           ]
         }
       ]
@@ -139932,38 +139952,30 @@
       "kickoff": "2026-12-13T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884705",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
-        2.75,
+        2.85,
         3.85,
         2.15
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
-        33.4,
-        23.9,
-        42.7
+        32.6,
+        24.1,
+        43.3
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            2.6,
-            3.6,
-            2.3
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -141104,6 +141116,14 @@
           "at": "2026-12-12T15:41:05+00:00",
           "odds": [
             2.75,
+            3.85,
+            2.15
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.85,
             3.85,
             2.15
           ]
@@ -141127,14 +141147,14 @@
       "kickoff": "2026-12-13T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874821",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.540541,
@@ -141143,7 +141163,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         59.7,
@@ -141151,14 +141171,6 @@
         16.7
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.526316,
-            3.95,
-            5.25
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -142297,6 +142309,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            1.540541,
+            3.9,
+            5.5
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             1.540541,
             3.9,
@@ -142322,14 +142342,14 @@
       "kickoff": "2026-12-13T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876371",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.35,
@@ -142338,7 +142358,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         40.8,
@@ -142346,14 +142366,6 @@
         33.0
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            2.35,
-            3.45,
-            2.8
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -143497,6 +143509,14 @@
             3.65,
             2.9
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.35,
+            3.65,
+            2.9
+          ]
         }
       ]
     },
@@ -143517,14 +143537,14 @@
       "kickoff": "2026-12-13T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876373",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.7,
@@ -143533,7 +143553,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         35.5,
@@ -143541,14 +143561,6 @@
         35.5
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            2.6,
-            3.45,
-            2.55
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -144692,6 +144704,14 @@
             3.3,
             2.7
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.7,
+            3.3,
+            2.7
+          ]
         }
       ]
     },
@@ -144712,14 +144732,14 @@
       "kickoff": "2026-12-13T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876374",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.8,
@@ -144728,7 +144748,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         53.2,
@@ -144736,14 +144756,6 @@
         22.3
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.8,
-            3.7,
-            4.0
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -145882,6 +145894,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            1.8,
+            3.9,
+            4.3
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             1.8,
             3.9,
@@ -145907,14 +145927,14 @@
       "kickoff": "2026-12-13T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876376",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         3.8,
@@ -145923,7 +145943,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         25.1,
@@ -145931,14 +145951,6 @@
         48.8
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            4.0,
-            3.8,
-            1.8
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -147077,6 +147089,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            3.8,
+            3.65,
+            1.952381
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             3.8,
             3.65,
@@ -147102,14 +147122,14 @@
       "kickoff": "2026-12-13T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882775",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.47619,
@@ -147118,7 +147138,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         65.0,
@@ -147126,14 +147146,6 @@
         16.7
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.384615,
-            5.5,
-            6.5
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -148272,6 +148284,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            1.47619,
+            5.25,
+            5.75
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             1.47619,
             5.25,
@@ -148297,14 +148317,14 @@
       "kickoff": "2026-12-13T19:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875007",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         3.3,
@@ -148313,7 +148333,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         28.1,
@@ -148321,14 +148341,6 @@
         45.4
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            3.4,
-            3.35,
-            2.0
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -149472,6 +149484,14 @@
             3.5,
             2.05
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            3.3,
+            3.5,
+            2.05
+          ]
         }
       ]
     },
@@ -149492,14 +149512,14 @@
       "kickoff": "2026-12-13T21:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882776",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.344828,
@@ -149508,7 +149528,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         70.7,
@@ -149516,14 +149536,6 @@
         11.2
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.322581,
-            5.5,
-            8.5
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -150667,6 +150679,14 @@
             5.25,
             8.5
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.344828,
+            5.25,
+            8.5
+          ]
         }
       ]
     },
@@ -150687,14 +150707,14 @@
       "kickoff": "2026-12-13T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874766",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.222222,
@@ -150703,7 +150723,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         75.0,
@@ -150711,14 +150731,6 @@
         9.7
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.210526,
-            6.0,
-            9.5
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -151857,6 +151869,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            1.222222,
+            6.0,
+            9.5
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             1.222222,
             6.0,
@@ -151882,14 +151902,14 @@
       "kickoff": "2026-12-13T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876372",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         3.0,
@@ -151898,7 +151918,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         31.7,
@@ -151906,14 +151926,6 @@
         38.1
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            3.2,
-            3.1,
-            2.3
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -153052,6 +153064,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            3.0,
+            3.15,
+            2.5
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             3.0,
             3.15,
@@ -153077,14 +153097,14 @@
       "kickoff": "2026-12-13T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878741",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         3.75,
@@ -153093,7 +153113,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         25.4,
@@ -153101,14 +153121,6 @@
         44.3
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            3.1,
-            3.25,
-            2.35
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -154247,6 +154259,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            3.75,
+            3.15,
+            2.15
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             3.75,
             3.15,
@@ -154272,14 +154292,14 @@
       "kickoff": "2026-12-13T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878745",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.714286,
@@ -154288,7 +154308,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         55.8,
@@ -154296,14 +154316,6 @@
         20.3
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.625,
-            4.1,
-            5.0
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -155442,6 +155454,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            1.714286,
+            4.0,
+            4.7
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             1.714286,
             4.0,
@@ -155467,14 +155487,14 @@
       "kickoff": "2026-12-13T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878746",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.625,
@@ -155483,7 +155503,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         59.1,
@@ -155491,14 +155511,6 @@
         17.5
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.571429,
-            4.2,
-            5.5
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -156642,6 +156654,14 @@
             4.1,
             5.5
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.625,
+            4.1,
+            5.5
+          ]
         }
       ]
     },
@@ -156662,14 +156682,14 @@
       "kickoff": "2026-12-13T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884706",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.3,
@@ -156678,7 +156698,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         40.1,
@@ -156686,14 +156706,6 @@
         33.5
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            2.5,
-            3.45,
-            2.5
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -157837,6 +157849,14 @@
             3.5,
             2.75
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.3,
+            3.5,
+            2.75
+          ]
         }
       ]
     },
@@ -157857,14 +157877,14 @@
       "kickoff": "2026-12-13T23:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882774",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         3.3,
@@ -157873,7 +157893,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         29.0,
@@ -157881,14 +157901,6 @@
         43.6
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            3.15,
-            3.4,
-            2.25
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -159032,6 +159044,14 @@
             3.5,
             2.2
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            3.3,
+            3.5,
+            2.2
+          ]
         }
       ]
     },
@@ -159052,14 +159072,14 @@
       "kickoff": "2026-12-14T00:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876369",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.35,
@@ -159068,7 +159088,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         40.7,
@@ -159076,14 +159096,6 @@
         33.5
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            2.3,
-            3.55,
-            2.8
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -160227,6 +160239,14 @@
             3.7,
             2.85
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.35,
+            3.7,
+            2.85
+          ]
         }
       ]
     },
@@ -160247,14 +160267,14 @@
       "kickoff": "2026-12-14T00:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879208",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         3.8,
@@ -160263,7 +160283,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         25.1,
@@ -160271,14 +160291,6 @@
         47.7
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            3.55,
-            3.75,
-            1.952381
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -161422,6 +161434,14 @@
             3.5,
             2.0
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            3.8,
+            3.5,
+            2.0
+          ]
         }
       ]
     },
@@ -161442,14 +161462,14 @@
       "kickoff": "2026-12-14T00:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884707",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         3.6,
@@ -161458,7 +161478,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         25.7,
@@ -161466,14 +161486,6 @@
         52.3
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            4.9,
-            4.8,
-            1.465116
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -162617,6 +162629,14 @@
             4.2,
             1.769231
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            3.6,
+            4.2,
+            1.769231
+          ]
         }
       ]
     },
@@ -162637,14 +162657,14 @@
       "kickoff": "2026-12-14T01:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874761",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         5.25,
@@ -162653,7 +162673,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         17.7,
@@ -162661,14 +162681,6 @@
         59.7
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            4.6,
-            4.0,
-            1.606061
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -163807,6 +163819,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            5.25,
+            4.1,
+            1.555556
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             5.25,
             4.1,
@@ -163832,14 +163852,14 @@
       "kickoff": "2026-12-14T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882768",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.555556,
@@ -163848,7 +163868,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         61.2,
@@ -163856,14 +163876,6 @@
         16.6
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.588235,
-            4.1,
-            5.5
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -165002,6 +165014,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            1.555556,
+            4.3,
+            5.75
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             1.555556,
             4.3,
@@ -165027,14 +165047,14 @@
       "kickoff": "2026-12-14T02:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884702",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         3.5,
@@ -165043,7 +165063,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         26.4,
@@ -165051,14 +165071,6 @@
         50.5
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            3.1,
-            3.8,
-            1.909091
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -166197,6 +166209,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            3.5,
+            4.0,
+            1.833333
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             3.5,
             4.0,
@@ -166222,14 +166242,14 @@
       "kickoff": "2026-12-14T03:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879207",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         3.15,
@@ -166238,7 +166258,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         30.5,
@@ -166246,14 +166266,6 @@
         44.6
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            3.2,
-            3.65,
-            2.05
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -167392,6 +167404,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            3.15,
+            3.85,
+            2.15
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             3.15,
             3.85,
@@ -167417,14 +167437,14 @@
       "kickoff": "2026-12-14T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875028",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.25,
@@ -167433,7 +167453,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         41.2,
@@ -167441,14 +167461,6 @@
         30.8
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            2.2,
-            3.3,
-            2.9
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -168587,6 +168599,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            2.25,
+            3.3,
+            3.0
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             2.25,
             3.3,
@@ -168612,14 +168632,14 @@
       "kickoff": "2026-12-14T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401876368",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.2,
@@ -168628,7 +168648,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         43.3,
@@ -168636,14 +168656,6 @@
         29.8
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            2.05,
-            3.6,
-            3.25
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -169787,6 +169799,14 @@
             3.55,
             3.2
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.2,
+            3.55,
+            3.2
+          ]
         }
       ]
     },
@@ -169807,14 +169827,14 @@
       "kickoff": "2026-12-14T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882769",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.125,
@@ -169823,7 +169843,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         85.1,
@@ -169831,14 +169851,6 @@
         5.3
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.153846,
-            8.0,
-            13.0
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -170982,6 +170994,14 @@
             10.0,
             18.0
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.125,
+            10.0,
+            18.0
+          ]
         }
       ]
     },
@@ -171002,14 +171022,14 @@
       "kickoff": "2026-12-15T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875032",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.8,
@@ -171018,7 +171038,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         51.2,
@@ -171026,14 +171046,6 @@
         23.9
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.769231,
-            3.55,
-            3.9
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -172172,6 +172184,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            1.8,
+            3.7,
+            3.85
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             1.8,
             3.7,
@@ -172197,14 +172217,14 @@
       "kickoff": "2026-12-15T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874783",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.384615,
@@ -172213,7 +172233,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         67.0,
@@ -172221,14 +172241,6 @@
         13.3
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            1.322581,
-            4.8,
-            7.0
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -173367,6 +173379,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            1.384615,
+            4.7,
+            7.0
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             1.384615,
             4.7,
@@ -173392,14 +173412,14 @@
       "kickoff": "2026-12-15T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879205",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         4.5,
@@ -173408,7 +173428,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         21.2,
@@ -173416,14 +173436,6 @@
         53.0
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            4.5,
-            3.75,
-            1.740741
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -174562,6 +174574,14 @@
         },
         {
           "at": "2026-12-12T15:41:05+00:00",
+          "odds": [
+            4.5,
+            3.7,
+            1.8
+          ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
           "odds": [
             4.5,
             3.7,
@@ -174587,14 +174607,14 @@
       "kickoff": "2026-12-15T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882772",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.65,
@@ -174603,7 +174623,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         36.0,
@@ -174611,14 +174631,6 @@
         33.6
       ],
       "oddsHistory": [
-        {
-          "at": "2026-12-05T18:18:21+00:00",
-          "odds": [
-            2.55,
-            3.15,
-            2.75
-          ]
-        },
         {
           "at": "2026-12-05T19:21:57+00:00",
           "odds": [
@@ -175762,6 +175774,14 @@
             3.15,
             2.85
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.65,
+            3.15,
+            2.85
+          ]
         }
       ]
     },
@@ -175782,14 +175802,14 @@
       "kickoff": "2026-12-19T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875016",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.6,
@@ -175798,7 +175818,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         35.2,
@@ -176661,6 +176681,14 @@
             3.65,
             2.3
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.6,
+            3.65,
+            2.3
+          ]
         }
       ]
     },
@@ -176681,14 +176709,14 @@
       "kickoff": "2026-12-19T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884700",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.263158,
@@ -176697,7 +176725,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         72.5,
@@ -177552,6 +177580,14 @@
             6.0,
             7.5
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.263158,
+            6.0,
+            7.5
+          ]
         }
       ]
     },
@@ -177572,14 +177608,14 @@
       "kickoff": "2026-12-19T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874996",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         7.5,
@@ -177588,7 +177624,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         12.1,
@@ -178451,6 +178487,14 @@
             5.5,
             1.277778
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            7.5,
+            5.5,
+            1.277778
+          ]
         }
       ]
     },
@@ -178471,14 +178515,14 @@
       "kickoff": "2026-12-19T20:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879203",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.8,
@@ -178487,7 +178531,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         52.5,
@@ -179350,6 +179394,14 @@
             4.1,
             3.85
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.8,
+            4.1,
+            3.85
+          ]
         }
       ]
     },
@@ -179370,14 +179422,14 @@
       "kickoff": "2026-12-19T21:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882758",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.526316,
@@ -179386,7 +179438,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         61.7,
@@ -180241,6 +180293,14 @@
             4.6,
             5.25
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.526316,
+            4.6,
+            5.25
+          ]
         }
       ]
     },
@@ -180261,14 +180321,14 @@
       "kickoff": "2026-12-19T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874973",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.740741,
@@ -180277,7 +180337,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         52.7,
@@ -181140,6 +181200,14 @@
             3.75,
             4.0
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.740741,
+            3.75,
+            4.0
+          ]
         }
       ]
     },
@@ -181160,14 +181228,14 @@
       "kickoff": "2026-12-19T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884692",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.869565,
@@ -181176,7 +181244,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         49.2,
@@ -182031,6 +182099,14 @@
             3.7,
             3.55
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.869565,
+            3.7,
+            3.55
+          ]
         }
       ]
     },
@@ -182051,14 +182127,14 @@
       "kickoff": "2026-12-19T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884695",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.769231,
@@ -182067,7 +182143,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         51.8,
@@ -182922,6 +182998,14 @@
             3.8,
             3.8
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.769231,
+            3.8,
+            3.8
+          ]
         }
       ]
     },
@@ -182942,28 +183026,28 @@
       "kickoff": "2026-12-19T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884696",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
-        1.740741,
-        4.0,
-        3.75
+        1.689655,
+        4.1,
+        3.9
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
-        52.7,
-        22.9,
-        24.4
+        54.2,
+        22.3,
+        23.5
       ],
       "oddsHistory": [
         {
@@ -183813,6 +183897,14 @@
             4.0,
             3.75
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.689655,
+            4.1,
+            3.9
+          ]
         }
       ]
     },
@@ -183833,14 +183925,14 @@
       "kickoff": "2026-12-19T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884698",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.487805,
@@ -183849,7 +183941,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         61.4,
@@ -184704,6 +184796,14 @@
             4.7,
             4.8
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.487805,
+            4.7,
+            4.8
+          ]
         }
       ]
     },
@@ -184724,14 +184824,14 @@
       "kickoff": "2026-12-19T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878740",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.444444,
@@ -184740,7 +184840,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         65.1,
@@ -185603,6 +185703,14 @@
             4.6,
             6.5
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.444444,
+            4.6,
+            6.5
+          ]
         }
       ]
     },
@@ -185623,14 +185731,14 @@
       "kickoff": "2026-12-19T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879199",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.181818,
@@ -185639,7 +185747,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         79.7,
@@ -186502,6 +186610,14 @@
             7.5,
             12.0
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.181818,
+            7.5,
+            12.0
+          ]
         }
       ]
     },
@@ -186522,14 +186638,14 @@
       "kickoff": "2026-12-19T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879201",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.8,
@@ -186538,7 +186654,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         52.2,
@@ -187401,6 +187517,14 @@
             3.7,
             4.2
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.8,
+            3.7,
+            4.2
+          ]
         }
       ]
     },
@@ -187421,14 +187545,14 @@
       "kickoff": "2026-12-19T23:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882757",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.15,
@@ -187437,7 +187561,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         43.8,
@@ -188292,6 +188416,14 @@
             3.3,
             3.4
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.15,
+            3.3,
+            3.4
+          ]
         }
       ]
     },
@@ -188312,14 +188444,14 @@
       "kickoff": "2026-12-20T01:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875044",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.5,
@@ -188328,7 +188460,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         36.5,
@@ -189191,6 +189323,14 @@
             3.4,
             2.5
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.5,
+            3.4,
+            2.5
+          ]
         }
       ]
     },
@@ -189211,14 +189351,14 @@
       "kickoff": "2026-12-20T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879200",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.8,
@@ -189227,7 +189367,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         52.4,
@@ -190090,6 +190230,14 @@
             4.0,
             3.9
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.8,
+            4.0,
+            3.9
+          ]
         }
       ]
     },
@@ -190110,14 +190258,14 @@
       "kickoff": "2026-12-20T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882760",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.75,
@@ -190126,7 +190274,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         34.5,
@@ -190981,6 +191129,14 @@
             3.65,
             2.4
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.75,
+            3.65,
+            2.4
+          ]
         }
       ]
     },
@@ -191001,28 +191157,28 @@
       "kickoff": "2026-12-20T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884699",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
-        2.05,
+        2.1,
         3.85,
-        2.85
+        2.8
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
-        44.5,
-        23.6,
-        31.9
+        43.5,
+        23.8,
+        32.7
       ],
       "oddsHistory": [
         {
@@ -191872,6 +192028,14 @@
             3.85,
             2.85
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.1,
+            3.85,
+            2.8
+          ]
         }
       ]
     },
@@ -191892,14 +192056,14 @@
       "kickoff": "2026-12-20T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874813",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.952381,
@@ -191908,7 +192072,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         47.0,
@@ -192771,6 +192935,14 @@
             3.3,
             3.65
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.952381,
+            3.3,
+            3.65
+          ]
         }
       ]
     },
@@ -192791,14 +192963,14 @@
       "kickoff": "2026-12-20T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882762",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.133333,
@@ -192807,7 +192979,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         83.7,
@@ -193662,6 +193834,14 @@
             10.0,
             14.0
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.133333,
+            10.0,
+            14.0
+          ]
         }
       ]
     },
@@ -193682,14 +193862,14 @@
       "kickoff": "2026-12-20T19:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874836",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.25,
@@ -193698,7 +193878,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         40.6,
@@ -194561,6 +194741,14 @@
             3.2,
             2.95
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.25,
+            3.2,
+            2.95
+          ]
         }
       ]
     },
@@ -194581,14 +194769,14 @@
       "kickoff": "2026-12-20T21:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882759",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.625,
@@ -194597,7 +194785,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         58.1,
@@ -195452,6 +195640,14 @@
             4.1,
             5.0
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.625,
+            4.1,
+            5.0
+          ]
         }
       ]
     },
@@ -195472,14 +195668,14 @@
       "kickoff": "2026-12-20T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874785",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.05,
@@ -195488,7 +195684,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         44.6,
@@ -196351,6 +196547,14 @@
             3.0,
             3.65
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.05,
+            3.0,
+            3.65
+          ]
         }
       ]
     },
@@ -196371,14 +196575,14 @@
       "kickoff": "2026-12-20T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875118",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.2,
@@ -196387,7 +196591,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         41.4,
@@ -197250,6 +197454,14 @@
             3.35,
             2.9
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.2,
+            3.35,
+            2.9
+          ]
         }
       ]
     },
@@ -197270,14 +197482,14 @@
       "kickoff": "2026-12-20T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878738",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.15,
@@ -197286,7 +197498,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         44.0,
@@ -198149,6 +198361,14 @@
             3.35,
             3.4
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.15,
+            3.35,
+            3.4
+          ]
         }
       ]
     },
@@ -198169,14 +198389,14 @@
       "kickoff": "2026-12-20T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878739",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.37037,
@@ -198185,7 +198405,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         69.2,
@@ -199048,6 +199268,14 @@
             5.25,
             7.5
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.37037,
+            5.25,
+            7.5
+          ]
         }
       ]
     },
@@ -199068,14 +199296,14 @@
       "kickoff": "2026-12-20T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879198",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.05,
@@ -199084,7 +199312,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         46.2,
@@ -199947,6 +200175,14 @@
             3.4,
             3.65
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.05,
+            3.4,
+            3.65
+          ]
         }
       ]
     },
@@ -199967,14 +200203,14 @@
       "kickoff": "2026-12-20T22:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884697",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.05,
@@ -199983,7 +200219,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         44.7,
@@ -200838,6 +201074,14 @@
             3.55,
             3.1
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.05,
+            3.55,
+            3.1
+          ]
         }
       ]
     },
@@ -200858,14 +201102,14 @@
       "kickoff": "2026-12-20T23:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882764",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         4.1,
@@ -200874,7 +201118,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         23.2,
@@ -201729,6 +201973,14 @@
             3.5,
             1.909091
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            4.1,
+            3.5,
+            1.909091
+          ]
         }
       ]
     },
@@ -201749,28 +202001,28 @@
       "kickoff": "2026-12-21T00:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879204",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
-        1.434783,
-        4.7,
+        1.444444,
+        4.8,
         6.5
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
-        65.5,
-        20.0,
-        14.5
+        65.6,
+        19.8,
+        14.6
       ],
       "oddsHistory": [
         {
@@ -202628,6 +202880,14 @@
             4.7,
             6.5
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.444444,
+            4.8,
+            6.5
+          ]
         }
       ]
     },
@@ -202648,28 +202908,28 @@
       "kickoff": "2026-12-21T00:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884694",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
-        3.3,
-        3.95,
+        3.35,
+        4.0,
         1.833333
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
-        27.5,
-        23.0,
-        49.5
+        27.3,
+        22.9,
+        49.8
       ],
       "oddsHistory": [
         {
@@ -203519,6 +203779,14 @@
             3.95,
             1.833333
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            3.35,
+            4.0,
+            1.833333
+          ]
         }
       ]
     },
@@ -203539,14 +203807,14 @@
       "kickoff": "2026-12-21T01:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401875045",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.1,
@@ -203555,7 +203823,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         43.2,
@@ -204418,6 +204686,14 @@
             3.2,
             3.2
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.1,
+            3.2,
+            3.2
+          ]
         }
       ]
     },
@@ -204438,14 +204714,14 @@
       "kickoff": "2026-12-21T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882761",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.3,
@@ -204454,7 +204730,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         40.6,
@@ -205309,6 +205585,14 @@
             3.3,
             3.0
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.3,
+            3.3,
+            3.0
+          ]
         }
       ]
     },
@@ -205329,14 +205613,14 @@
       "kickoff": "2026-12-21T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882766",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.740741,
@@ -205345,7 +205629,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         53.4,
@@ -206200,6 +206484,14 @@
             3.6,
             4.5
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.740741,
+            3.6,
+            4.5
+          ]
         }
       ]
     },
@@ -206220,14 +206512,14 @@
       "kickoff": "2026-12-21T02:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401884693",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.15,
@@ -206236,7 +206528,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         41.9,
@@ -207091,6 +207383,14 @@
             3.55,
             2.75
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.15,
+            3.55,
+            2.75
+          ]
         }
       ]
     },
@@ -207111,14 +207411,14 @@
       "kickoff": "2026-12-21T03:45:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874777",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.85,
@@ -207127,7 +207427,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         31.6,
@@ -207990,6 +208290,14 @@
             3.55,
             2.1
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.85,
+            3.55,
+            2.1
+          ]
         }
       ]
     },
@@ -208010,14 +208318,14 @@
       "kickoff": "2026-12-21T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882763",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         8.0,
@@ -208026,7 +208334,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         11.7,
@@ -208881,6 +209189,14 @@
             5.75,
             1.30303
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            8.0,
+            5.75,
+            1.30303
+          ]
         }
       ]
     },
@@ -208901,14 +209217,14 @@
       "kickoff": "2026-12-22T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879202",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         1.952381,
@@ -208917,7 +209233,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         48.2,
@@ -209780,6 +210096,14 @@
             3.75,
             3.5
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            1.952381,
+            3.75,
+            3.5
+          ]
         }
       ]
     },
@@ -209800,14 +210124,14 @@
       "kickoff": "2026-12-22T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401882765",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": [
         2.05,
@@ -209816,7 +210140,7 @@
       ],
       "oddsProvider": "DraftKings",
       "oddsMarket": "常规时间胜平负（1X2）",
-      "oddsObservedAt": "2026-12-12T15:41:05+00:00",
+      "oddsObservedAt": "2026-12-12T16:42:12+00:00",
       "oddsSourceUpdatedAt": null,
       "probability": [
         45.6,
@@ -210671,6 +210995,14 @@
             3.55,
             3.35
           ]
+        },
+        {
+          "at": "2026-12-12T16:42:12+00:00",
+          "odds": [
+            2.05,
+            3.55,
+            3.35
+          ]
         }
       ]
     },
@@ -210691,14 +211023,14 @@
       "kickoff": "2026-12-26T20:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878737",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -210725,14 +211057,14 @@
       "kickoff": "2026-12-26T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878731",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -210759,14 +211091,14 @@
       "kickoff": "2026-12-26T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878734",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -210793,14 +211125,14 @@
       "kickoff": "2026-12-26T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879196",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -210827,14 +211159,14 @@
       "kickoff": "2026-12-26T23:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879197",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -210861,14 +211193,14 @@
       "kickoff": "2026-12-27T01:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878733",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -210895,14 +211227,14 @@
       "kickoff": "2026-12-27T04:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878732",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -210929,14 +211261,14 @@
       "kickoff": "2026-12-27T22:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878736",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -210963,14 +211295,14 @@
       "kickoff": "2026-12-28T00:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879195",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -210997,14 +211329,14 @@
       "kickoff": "2026-12-28T03:00:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878735",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -211031,14 +211363,14 @@
       "kickoff": "2026-12-30T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879186",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -211065,14 +211397,14 @@
       "kickoff": "2026-12-30T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879190",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -211099,14 +211431,14 @@
       "kickoff": "2026-12-30T04:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879192",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -211133,14 +211465,14 @@
       "kickoff": "2026-12-31T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401878730",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -211167,14 +211499,14 @@
       "kickoff": "2026-12-31T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879187",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -211201,14 +211533,14 @@
       "kickoff": "2026-12-31T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879188",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -211235,14 +211567,14 @@
       "kickoff": "2026-12-31T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879191",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -211269,14 +211601,14 @@
       "kickoff": "2026-12-31T03:30:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879193",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -211303,14 +211635,14 @@
       "kickoff": "2026-12-31T04:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879189",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
@@ -211337,14 +211669,14 @@
       "kickoff": "2026-12-31T04:15:00+08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401879194",
       "sourceName": "ESPN",
-      "observedAt": "2026-12-12T15:41:05+00:00",
+      "observedAt": "2026-12-12T16:42:12+00:00",
       "status": "scheduled",
       "rawStatus": "STATUS_SCHEDULED",
       "displayClock": "0'",
       "score": null,
       "statistics": null,
       "inCurrentList": true,
-      "listObservedAt": "2026-12-12T15:41:05+00:00",
+      "listObservedAt": "2026-12-12T16:42:12+00:00",
       "resultObservedAt": null,
       "odds": null,
       "oddsProvider": null,
