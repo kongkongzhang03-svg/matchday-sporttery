@@ -397,7 +397,54 @@
       "forecastSHA256": "229517f59d37f15e2f12da9d04d3de4c2df73ae564b04cdf013effc971f90664",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401874820",
+      "forecast": {
+        "id": "espn:401874820",
+        "league": "意甲",
+        "home": {
+          "id": "espn:2925",
+          "name": "Cagliari"
+        },
+        "away": {
+          "id": "espn:17530",
+          "name": "Venezia"
+        },
+        "kickoff": "2026-12-12T22:00:00+08:00",
+        "recordedAt": "2026-12-12T12:05:19.044Z",
+        "quoteObservedAt": "2026-12-12T12:05:18+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.9,
+          3.1,
+          2.45
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "1ac8e912924300a888db159066645d1e1230ea0ac0a50549fe577a1b62d7616d",
+        "sourceObservedAt": "2026-12-12T12:05:18+00:00",
+        "leadMinutes": 114.6826,
+        "baseline": [
+          0.4271234352590046,
+          0.2616154048821302,
+          0.3112611598588652
+        ],
+        "candidate": [
+          0.3327461860697093,
+          0.26594206070021875,
+          0.401311753230072
+        ],
+        "market": [
+          0.32059940903334744,
+          0.29991557619248627,
+          0.3794850147741663
+        ]
+      },
+      "forecastSHA256": "0bb4fb8b93f99485e357dc6ada093e6339f1f804daae6035939c2ce502131dc3",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-12T11:02:48.027Z"
+  "updatedAt": "2026-12-12T12:05:19.044Z"
 }
