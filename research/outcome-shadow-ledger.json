@@ -447,7 +447,11 @@
       },
       "forecastSHA256": "0bb4fb8b93f99485e357dc6ada093e6339f1f804daae6035939c2ce502131dc3",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "f31266fa38a1bd5a86e488c0e4e195d8d2113dbe",
+        "committedAt": "2026-12-12T13:18:51Z"
+      }
     },
     {
       "id": "espn:401884701",
@@ -824,7 +828,54 @@
       "forecastSHA256": "fdc74de4036e631e95c08503dee0ef5f5a973d46f99c77ba594704201d7c9597",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401876370",
+      "forecast": {
+        "id": "espn:401876370",
+        "league": "法甲",
+        "home": {
+          "id": "espn:160",
+          "name": "Paris Saint-Germain"
+        },
+        "away": {
+          "id": "espn:6851",
+          "name": "Paris FC"
+        },
+        "kickoff": "2026-12-13T00:15:00+08:00",
+        "recordedAt": "2026-12-12T14:41:40.839Z",
+        "quoteObservedAt": "2026-12-12T14:41:40+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.526316,
+          4.8,
+          5.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "71132eb757e93e42f3118a9bc3b6f4b1d899185b222375be7c8206f7eee827f9",
+        "sourceObservedAt": "2026-12-12T14:41:40+00:00",
+        "leadMinutes": 93.31935,
+        "baseline": [
+          0.48537262623023564,
+          0.24041426662543175,
+          0.2742131071443326
+        ],
+        "candidate": [
+          0.674925314963839,
+          0.16263957617458988,
+          0.16243510886157117
+        ],
+        "market": [
+          0.6267649308725288,
+          0.1993002796311739,
+          0.1739347894962972
+        ]
+      },
+      "forecastSHA256": "ba41ef216d96746d12ff900738f58b3c533d12719faa3980c668589fad7039eb",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-12T13:18:51.168Z"
+  "updatedAt": "2026-12-12T14:41:40.839Z"
 }
