@@ -1495,13 +1495,19 @@
         ]
       },
       "forecastSHA256": "d0b86b424fe5712ba72e6b22b9e86909e73c2baf10e8b9c95e46da3f4187e61f",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "b41a3aaa6168487ba0ff3077ef0d66bd7a6a9fce",
         "committedAt": "2026-12-12T18:34:13Z"
-      }
+      },
+      "actual": [
+        1,
+        1
+      ],
+      "settledAt": "2026-12-12T22:46:02.962Z",
+      "resultObservedAt": "2026-12-12T22:46:02+00:00"
     }
   ],
-  "updatedAt": "2026-12-12T21:52:31.356Z"
+  "updatedAt": "2026-12-12T22:46:02.962Z"
 }
