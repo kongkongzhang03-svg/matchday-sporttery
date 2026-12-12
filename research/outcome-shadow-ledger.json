@@ -396,7 +396,11 @@
       },
       "forecastSHA256": "229517f59d37f15e2f12da9d04d3de4c2df73ae564b04cdf013effc971f90664",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "8615c195857da582500cf1f55e5b61757fa2e67f",
+        "committedAt": "2026-12-12T12:05:19Z"
+      }
     },
     {
       "id": "espn:401874820",
@@ -444,7 +448,383 @@
       "forecastSHA256": "0bb4fb8b93f99485e357dc6ada093e6339f1f804daae6035939c2ce502131dc3",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884701",
+      "forecast": {
+        "id": "espn:401884701",
+        "league": "德甲",
+        "home": {
+          "id": "espn:3307",
+          "name": "SC Paderborn 07"
+        },
+        "away": {
+          "id": "espn:10388",
+          "name": "SV Elversberg"
+        },
+        "kickoff": "2026-12-12T22:30:00+08:00",
+        "recordedAt": "2026-12-12T13:18:51.168Z",
+        "quoteObservedAt": "2026-12-12T13:18:50+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.3,
+          3.7,
+          2.65
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "a5d9b749fb4b981fcf055f3478ad288a10ad52b42f0124ac3ceae0235298477a",
+        "sourceObservedAt": "2026-12-12T13:18:50+00:00",
+        "leadMinutes": 71.1472,
+        "baseline": [
+          0.5153539596984708,
+          0.2169301138549246,
+          0.26771592644660464
+        ],
+        "candidate": [
+          0.423392193280656,
+          0.21487369028853565,
+          0.36173411643080833
+        ],
+        "market": [
+          0.4016796394920115,
+          0.2496927488734125,
+          0.348627611634576
+        ]
+      },
+      "forecastSHA256": "845a74cf865751cf8da19295818aa897cec0fd8352deead2603da63407c4e65f",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884703",
+      "forecast": {
+        "id": "espn:401884703",
+        "league": "德甲",
+        "home": {
+          "id": "espn:122",
+          "name": "FC Cologne"
+        },
+        "away": {
+          "id": "espn:11420",
+          "name": "RB Leipzig"
+        },
+        "kickoff": "2026-12-12T22:30:00+08:00",
+        "recordedAt": "2026-12-12T13:18:51.168Z",
+        "quoteObservedAt": "2026-12-12T13:18:50+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.7,
+          4.1,
+          1.769231
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "a5d9b749fb4b981fcf055f3478ad288a10ad52b42f0124ac3ceae0235298477a",
+        "sourceObservedAt": "2026-12-12T13:18:50+00:00",
+        "leadMinutes": 71.1472,
+        "baseline": [
+          0.36164005638708774,
+          0.22209928454755623,
+          0.416260659065356
+        ],
+        "candidate": [
+          0.247653975379801,
+          0.19018025636815983,
+          0.5621657682520391
+        ],
+        "market": [
+          0.25039166894356213,
+          0.22596321343687323,
+          0.5236451176195647
+        ]
+      },
+      "forecastSHA256": "f8d82e5c3e662275968c495003e666dd5be7f8c5c22ba905430a07bb3aae67e6",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884708",
+      "forecast": {
+        "id": "espn:401884708",
+        "league": "德甲",
+        "home": {
+          "id": "espn:134",
+          "name": "VfB Stuttgart"
+        },
+        "away": {
+          "id": "espn:598",
+          "name": "1. FC Union Berlin"
+        },
+        "kickoff": "2026-12-12T22:30:00+08:00",
+        "recordedAt": "2026-12-12T13:18:51.168Z",
+        "quoteObservedAt": "2026-12-12T13:18:50+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.416667,
+          5,
+          5.75
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "a5d9b749fb4b981fcf055f3478ad288a10ad52b42f0124ac3ceae0235298477a",
+        "sourceObservedAt": "2026-12-12T13:18:50+00:00",
+        "leadMinutes": 71.1472,
+        "baseline": [
+          0.6292365848252444,
+          0.19071379523012486,
+          0.18004961994463084
+        ],
+        "candidate": [
+          0.7028176384827972,
+          0.14898428130831914,
+          0.14819808020888356
+        ],
+        "market": [
+          0.6537185635056406,
+          0.1852203032411691,
+          0.1610611332531905
+        ]
+      },
+      "forecastSHA256": "4c7a7be1524b88b0f6fea8b4a443a99fd65b03244ff38f3245cf956dc08fb18a",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884709",
+      "forecast": {
+        "id": "espn:401884709",
+        "league": "德甲",
+        "home": {
+          "id": "espn:124",
+          "name": "Borussia Dortmund"
+        },
+        "away": {
+          "id": "espn:3841",
+          "name": "FC Augsburg"
+        },
+        "kickoff": "2026-12-12T22:30:00+08:00",
+        "recordedAt": "2026-12-12T13:18:51.168Z",
+        "quoteObservedAt": "2026-12-12T13:18:50+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.571429,
+          4.4,
+          4.6
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "a5d9b749fb4b981fcf055f3478ad288a10ad52b42f0124ac3ceae0235298477a",
+        "sourceObservedAt": "2026-12-12T13:18:50+00:00",
+        "leadMinutes": 71.1472,
+        "baseline": [
+          0.5031307961041592,
+          0.2229178523875335,
+          0.27395135150830724
+        ],
+        "candidate": [
+          0.6339742779466107,
+          0.17381423447358285,
+          0.19221148757980658
+        ],
+        "market": [
+          0.5886653818598749,
+          0.21023769371606393,
+          0.20109692442406119
+        ]
+      },
+      "forecastSHA256": "c4dda3c6abae2b9a3865be4f899ce2dc11e82997f0e08d45ffa5c8a4b57d3c4f",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401878743",
+      "forecast": {
+        "id": "espn:401878743",
+        "league": "英超",
+        "home": {
+          "id": "espn:364",
+          "name": "Liverpool"
+        },
+        "away": {
+          "id": "espn:357",
+          "name": "Leeds United"
+        },
+        "kickoff": "2026-12-12T23:00:00+08:00",
+        "recordedAt": "2026-12-12T13:18:51.168Z",
+        "quoteObservedAt": "2026-12-12T13:18:50+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2,
+          3.75,
+          3.6
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "a5d9b749fb4b981fcf055f3478ad288a10ad52b42f0124ac3ceae0235298477a",
+        "sourceObservedAt": "2026-12-12T13:18:50+00:00",
+        "leadMinutes": 101.1472,
+        "baseline": [
+          0.42320210204749725,
+          0.27624765269932494,
+          0.30055024525317786
+        ],
+        "candidate": [
+          0.5132131689383418,
+          0.21969434223495204,
+          0.2670924888267063
+        ],
+        "market": [
+          0.47872340425531923,
+          0.25531914893617025,
+          0.2659574468085107
+        ]
+      },
+      "forecastSHA256": "a1c6070f1ff26af29f309a5ffd195b5d0a5cb4a74083c0d2a5e2dfacdfa95a08",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401878744",
+      "forecast": {
+        "id": "espn:401878744",
+        "league": "英超",
+        "home": {
+          "id": "espn:373",
+          "name": "Ipswich Town"
+        },
+        "away": {
+          "id": "espn:361",
+          "name": "Newcastle United"
+        },
+        "kickoff": "2026-12-12T23:00:00+08:00",
+        "recordedAt": "2026-12-12T13:18:51.168Z",
+        "quoteObservedAt": "2026-12-12T13:18:50+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.65,
+          3.6,
+          2
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "a5d9b749fb4b981fcf055f3478ad288a10ad52b42f0124ac3ceae0235298477a",
+        "sourceObservedAt": "2026-12-12T13:18:50+00:00",
+        "leadMinutes": 101.1472,
+        "baseline": [
+          0.40756276632822375,
+          0.25151118253481325,
+          0.340926051136963
+        ],
+        "candidate": [
+          0.2614271721889899,
+          0.22848753512331335,
+          0.5100852926876969
+        ],
+        "market": [
+          0.260492040520984,
+          0.26410998552821996,
+          0.4753979739507959
+        ]
+      },
+      "forecastSHA256": "0c61a9aac8c52bf06823d0340f91156d833098f9072789c292be3eb9ec938fb4",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401879206",
+      "forecast": {
+        "id": "espn:401879206",
+        "league": "英超",
+        "home": {
+          "id": "espn:370",
+          "name": "Fulham"
+        },
+        "away": {
+          "id": "espn:337",
+          "name": "Brentford"
+        },
+        "kickoff": "2026-12-12T23:00:00+08:00",
+        "recordedAt": "2026-12-12T13:18:51.168Z",
+        "quoteObservedAt": "2026-12-12T13:18:50+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.15,
+          3.45,
+          2.25
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "a5d9b749fb4b981fcf055f3478ad288a10ad52b42f0124ac3ceae0235298477a",
+        "sourceObservedAt": "2026-12-12T13:18:50+00:00",
+        "leadMinutes": 101.1472,
+        "baseline": [
+          0.33003883508249376,
+          0.2683495068243976,
+          0.4016116580931086
+        ],
+        "candidate": [
+          0.30947381552216197,
+          0.24075834978628688,
+          0.44976783469155107
+        ],
+        "market": [
+          0.30183727034120733,
+          0.2755905511811024,
+          0.4225721784776903
+        ]
+      },
+      "forecastSHA256": "2fb641427626d8b504558273f4acd6a5c399c45d32bfdbc31ac24227a8da2960",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882767",
+      "forecast": {
+        "id": "espn:401882767",
+        "league": "西甲",
+        "home": {
+          "id": "espn:102",
+          "name": "Villarreal"
+        },
+        "away": {
+          "id": "espn:101",
+          "name": "Rayo Vallecano"
+        },
+        "kickoff": "2026-12-12T23:15:00+08:00",
+        "recordedAt": "2026-12-12T13:18:51.168Z",
+        "quoteObservedAt": "2026-12-12T13:18:50+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.666667,
+          4.4,
+          4.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "a5d9b749fb4b981fcf055f3478ad288a10ad52b42f0124ac3ceae0235298477a",
+        "sourceObservedAt": "2026-12-12T13:18:50+00:00",
+        "leadMinutes": 116.1472,
+        "baseline": [
+          0.5636156765075477,
+          0.22459908503827572,
+          0.2117852384541765
+        ],
+        "candidate": [
+          0.6156270323983538,
+          0.18018755744654072,
+          0.20418541015510547
+        ],
+        "market": [
+          0.5717035121447425,
+          0.2165544039717594,
+          0.21174208388349808
+        ]
+      },
+      "forecastSHA256": "fdc74de4036e631e95c08503dee0ef5f5a973d46f99c77ba594704201d7c9597",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-12T12:05:19.044Z"
+  "updatedAt": "2026-12-12T13:18:51.168Z"
 }
