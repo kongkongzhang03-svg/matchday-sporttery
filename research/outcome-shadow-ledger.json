@@ -395,12 +395,18 @@
         ]
       },
       "forecastSHA256": "229517f59d37f15e2f12da9d04d3de4c2df73ae564b04cdf013effc971f90664",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "8615c195857da582500cf1f55e5b61757fa2e67f",
         "committedAt": "2026-12-12T12:05:19Z"
-      }
+      },
+      "actual": [
+        3,
+        3
+      ],
+      "settledAt": "2026-12-12T15:41:06.555Z",
+      "resultObservedAt": "2026-12-12T15:41:05+00:00"
     },
     {
       "id": "espn:401874820",
@@ -686,7 +692,11 @@
       },
       "forecastSHA256": "a1c6070f1ff26af29f309a5ffd195b5d0a5cb4a74083c0d2a5e2dfacdfa95a08",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "a7c12437b19af2893e0dbc3df74e3d41b1751dd1",
+        "committedAt": "2026-12-12T14:41:40Z"
+      }
     },
     {
       "id": "espn:401878744",
@@ -733,7 +743,11 @@
       },
       "forecastSHA256": "0c61a9aac8c52bf06823d0340f91156d833098f9072789c292be3eb9ec938fb4",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "a7c12437b19af2893e0dbc3df74e3d41b1751dd1",
+        "committedAt": "2026-12-12T14:41:40Z"
+      }
     },
     {
       "id": "espn:401879206",
@@ -780,7 +794,11 @@
       },
       "forecastSHA256": "2fb641427626d8b504558273f4acd6a5c399c45d32bfdbc31ac24227a8da2960",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "a7c12437b19af2893e0dbc3df74e3d41b1751dd1",
+        "committedAt": "2026-12-12T14:41:40Z"
+      }
     },
     {
       "id": "espn:401882767",
@@ -827,7 +845,11 @@
       },
       "forecastSHA256": "fdc74de4036e631e95c08503dee0ef5f5a973d46f99c77ba594704201d7c9597",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "a7c12437b19af2893e0dbc3df74e3d41b1751dd1",
+        "committedAt": "2026-12-12T14:41:40Z"
+      }
     },
     {
       "id": "espn:401876370",
@@ -875,7 +897,195 @@
       "forecastSHA256": "ba41ef216d96746d12ff900738f58b3c533d12719faa3980c668589fad7039eb",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401874982",
+      "forecast": {
+        "id": "espn:401874982",
+        "league": "意甲",
+        "home": {
+          "id": "espn:113",
+          "name": "Lecce"
+        },
+        "away": {
+          "id": "espn:3997",
+          "name": "Sassuolo"
+        },
+        "kickoff": "2026-12-13T01:00:00+08:00",
+        "recordedAt": "2026-12-12T15:41:06.555Z",
+        "quoteObservedAt": "2026-12-12T15:41:05+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.8,
+          3.15,
+          2.45
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "b2b3a206f9fc129f9fdd6f4ef5f6857296b8af53abd14a3da3629ff1d7f8d89c",
+        "sourceObservedAt": "2026-12-12T15:41:05+00:00",
+        "leadMinutes": 78.89075,
+        "baseline": [
+          0.47204260281452637,
+          0.22702721122067618,
+          0.3009301859647975
+        ],
+        "candidate": [
+          0.34304536033758526,
+          0.25904263050157506,
+          0.3979120091608397
+        ],
+        "market": [
+          0.3298429319371728,
+          0.2931937172774869,
+          0.37696335078534027
+        ]
+      },
+      "forecastSHA256": "34907f708e366227320f5841d7a6435d413aa2acaa75d9983e21ea42894c32b9",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401878742",
+      "forecast": {
+        "id": "espn:401878742",
+        "league": "英超",
+        "home": {
+          "id": "espn:382",
+          "name": "Manchester City"
+        },
+        "away": {
+          "id": "espn:363",
+          "name": "Chelsea"
+        },
+        "kickoff": "2026-12-13T01:30:00+08:00",
+        "recordedAt": "2026-12-12T15:41:06.555Z",
+        "quoteObservedAt": "2026-12-12T15:41:05+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.666667,
+          4.3,
+          4.6
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "b2b3a206f9fc129f9fdd6f4ef5f6857296b8af53abd14a3da3629ff1d7f8d89c",
+        "sourceObservedAt": "2026-12-12T15:41:05+00:00",
+        "leadMinutes": 108.89075,
+        "baseline": [
+          0.49701568062764157,
+          0.22940722205289285,
+          0.27357709731946556
+        ],
+        "candidate": [
+          0.6157896228310568,
+          0.18489836096203127,
+          0.19931201620691205
+        ],
+        "market": [
+          0.5714560373077935,
+          0.22149463240271353,
+          0.2070493302894931
+        ]
+      },
+      "forecastSHA256": "442bb6dee345cf06aa7cac3973d676318f744ea83d1be8e2438edc1491ca9ee4",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882770",
+      "forecast": {
+        "id": "espn:401882770",
+        "league": "西甲",
+        "home": {
+          "id": "espn:99",
+          "name": "Málaga"
+        },
+        "away": {
+          "id": "espn:83",
+          "name": "Barcelona"
+        },
+        "kickoff": "2026-12-13T01:30:00+08:00",
+        "recordedAt": "2026-12-12T15:41:06.555Z",
+        "quoteObservedAt": "2026-12-12T15:41:05+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          15,
+          9.5,
+          1.142857
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "b2b3a206f9fc129f9fdd6f4ef5f6857296b8af53abd14a3da3629ff1d7f8d89c",
+        "sourceObservedAt": "2026-12-12T15:41:05+00:00",
+        "leadMinutes": 108.89075,
+        "baseline": [
+          0.19366939933341198,
+          0.1826066649210049,
+          0.6237239357455832
+        ],
+        "candidate": [
+          0.05024781734992076,
+          0.07184251604506732,
+          0.8779096666050119
+        ],
+        "market": [
+          0.06367825057404033,
+          0.10054460616953738,
+          0.8357771432564224
+        ]
+      },
+      "forecastSHA256": "aad0789584fb7219af80466b56d81252c4d5a1db681bbbf57335e419a71c9827",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884705",
+      "forecast": {
+        "id": "espn:401884705",
+        "league": "德甲",
+        "home": {
+          "id": "espn:268",
+          "name": "Borussia Mönchengladbach"
+        },
+        "away": {
+          "id": "espn:125",
+          "name": "Eintracht Frankfurt"
+        },
+        "kickoff": "2026-12-13T01:30:00+08:00",
+        "recordedAt": "2026-12-12T15:41:06.555Z",
+        "quoteObservedAt": "2026-12-12T15:41:05+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.75,
+          3.85,
+          2.15
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "b2b3a206f9fc129f9fdd6f4ef5f6857296b8af53abd14a3da3629ff1d7f8d89c",
+        "sourceObservedAt": "2026-12-12T15:41:05+00:00",
+        "leadMinutes": 108.89075,
+        "baseline": [
+          0.40027812300365617,
+          0.2165680717378167,
+          0.3831538052585272
+        ],
+        "candidate": [
+          0.34402518745057015,
+          0.20374247793637681,
+          0.4522323346130531
+        ],
+        "market": [
+          0.3340732519422864,
+          0.2386237513873474,
+          0.4273029966703663
+        ]
+      },
+      "forecastSHA256": "02b2322a24169a531acf36cf3d493a55a277d2cda6207d1822e35f6316d82f69",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-12T14:41:40.839Z"
+  "updatedAt": "2026-12-12T15:41:06.555Z"
 }
