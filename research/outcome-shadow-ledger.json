@@ -925,12 +925,18 @@
         ]
       },
       "forecastSHA256": "ba41ef216d96746d12ff900738f58b3c533d12719faa3980c668589fad7039eb",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "bb695a7833e7dcec27e650fe8eee1085b5172d2f",
         "committedAt": "2026-12-12T15:41:06Z"
-      }
+      },
+      "actual": [
+        2,
+        0
+      ],
+      "settledAt": "2026-12-12T18:34:12.924Z",
+      "resultObservedAt": "2026-12-12T18:34:12+00:00"
     },
     {
       "id": "espn:401874982",
@@ -1135,7 +1141,289 @@
         "commit": "e0a8c8556009e3723c9e94f2277db982349046bb",
         "committedAt": "2026-12-12T16:42:13Z"
       }
+    },
+    {
+      "id": "espn:401874821",
+      "forecast": {
+        "id": "espn:401874821",
+        "league": "意甲",
+        "home": {
+          "id": "espn:2572",
+          "name": "Como"
+        },
+        "away": {
+          "id": "espn:107",
+          "name": "Bologna"
+        },
+        "kickoff": "2026-12-13T03:45:00+08:00",
+        "recordedAt": "2026-12-12T18:34:12.924Z",
+        "quoteObservedAt": "2026-12-12T18:34:12+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.540541,
+          3.9,
+          5.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "59aa2669dd8c22736498eb868ee16c17ed44efc152170d9a01c025d31bf5c62d",
+        "sourceObservedAt": "2026-12-12T18:34:12+00:00",
+        "leadMinutes": 70.7846,
+        "baseline": [
+          0.45412785627295904,
+          0.26074191417607323,
+          0.28513022955096773
+        ],
+        "candidate": [
+          0.6452383286784272,
+          0.19786244836362044,
+          0.15689922295795242
+        ],
+        "market": [
+          0.5969761214060068,
+          0.2358118438581875,
+          0.16721203473580565
+        ]
+      },
+      "forecastSHA256": "be4bcb30b5df0819f19f271d92f4b81610bd7eacf1de550ec3246c298b361149",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401876371",
+      "forecast": {
+        "id": "espn:401876371",
+        "league": "法甲",
+        "home": {
+          "id": "espn:2502",
+          "name": "Nice"
+        },
+        "away": {
+          "id": "espn:175",
+          "name": "Lens"
+        },
+        "kickoff": "2026-12-13T03:45:00+08:00",
+        "recordedAt": "2026-12-12T18:34:12.924Z",
+        "quoteObservedAt": "2026-12-12T18:34:12+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.35,
+          3.65,
+          2.9
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "59aa2669dd8c22736498eb868ee16c17ed44efc152170d9a01c025d31bf5c62d",
+        "sourceObservedAt": "2026-12-12T18:34:12+00:00",
+        "leadMinutes": 70.7846,
+        "baseline": [
+          0.4538177204542846,
+          0.23782268679428026,
+          0.3083595927514351
+        ],
+        "candidate": [
+          0.4311598455467509,
+          0.22752122153940302,
+          0.3413189329138461
+        ],
+        "market": [
+          0.40746800115484555,
+          0.2623424117024348,
+          0.3301895871427197
+        ]
+      },
+      "forecastSHA256": "7bdf0185015242587fe7091adf8e51817406ff3c543bedc45c7b44f4fca90c38",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401876373",
+      "forecast": {
+        "id": "espn:401876373",
+        "league": "法甲",
+        "home": {
+          "id": "espn:3236",
+          "name": "Le Havre AC"
+        },
+        "away": {
+          "id": "espn:2697",
+          "name": "Le Mans"
+        },
+        "kickoff": "2026-12-13T03:45:00+08:00",
+        "recordedAt": "2026-12-12T18:34:12.924Z",
+        "quoteObservedAt": "2026-12-12T18:34:12+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.75,
+          3.3,
+          2.6
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "59aa2669dd8c22736498eb868ee16c17ed44efc152170d9a01c025d31bf5c62d",
+        "sourceObservedAt": "2026-12-12T18:34:12+00:00",
+        "leadMinutes": 70.7846,
+        "baseline": [
+          0.3440916885955856,
+          0.24043861198721816,
+          0.41546969941719625
+        ],
+        "candidate": [
+          0.3613790866426163,
+          0.2540034885355715,
+          0.38461742482181216
+        ],
+        "market": [
+          0.3458980044345898,
+          0.28824833702882485,
+          0.3658536585365853
+        ]
+      },
+      "forecastSHA256": "c7da4b31b0c3796569b84f7e65bdc8d46611d104e7ccf244cf03dcbcf54c8516",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401876374",
+      "forecast": {
+        "id": "espn:401876374",
+        "league": "法甲",
+        "home": {
+          "id": "espn:6997",
+          "name": "Brest"
+        },
+        "away": {
+          "id": "espn:170",
+          "name": "Troyes"
+        },
+        "kickoff": "2026-12-13T03:45:00+08:00",
+        "recordedAt": "2026-12-12T18:34:12.924Z",
+        "quoteObservedAt": "2026-12-12T18:34:12+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.8,
+          3.9,
+          4.3
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "59aa2669dd8c22736498eb868ee16c17ed44efc152170d9a01c025d31bf5c62d",
+        "sourceObservedAt": "2026-12-12T18:34:12+00:00",
+        "leadMinutes": 70.7846,
+        "baseline": [
+          0.5929689776949251,
+          0.2149099108867889,
+          0.192121111418286
+        ],
+        "candidate": [
+          0.5732150978037519,
+          0.20896382676302458,
+          0.21782107543322352
+        ],
+        "market": [
+          0.5318744053282588,
+          0.2454804947668887,
+          0.2226450999048525
+        ]
+      },
+      "forecastSHA256": "c42849da398117cdcf9a2e20e00aaf4ae57d06301f5cb0ad01a6a081d7e1dcd0",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401876376",
+      "forecast": {
+        "id": "espn:401876376",
+        "league": "法甲",
+        "home": {
+          "id": "espn:7868",
+          "name": "Angers"
+        },
+        "away": {
+          "id": "espn:180",
+          "name": "Strasbourg"
+        },
+        "kickoff": "2026-12-13T03:45:00+08:00",
+        "recordedAt": "2026-12-12T18:34:12.924Z",
+        "quoteObservedAt": "2026-12-12T18:34:12+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.85,
+          3.55,
+          1.952381
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "59aa2669dd8c22736498eb868ee16c17ed44efc152170d9a01c025d31bf5c62d",
+        "sourceObservedAt": "2026-12-12T18:34:12+00:00",
+        "leadMinutes": 70.7846,
+        "baseline": [
+          0.31901056116245363,
+          0.22450983619349477,
+          0.4564796026440517
+        ],
+        "candidate": [
+          0.2457980050089693,
+          0.23151613645738953,
+          0.5226858585336411
+        ],
+        "market": [
+          0.24652047360680956,
+          0.2673531896862583,
+          0.48612633670693217
+        ]
+      },
+      "forecastSHA256": "5a8dcfc72015afc15e9bfde3e96544758e71af5f1f0ae927119eb508617342fc",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882775",
+      "forecast": {
+        "id": "espn:401882775",
+        "league": "西甲",
+        "home": {
+          "id": "espn:244",
+          "name": "Real Betis"
+        },
+        "away": {
+          "id": "espn:87",
+          "name": "Racing Santander"
+        },
+        "kickoff": "2026-12-13T04:00:00+08:00",
+        "recordedAt": "2026-12-12T18:34:12.924Z",
+        "quoteObservedAt": "2026-12-12T18:34:12+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.47619,
+          5.25,
+          5.75
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "59aa2669dd8c22736498eb868ee16c17ed44efc152170d9a01c025d31bf5c62d",
+        "sourceObservedAt": "2026-12-12T18:34:12+00:00",
+        "leadMinutes": 85.7846,
+        "baseline": [
+          0.6270825248295611,
+          0.18427974163800223,
+          0.18863773353243676
+        ],
+        "candidate": [
+          0.6988506943341787,
+          0.14689231262013466,
+          0.15425699304568657
+        ],
+        "market": [
+          0.6502340627227354,
+          0.18283219448584279,
+          0.16693374279142167
+        ]
+      },
+      "forecastSHA256": "d0b86b424fe5712ba72e6b22b9e86909e73c2baf10e8b9c95e46da3f4187e61f",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-12T17:41:23.154Z"
+  "updatedAt": "2026-12-12T18:34:12.924Z"
 }
