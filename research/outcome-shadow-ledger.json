@@ -1553,7 +1553,11 @@
       },
       "forecastSHA256": "afd73aba0990a6dc4d963ab4a571187e451b08855ff570da5fd66c16223273e1",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "0469bd054f796d4c57f798bfd1092a75cd7d9e5b",
+        "committedAt": "2026-12-13T11:18:33Z"
+      }
     },
     {
       "id": "espn:401882776",
@@ -1601,7 +1605,242 @@
       "forecastSHA256": "35bfc891c88e2240e0e69eca7ce2eccc18553ce43791c6933230f10d76a62084",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401874766",
+      "forecast": {
+        "id": "espn:401874766",
+        "league": "意甲",
+        "home": {
+          "id": "espn:110",
+          "name": "Internazionale"
+        },
+        "away": {
+          "id": "espn:239",
+          "name": "Torino"
+        },
+        "kickoff": "2026-12-13T22:00:00+08:00",
+        "recordedAt": "2026-12-13T12:24:17.717Z",
+        "quoteObservedAt": "2026-12-13T12:24:17+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.263158,
+          5.75,
+          8.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "785ebeb78ed9e8dc5d026e9377ab730d53a5020e40d03142171cfe118e77757e",
+        "sourceObservedAt": "2026-12-13T12:24:17+00:00",
+        "leadMinutes": 95.70471666666667,
+        "baseline": [
+          0.5754277230580255,
+          0.1976067730732177,
+          0.2269655038687569
+        ],
+        "candidate": [
+          0.7812413112942602,
+          0.12482351188106577,
+          0.09393517682467394
+        ],
+        "market": [
+          0.7308411051026295,
+          0.16055091976334387,
+          0.10860797513402673
+        ]
+      },
+      "forecastSHA256": "ecbe0f3d61ffc2a67be0c6a86857148e979c4223238beb00c43bc1f96ca62fae",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401876372",
+      "forecast": {
+        "id": "espn:401876372",
+        "league": "法甲",
+        "home": {
+          "id": "espn:273",
+          "name": "Lorient"
+        },
+        "away": {
+          "id": "espn:166",
+          "name": "Lille"
+        },
+        "kickoff": "2026-12-13T22:00:00+08:00",
+        "recordedAt": "2026-12-13T12:24:17.717Z",
+        "quoteObservedAt": "2026-12-13T12:24:17+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.3,
+          3.15,
+          2.35
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "785ebeb78ed9e8dc5d026e9377ab730d53a5020e40d03142171cfe118e77757e",
+        "sourceObservedAt": "2026-12-13T12:24:17+00:00",
+        "leadMinutes": 95.70471666666667,
+        "baseline": [
+          0.36865137117604463,
+          0.3029230358309867,
+          0.32842559299296864
+        ],
+        "candidate": [
+          0.2972115504065646,
+          0.2693827100479332,
+          0.4334057395455022
+        ],
+        "market": [
+          0.2896976812444967,
+          0.303492808922806,
+          0.4068095098326974
+        ]
+      },
+      "forecastSHA256": "d836a5c0e7bb75ef79a3182079a490e17758e21039b7d2aa8edadee8a24b11c5",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401878741",
+      "forecast": {
+        "id": "espn:401878741",
+        "league": "英超",
+        "home": {
+          "id": "espn:366",
+          "name": "Sunderland"
+        },
+        "away": {
+          "id": "espn:393",
+          "name": "Nottingham Forest"
+        },
+        "kickoff": "2026-12-13T22:00:00+08:00",
+        "recordedAt": "2026-12-13T12:24:17.717Z",
+        "quoteObservedAt": "2026-12-13T12:24:17+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.8,
+          3.15,
+          2.15
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "785ebeb78ed9e8dc5d026e9377ab730d53a5020e40d03142171cfe118e77757e",
+        "sourceObservedAt": "2026-12-13T12:24:17+00:00",
+        "leadMinutes": 95.70471666666667,
+        "baseline": [
+          0.34463488902879513,
+          0.2894751279333389,
+          0.365889983037866
+        ],
+        "candidate": [
+          0.2536083796408342,
+          0.2688716609977821,
+          0.4775199593613837
+        ],
+        "market": [
+          0.2516488620529494,
+          0.30357640501625643,
+          0.4447747329307943
+        ]
+      },
+      "forecastSHA256": "de75d354f43ae55a94d1ce159db70bdd19c7d5dca355717cb5cef6dd5de30aa3",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401878745",
+      "forecast": {
+        "id": "espn:401878745",
+        "league": "英超",
+        "home": {
+          "id": "espn:331",
+          "name": "Brighton & Hove Albion"
+        },
+        "away": {
+          "id": "espn:368",
+          "name": "Everton"
+        },
+        "kickoff": "2026-12-13T22:00:00+08:00",
+        "recordedAt": "2026-12-13T12:24:17.717Z",
+        "quoteObservedAt": "2026-12-13T12:24:17+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.769231,
+          3.75,
+          4.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "785ebeb78ed9e8dc5d026e9377ab730d53a5020e40d03142171cfe118e77757e",
+        "sourceObservedAt": "2026-12-13T12:24:17+00:00",
+        "leadMinutes": 95.70471666666667,
+        "baseline": [
+          0.5965211216524113,
+          0.2389159832466183,
+          0.1645628951009705
+        ],
+        "candidate": [
+          0.5787089528502917,
+          0.21618206705261872,
+          0.20510898009708958
+        ],
+        "market": [
+          0.5362052837859316,
+          0.2529789361167647,
+          0.2108157800973039
+        ]
+      },
+      "forecastSHA256": "57ab68a25b8156b025ab31bcc8c0314fba12fb69251dcdd4dd205f0456f3c64d",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401878746",
+      "forecast": {
+        "id": "espn:401878746",
+        "league": "英超",
+        "home": {
+          "id": "espn:359",
+          "name": "Arsenal"
+        },
+        "away": {
+          "id": "espn:349",
+          "name": "AFC Bournemouth"
+        },
+        "kickoff": "2026-12-13T22:00:00+08:00",
+        "recordedAt": "2026-12-13T12:24:17.717Z",
+        "quoteObservedAt": "2026-12-13T12:24:17+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.666667,
+          3.95,
+          5.25
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "785ebeb78ed9e8dc5d026e9377ab730d53a5020e40d03142171cfe118e77757e",
+        "sourceObservedAt": "2026-12-13T12:24:17+00:00",
+        "leadMinutes": 95.70471666666667,
+        "baseline": [
+          0.44615669646453476,
+          0.26393945791704676,
+          0.2899038456184184
+        ],
+        "candidate": [
+          0.6213391180914689,
+          0.2050206328575406,
+          0.17364024905099043
+        ],
+        "market": [
+          0.5749104281928988,
+          0.24257828825948707,
+          0.18251128354761412
+        ]
+      },
+      "forecastSHA256": "7941c9718025b55c343186db5667cd265d87c2243988162349dedd088cea455a",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-13T11:18:33.211Z"
+  "updatedAt": "2026-12-13T12:24:17.717Z"
 }
