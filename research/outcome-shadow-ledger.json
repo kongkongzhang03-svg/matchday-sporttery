@@ -2055,12 +2055,18 @@
         ]
       },
       "forecastSHA256": "208c4ec145f25d38d55256013f2955e74afbce8d45bfe05b6a7bb0020dfde7b1",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "81f5227206f75b8667eda8320c88eaf7cc10105d",
         "committedAt": "2026-12-13T15:50:52Z"
-      }
+      },
+      "actual": [
+        4,
+        2
+      ],
+      "settledAt": "2026-12-13T18:46:32.750Z",
+      "resultObservedAt": "2026-12-13T18:46:31+00:00"
     },
     {
       "id": "espn:401879208",
@@ -2106,12 +2112,18 @@
         ]
       },
       "forecastSHA256": "76ed5320f24aa3ca4aaa4c4a1205b56f35c270ae0d94dff8ef3397f81afacf14",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "81f5227206f75b8667eda8320c88eaf7cc10105d",
         "committedAt": "2026-12-13T15:50:52Z"
-      }
+      },
+      "actual": [
+        0,
+        6
+      ],
+      "settledAt": "2026-12-13T18:46:32.750Z",
+      "resultObservedAt": "2026-12-13T18:46:31+00:00"
     },
     {
       "id": "espn:401884707",
@@ -2157,12 +2169,18 @@
         ]
       },
       "forecastSHA256": "735e96f0b6d032975fdb7bae7dcf283dd4b656d058db728182ab683560e08756",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "81f5227206f75b8667eda8320c88eaf7cc10105d",
         "committedAt": "2026-12-13T15:50:52Z"
-      }
+      },
+      "actual": [
+        3,
+        1
+      ],
+      "settledAt": "2026-12-13T18:46:32.750Z",
+      "resultObservedAt": "2026-12-13T18:46:31+00:00"
     },
     {
       "id": "espn:401874761",
@@ -2311,7 +2329,11 @@
       },
       "forecastSHA256": "bf1f02c044009e7171c32fe67a4df2d67ea553a8c84382c3074ffded0ca80071",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "bdc5d8e2cdff57a30877ee3a99661110abfb9e93",
+        "committedAt": "2026-12-13T17:50:02Z"
+      }
     },
     {
       "id": "espn:401879207",
@@ -2453,7 +2475,54 @@
       "forecastSHA256": "54d03bc3cefdf09f4b1b2a245e9da593bbbe70aa99b2e5b2d14440c24588bb88",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882769",
+      "forecast": {
+        "id": "espn:401882769",
+        "league": "西甲",
+        "home": {
+          "id": "espn:86",
+          "name": "Real Madrid"
+        },
+        "away": {
+          "id": "espn:97",
+          "name": "Osasuna"
+        },
+        "kickoff": "2026-12-14T04:00:00+08:00",
+        "recordedAt": "2026-12-13T18:46:32.750Z",
+        "quoteObservedAt": "2026-12-13T18:46:31+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.111111,
+          10,
+          19
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "d6dcba984a98dee28ad653ba2eb3dbe39cd06bf87a90ef6ffae119a0995b78df",
+        "sourceObservedAt": "2026-12-13T18:46:31+00:00",
+        "leadMinutes": 73.45416666666667,
+        "baseline": [
+          0.7029059945446052,
+          0.17281654651100092,
+          0.12427745894439382
+        ],
+        "candidate": [
+          0.8947934139374369,
+          0.06703615606646254,
+          0.03817042999610043
+        ],
+        "market": [
+          0.8550000123975002,
+          0.0949999918774999,
+          0.04999999572499994
+        ]
+      },
+      "forecastSHA256": "b557ee7887ccd815bc5f0d078092283c7574a35319a11da0bea735d38b981346",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-13T17:50:02.352Z"
+  "updatedAt": "2026-12-13T18:46:32.750Z"
 }
