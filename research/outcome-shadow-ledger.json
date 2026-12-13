@@ -1998,12 +1998,18 @@
         ]
       },
       "forecastSHA256": "a61ca9ea095fc16e084043dc11361da2d32fc542f0694075e41b75757f83db2d",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "1cd598570f305954618b9f7b445f92d85a8c9abf",
         "committedAt": "2026-12-13T14:54:26Z"
-      }
+      },
+      "actual": [
+        1,
+        1
+      ],
+      "settledAt": "2026-12-13T17:50:02.352Z",
+      "resultObservedAt": "2026-12-13T17:50:01+00:00"
     },
     {
       "id": "espn:401876369",
@@ -2203,7 +2209,11 @@
       },
       "forecastSHA256": "2e9fa821089c8472d9548fe18a95df89aa1d377d2995c997c4c0d8ca0eafb2b2",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "96d31d28098f583b81e69f66ff11c1204b9d4bd6",
+        "committedAt": "2026-12-13T16:50:04Z"
+      }
     },
     {
       "id": "espn:401882768",
@@ -2250,7 +2260,11 @@
       },
       "forecastSHA256": "d735fb26309072445dbd46ace26cf47d0f63a35d8a2e7e2afeaff09a87ba58a8",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "96d31d28098f583b81e69f66ff11c1204b9d4bd6",
+        "committedAt": "2026-12-13T16:50:04Z"
+      }
     },
     {
       "id": "espn:401884702",
@@ -2298,7 +2312,148 @@
       "forecastSHA256": "bf1f02c044009e7171c32fe67a4df2d67ea553a8c84382c3074ffded0ca80071",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401879207",
+      "forecast": {
+        "id": "espn:401879207",
+        "league": "英超",
+        "home": {
+          "id": "espn:384",
+          "name": "Crystal Palace"
+        },
+        "away": {
+          "id": "espn:360",
+          "name": "Manchester United"
+        },
+        "kickoff": "2026-12-14T03:00:00+08:00",
+        "recordedAt": "2026-12-13T17:50:02.352Z",
+        "quoteObservedAt": "2026-12-13T17:50:01+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.1,
+          3.8,
+          2.15
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "6b5a911cea7f4fe3bc2ab6d6b9b91593f9852f53d2f668b3e537cd4dfc68644d",
+        "sourceObservedAt": "2026-12-13T17:50:01+00:00",
+        "leadMinutes": 69.9608,
+        "baseline": [
+          0.47185866700806717,
+          0.21909312280425144,
+          0.30904821018768136
+        ],
+        "candidate": [
+          0.313662087565006,
+          0.21531351834436316,
+          0.47102439409063085
+        ],
+        "market": [
+          0.3069697538981777,
+          0.250422693969566,
+          0.4426075521322562
+        ]
+      },
+      "forecastSHA256": "f453cd6c335c55e5559e52f75bead4e8ae917f8644c1ac22941f04cda8055aaf",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401875028",
+      "forecast": {
+        "id": "espn:401875028",
+        "league": "意甲",
+        "home": {
+          "id": "espn:114",
+          "name": "Napoli"
+        },
+        "away": {
+          "id": "espn:103",
+          "name": "AC Milan"
+        },
+        "kickoff": "2026-12-14T03:45:00+08:00",
+        "recordedAt": "2026-12-13T17:50:02.352Z",
+        "quoteObservedAt": "2026-12-13T17:50:01+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.1,
+          3.35,
+          3.2
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "6b5a911cea7f4fe3bc2ab6d6b9b91593f9852f53d2f668b3e537cd4dfc68644d",
+        "sourceObservedAt": "2026-12-13T17:50:01+00:00",
+        "leadMinutes": 114.9608,
+        "baseline": [
+          0.32938626161460427,
+          0.2514899508306585,
+          0.4191237875547372
+        ],
+        "candidate": [
+          0.46761562562845027,
+          0.23954282239699934,
+          0.2928415519745503
+        ],
+        "market": [
+          0.4379979570990806,
+          0.27456588355464756,
+          0.2874361593462717
+        ]
+      },
+      "forecastSHA256": "0589ec47886671b76199a7ceeaa9e3ea69cdb3412c57b7fb30700da3dfcbcc04",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401876368",
+      "forecast": {
+        "id": "espn:401876368",
+        "league": "法甲",
+        "home": {
+          "id": "espn:167",
+          "name": "Lyon"
+        },
+        "away": {
+          "id": "espn:176",
+          "name": "Marseille"
+        },
+        "kickoff": "2026-12-14T03:45:00+08:00",
+        "recordedAt": "2026-12-13T17:50:02.352Z",
+        "quoteObservedAt": "2026-12-13T17:50:01+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.25,
+          3.45,
+          3.2
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "6b5a911cea7f4fe3bc2ab6d6b9b91593f9852f53d2f668b3e537cd4dfc68644d",
+        "sourceObservedAt": "2026-12-13T17:50:01+00:00",
+        "leadMinutes": 114.9608,
+        "baseline": [
+          0.4094500135825732,
+          0.24683236587317187,
+          0.34371762054425486
+        ],
+        "candidate": [
+          0.45219527483966715,
+          0.24205774569499217,
+          0.30574697946534063
+        ],
+        "market": [
+          0.42457456013844824,
+          0.2768964522642054,
+          0.2985289875973464
+        ]
+      },
+      "forecastSHA256": "54d03bc3cefdf09f4b1b2a245e9da593bbbe70aa99b2e5b2d14440c24588bb88",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-13T16:50:04.260Z"
+  "updatedAt": "2026-12-13T17:50:02.352Z"
 }
