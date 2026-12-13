@@ -1507,7 +1507,54 @@
       ],
       "settledAt": "2026-12-12T22:46:02.962Z",
       "resultObservedAt": "2026-12-12T22:46:02+00:00"
+    },
+    {
+      "id": "espn:401875007",
+      "forecast": {
+        "id": "espn:401875007",
+        "league": "意甲",
+        "home": {
+          "id": "espn:112",
+          "name": "Lazio"
+        },
+        "away": {
+          "id": "espn:104",
+          "name": "AS Roma"
+        },
+        "kickoff": "2026-12-13T19:30:00+08:00",
+        "recordedAt": "2026-12-13T10:01:06.513Z",
+        "quoteObservedAt": "2026-12-13T10:01:06+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.1,
+          3.4,
+          2.15
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "b3301603fd5c2cfd86076a63c7ef240ce4acd5d5f1f61e0d190fa3a5f87f7140",
+        "sourceObservedAt": "2026-12-13T10:01:06+00:00",
+        "leadMinutes": 88.89145,
+        "baseline": [
+          0.42059426118441834,
+          0.2218099088608152,
+          0.3575958299547666
+        ],
+        "candidate": [
+          0.305022793651036,
+          0.23692638586676346,
+          0.45805082048220047
+        ],
+        "market": [
+          0.298184784825617,
+          0.2718743626351214,
+          0.4299408525392617
+        ]
+      },
+      "forecastSHA256": "afd73aba0990a6dc4d963ab4a571187e451b08855ff570da5fd66c16223273e1",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-13T08:35:31.055Z"
+  "updatedAt": "2026-12-13T10:01:06.513Z"
 }
