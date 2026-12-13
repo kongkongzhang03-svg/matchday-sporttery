@@ -1554,7 +1554,54 @@
       "forecastSHA256": "afd73aba0990a6dc4d963ab4a571187e451b08855ff570da5fd66c16223273e1",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882776",
+      "forecast": {
+        "id": "espn:401882776",
+        "league": "西甲",
+        "home": {
+          "id": "espn:1068",
+          "name": "Atlético Madrid"
+        },
+        "away": {
+          "id": "espn:94",
+          "name": "Valencia"
+        },
+        "kickoff": "2026-12-13T21:00:00+08:00",
+        "recordedAt": "2026-12-13T11:18:33.211Z",
+        "quoteObservedAt": "2026-12-13T11:18:32+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.4,
+          4.8,
+          8
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "5d9432b38396d4a9015f252df8f17b2cbf1eb7478570e38646fa2f61f1f4ec9d",
+        "sourceObservedAt": "2026-12-13T11:18:32+00:00",
+        "leadMinutes": 101.44648333333333,
+        "baseline": [
+          0.6305848137015864,
+          0.2031597203873695,
+          0.16625546591104406
+        ],
+        "candidate": [
+          0.7336171753386612,
+          0.16060353272311803,
+          0.10577929193822073
+        ],
+        "market": [
+          0.6818181818181818,
+          0.19886363636363635,
+          0.11931818181818181
+        ]
+      },
+      "forecastSHA256": "35bfc891c88e2240e0e69eca7ce2eccc18553ce43791c6933230f10d76a62084",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-13T10:01:06.513Z"
+  "updatedAt": "2026-12-13T11:18:33.211Z"
 }
