@@ -1609,12 +1609,18 @@
         ]
       },
       "forecastSHA256": "35bfc891c88e2240e0e69eca7ce2eccc18553ce43791c6933230f10d76a62084",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "6fe390c46ceea010b37d795283848cd0d3824910",
         "committedAt": "2026-12-13T12:24:17Z"
-      }
+      },
+      "actual": [
+        2,
+        2
+      ],
+      "settledAt": "2026-12-13T15:50:52.351Z",
+      "resultObservedAt": "2026-12-13T15:50:51+00:00"
     },
     {
       "id": "espn:401874766",
@@ -1963,7 +1969,11 @@
       },
       "forecastSHA256": "a61ca9ea095fc16e084043dc11361da2d32fc542f0694075e41b75757f83db2d",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "1cd598570f305954618b9f7b445f92d85a8c9abf",
+        "committedAt": "2026-12-13T14:54:26Z"
+      }
     },
     {
       "id": "espn:401876369",
@@ -2105,7 +2115,101 @@
       "forecastSHA256": "735e96f0b6d032975fdb7bae7dcf283dd4b656d058db728182ab683560e08756",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401874761",
+      "forecast": {
+        "id": "espn:401874761",
+        "league": "意甲",
+        "home": {
+          "id": "espn:115",
+          "name": "Parma"
+        },
+        "away": {
+          "id": "espn:109",
+          "name": "Fiorentina"
+        },
+        "kickoff": "2026-12-14T01:00:00+08:00",
+        "recordedAt": "2026-12-13T15:50:52.351Z",
+        "quoteObservedAt": "2026-12-13T15:50:51+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          4.5,
+          3.55,
+          1.740741
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "8dfe071db88bec9fa787d8af897eb2aaf26c987a2f3630c3b15d5a1ccc5d047d",
+        "sourceObservedAt": "2026-12-13T15:50:51+00:00",
+        "leadMinutes": 69.12748333333333,
+        "baseline": [
+          0.34313253521165016,
+          0.2373090689257032,
+          0.4195583958626467
+        ],
+        "candidate": [
+          0.20028069415199454,
+          0.22434777200025,
+          0.5753715338477554
+        ],
+        "market": [
+          0.2060703532132468,
+          0.2612159406928481,
+          0.5327137060939052
+        ]
+      },
+      "forecastSHA256": "2e9fa821089c8472d9548fe18a95df89aa1d377d2995c997c4c0d8ca0eafb2b2",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882768",
+      "forecast": {
+        "id": "espn:401882768",
+        "league": "西甲",
+        "home": {
+          "id": "espn:89",
+          "name": "Real Sociedad"
+        },
+        "away": {
+          "id": "espn:2922",
+          "name": "Getafe"
+        },
+        "kickoff": "2026-12-14T01:30:00+08:00",
+        "recordedAt": "2026-12-13T15:50:52.351Z",
+        "quoteObservedAt": "2026-12-13T15:50:51+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.526316,
+          4.2,
+          6.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "8dfe071db88bec9fa787d8af897eb2aaf26c987a2f3630c3b15d5a1ccc5d047d",
+        "sourceObservedAt": "2026-12-13T15:50:51+00:00",
+        "leadMinutes": 99.12748333333333,
+        "baseline": [
+          0.5426838463380779,
+          0.21660938061528112,
+          0.24070677304664098
+        ],
+        "candidate": [
+          0.6759426898530886,
+          0.18893650973680928,
+          0.13512080041010205
+        ],
+        "market": [
+          0.6256935744515261,
+          0.22738240804346557,
+          0.14692401750500853
+        ]
+      },
+      "forecastSHA256": "d735fb26309072445dbd46ace26cf47d0f63a35d8a2e7e2afeaff09a87ba58a8",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-13T14:54:26.035Z"
+  "updatedAt": "2026-12-13T15:50:52.351Z"
 }
