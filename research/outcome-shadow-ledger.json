@@ -1552,12 +1552,18 @@
         ]
       },
       "forecastSHA256": "afd73aba0990a6dc4d963ab4a571187e451b08855ff570da5fd66c16223273e1",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "0469bd054f796d4c57f798bfd1092a75cd7d9e5b",
         "committedAt": "2026-12-13T11:18:33Z"
-      }
+      },
+      "actual": [
+        2,
+        1
+      ],
+      "settledAt": "2026-12-13T13:52:45.697Z",
+      "resultObservedAt": "2026-12-13T13:52:45+00:00"
     },
     {
       "id": "espn:401882776",
@@ -1604,7 +1610,11 @@
       },
       "forecastSHA256": "35bfc891c88e2240e0e69eca7ce2eccc18553ce43791c6933230f10d76a62084",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "6fe390c46ceea010b37d795283848cd0d3824910",
+        "committedAt": "2026-12-13T12:24:17Z"
+      }
     },
     {
       "id": "espn:401874766",
@@ -1840,7 +1850,101 @@
       "forecastSHA256": "7941c9718025b55c343186db5667cd265d87c2243988162349dedd088cea455a",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884706",
+      "forecast": {
+        "id": "espn:401884706",
+        "league": "德甲",
+        "home": {
+          "id": "espn:2950",
+          "name": "Mainz"
+        },
+        "away": {
+          "id": "espn:126",
+          "name": "SC Freiburg"
+        },
+        "kickoff": "2026-12-13T22:30:00+08:00",
+        "recordedAt": "2026-12-13T13:52:45.697Z",
+        "quoteObservedAt": "2026-12-13T13:52:45+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.45,
+          3.2,
+          2.75
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "005dba97eb7be935715905e18c7f7993a2f091caf842fa9ddaf8b24112ae7a1c",
+        "sourceObservedAt": "2026-12-13T13:52:45+00:00",
+        "leadMinutes": 37.23838333333333,
+        "baseline": [
+          0.4056645631541027,
+          0.22386788420474232,
+          0.37046755264115494
+        ],
+        "candidate": [
+          0.39694195197275656,
+          0.2539287269920169,
+          0.34912932103522654
+        ],
+        "market": [
+          0.37643032830713286,
+          0.2882044701101486,
+          0.3353652015827184
+        ]
+      },
+      "forecastSHA256": "fa7a51528cef6a22bfd60885e9a80e19ea53ada601ef7641243feaa5a93c8a56",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882774",
+      "forecast": {
+        "id": "espn:401882774",
+        "league": "西甲",
+        "home": {
+          "id": "espn:90",
+          "name": "Deportivo"
+        },
+        "away": {
+          "id": "espn:93",
+          "name": "Athletic Club"
+        },
+        "kickoff": "2026-12-13T23:15:00+08:00",
+        "recordedAt": "2026-12-13T13:52:45.697Z",
+        "quoteObservedAt": "2026-12-13T13:52:45+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.45,
+          3.45,
+          2.15
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "005dba97eb7be935715905e18c7f7993a2f091caf842fa9ddaf8b24112ae7a1c",
+        "sourceObservedAt": "2026-12-13T13:52:45+00:00",
+        "leadMinutes": 82.23838333333333,
+        "baseline": [
+          0.3064450981695266,
+          0.2543359952529539,
+          0.43921890657751955
+        ],
+        "candidate": [
+          0.28153705507871674,
+          0.24232118896547233,
+          0.4761417559558109
+        ],
+        "market": [
+          0.27741935483870966,
+          0.27741935483870966,
+          0.4451612903225806
+        ]
+      },
+      "forecastSHA256": "a61ca9ea095fc16e084043dc11361da2d32fc542f0694075e41b75757f83db2d",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-13T12:24:17.717Z"
+  "updatedAt": "2026-12-13T13:52:45.697Z"
 }
