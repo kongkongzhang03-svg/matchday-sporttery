@@ -2663,8 +2663,106 @@
       },
       "forecastSHA256": "bcb836ee270f5f700e65a1820e07af13d2e71e2b7ddc9fac428948ca7ac4ba26",
       "status": "pending",
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "b14ecb4792931cd2f6c4e6f46d344c92ba40defb",
+        "committedAt": "2026-12-14T17:54:52Z"
+      }
+    },
+    {
+      "id": "espn:401879205",
+      "forecast": {
+        "id": "espn:401879205",
+        "league": "英超",
+        "home": {
+          "id": "espn:306",
+          "name": "Hull City"
+        },
+        "away": {
+          "id": "espn:367",
+          "name": "Tottenham Hotspur"
+        },
+        "kickoff": "2026-12-15T04:00:00+08:00",
+        "recordedAt": "2026-12-14T19:06:49.075Z",
+        "quoteObservedAt": "2026-12-14T19:06:48+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          4.2,
+          3.5,
+          1.909091
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "7f4db2092895c2606ab8e668f77fe8f3ad2b51ffa80b459111c523a5ec8ffaa5",
+        "sourceObservedAt": "2026-12-14T19:06:48+00:00",
+        "leadMinutes": 53.18208333333333,
+        "baseline": [
+          0.3553284793715429,
+          0.28616075451433726,
+          0.3585107661141199
+        ],
+        "candidate": [
+          0.2244460008892539,
+          0.23656302318389474,
+          0.5389909759268513
+        ],
+        "market": [
+          0.22727273268398257,
+          0.2727272792207791,
+          0.4999999880952384
+        ]
+      },
+      "forecastSHA256": "608a480c12dd5c8028a98482bd3fdcef7f42f695afce113a1bd913168a4a1471",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882772",
+      "forecast": {
+        "id": "espn:401882772",
+        "league": "西甲",
+        "home": {
+          "id": "espn:88",
+          "name": "Espanyol"
+        },
+        "away": {
+          "id": "espn:85",
+          "name": "Celta Vigo"
+        },
+        "kickoff": "2026-12-15T04:00:00+08:00",
+        "recordedAt": "2026-12-14T19:06:49.075Z",
+        "quoteObservedAt": "2026-12-14T19:06:48+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.85,
+          3.15,
+          2.65
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "7f4db2092895c2606ab8e668f77fe8f3ad2b51ffa80b459111c523a5ec8ffaa5",
+        "sourceObservedAt": "2026-12-14T19:06:48+00:00",
+        "leadMinutes": 53.18208333333333,
+        "baseline": [
+          0.43541522495648366,
+          0.29336969268982993,
+          0.2712150823536865
+        ],
+        "candidate": [
+          0.3503454827082198,
+          0.2698094362755039,
+          0.3798450810162763
+        ],
+        "market": [
+          0.33554416641543566,
+          0.3035875791377751,
+          0.3608682544467893
+        ]
+      },
+      "forecastSHA256": "3ae103df299782623a3a8e6c973440ed4070b95c0488276b3f406e038a5fa23b",
+      "status": "pending",
       "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-14T17:54:51.881Z"
+  "updatedAt": "2026-12-14T19:06:49.075Z"
 }
