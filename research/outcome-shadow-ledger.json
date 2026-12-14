@@ -2617,7 +2617,54 @@
       "forecastSHA256": "37bdb40654a68a3d037000677ead2e5b256377aa5b019585bab1664e4c706263",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401874783",
+      "forecast": {
+        "id": "espn:401874783",
+        "league": "意甲",
+        "home": {
+          "id": "espn:111",
+          "name": "Juventus"
+        },
+        "away": {
+          "id": "espn:4007",
+          "name": "Monza"
+        },
+        "kickoff": "2026-12-15T03:45:00+08:00",
+        "recordedAt": "2026-12-14T17:54:51.881Z",
+        "quoteObservedAt": "2026-12-14T17:54:51+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.37037,
+          4.6,
+          7.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "2c6e7ac54ecd49fce74ddcf581c1b2749b181e9589dd7bf9adde1b29bcd90d21",
+        "sourceObservedAt": "2026-12-14T17:54:51+00:00",
+        "leadMinutes": 110.13531666666667,
+        "baseline": [
+          0.4959606498030323,
+          0.22818412564449342,
+          0.2758552245524743
+        ],
+        "candidate": [
+          0.7270613323516462,
+          0.1629563663916252,
+          0.10998230125672873
+        ],
+        "market": [
+          0.6753915905759733,
+          0.2012035595603471,
+          0.12340484986367954
+        ]
+      },
+      "forecastSHA256": "bcb836ee270f5f700e65a1820e07af13d2e71e2b7ddc9fac428948ca7ac4ba26",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-14T16:21:16.516Z"
+  "updatedAt": "2026-12-14T17:54:51.881Z"
 }
