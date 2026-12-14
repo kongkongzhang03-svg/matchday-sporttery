@@ -2570,7 +2570,54 @@
       "forecastSHA256": "b557ee7887ccd815bc5f0d078092283c7574a35319a11da0bea735d38b981346",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401875032",
+      "forecast": {
+        "id": "espn:401875032",
+        "league": "意甲",
+        "home": {
+          "id": "espn:105",
+          "name": "Atalanta"
+        },
+        "away": {
+          "id": "espn:3263",
+          "name": "Genoa"
+        },
+        "kickoff": "2026-12-15T01:30:00+08:00",
+        "recordedAt": "2026-12-14T16:21:16.516Z",
+        "quoteObservedAt": "2026-12-14T16:21:15+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.8,
+          3.75,
+          3.9
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "788549e0924eec77a75ea717f8b3831507ddab77d70e827e396109c38d62001f",
+        "sourceObservedAt": "2026-12-14T16:21:15+00:00",
+        "leadMinutes": 68.72473333333333,
+        "baseline": [
+          0.43359444030266886,
+          0.22645016293058462,
+          0.3399553967667466
+        ],
+        "candidate": [
+          0.5542230202050702,
+          0.21103961478349031,
+          0.2347373650114396
+        ],
+        "market": [
+          0.5150554675118859,
+          0.24722662440570525,
+          0.23771790808240892
+        ]
+      },
+      "forecastSHA256": "37bdb40654a68a3d037000677ead2e5b256377aa5b019585bab1664e4c706263",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-14T14:39:23.557Z"
+  "updatedAt": "2026-12-14T16:21:16.516Z"
 }
