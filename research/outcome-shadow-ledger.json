@@ -2813,12 +2813,18 @@
         ]
       },
       "forecastSHA256": "90c30766ba196f8dd7655d35ba3205932f2f9bd2294d92135393b32f6cdf3311",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "650db821f91981eabcfc07609bd1274903a32122",
         "committedAt": "2026-12-18T16:23:15Z"
-      }
+      },
+      "actual": [
+        2,
+        6
+      ],
+      "settledAt": "2026-12-18T19:52:55.005Z",
+      "resultObservedAt": "2026-12-18T19:52:54+00:00"
     },
     {
       "id": "espn:401884700",
@@ -2923,5 +2929,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T19:14:53.353Z"
+  "updatedAt": "2026-12-18T19:52:55.005Z"
 }
