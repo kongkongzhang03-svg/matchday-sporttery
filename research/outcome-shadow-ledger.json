@@ -2819,7 +2819,101 @@
         "commit": "650db821f91981eabcfc07609bd1274903a32122",
         "committedAt": "2026-12-18T16:23:15Z"
       }
+    },
+    {
+      "id": "espn:401884700",
+      "forecast": {
+        "id": "espn:401884700",
+        "league": "德甲",
+        "home": {
+          "id": "espn:132",
+          "name": "Bayern Munich"
+        },
+        "away": {
+          "id": "espn:137",
+          "name": "Werder Bremen"
+        },
+        "kickoff": "2026-12-19T03:30:00+08:00",
+        "recordedAt": "2026-12-18T17:55:09.603Z",
+        "quoteObservedAt": "2026-12-18T17:55:09+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.322581,
+          5.5,
+          7
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "1bf5818705e5f40fd1db3cfa7dd739b495d62ee553673d630ac9c1d48d83da59",
+        "sourceObservedAt": "2026-12-18T17:55:09+00:00",
+        "leadMinutes": 94.83995,
+        "baseline": [
+          0.5698974740245477,
+          0.20474472599661192,
+          0.22535779997884028
+        ],
+        "candidate": [
+          0.7498116284694385,
+          0.13246356295273848,
+          0.11772480857782294
+        ],
+        "market": [
+          0.6995896270846579,
+          0.16822980883259164,
+          0.13218056408275056
+        ]
+      },
+      "forecastSHA256": "2b420622755330c031a00bdffaeae0bb330285f4b9bdf8903b441069826cb8fe",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401874996",
+      "forecast": {
+        "id": "espn:401874996",
+        "league": "意甲",
+        "home": {
+          "id": "espn:113",
+          "name": "Lecce"
+        },
+        "away": {
+          "id": "espn:110",
+          "name": "Internazionale"
+        },
+        "kickoff": "2026-12-19T03:45:00+08:00",
+        "recordedAt": "2026-12-18T17:55:09.603Z",
+        "quoteObservedAt": "2026-12-18T17:55:09+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          9.5,
+          5.75,
+          1.25641
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "1bf5818705e5f40fd1db3cfa7dd739b495d62ee553673d630ac9c1d48d83da59",
+        "sourceObservedAt": "2026-12-18T17:55:09+00:00",
+        "leadMinutes": 109.83995,
+        "baseline": [
+          0.25701701479077044,
+          0.2054713370854892,
+          0.5375116481237404
+        ],
+        "candidate": [
+          0.08353763285544645,
+          0.12560940863682257,
+          0.790852958507731
+        ],
+        "market": [
+          0.09791058856917241,
+          0.16176532024471965,
+          0.7403240911861081
+        ]
+      },
+      "forecastSHA256": "968c5d0f9511782394534a1f99672c88b9bfebec2e62171bd6c0ab7bc38a2b19",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-18T17:26:35.538Z"
+  "updatedAt": "2026-12-18T17:55:09.603Z"
 }
