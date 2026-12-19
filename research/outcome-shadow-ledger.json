@@ -3087,7 +3087,11 @@
       },
       "forecastSHA256": "3b577b3525740539acfd3e29eb29d85f180637325250f0f7ec207902e34a9e91",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "50594a5ac0c9b7bb70feab886e59498f3c8e962f",
+        "committedAt": "2026-12-19T12:53:17Z"
+      }
     },
     {
       "id": "espn:401884692",
@@ -3276,7 +3280,195 @@
       "forecastSHA256": "11703b85c77bb030670194d5519214305bbac969df5afcb528cd0bc1952cbb50",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401878740",
+      "forecast": {
+        "id": "espn:401878740",
+        "league": "英超",
+        "home": {
+          "id": "espn:349",
+          "name": "AFC Bournemouth"
+        },
+        "away": {
+          "id": "espn:388",
+          "name": "Coventry City"
+        },
+        "kickoff": "2026-12-19T23:00:00+08:00",
+        "recordedAt": "2026-12-19T13:28:07.777Z",
+        "quoteObservedAt": "2026-12-19T13:28:07+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.408163,
+          4.9,
+          7.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "91be31e8a6768b69bc32baad02621f3a039076ed77b35795855a16e10baa14cb",
+        "sourceObservedAt": "2026-12-19T13:28:07+00:00",
+        "leadMinutes": 91.87038333333334,
+        "baseline": [
+          0.5625510573478064,
+          0.21400127133176272,
+          0.22344767132043092
+        ],
+        "candidate": [
+          0.7292561897879408,
+          0.15704399670616717,
+          0.11369981350589206
+        ],
+        "market": [
+          0.6779039318155039,
+          0.19481617027288067,
+          0.1272798979116154
+        ]
+      },
+      "forecastSHA256": "c23d1a61d6f79bfe5450287f2bc8871e270c166b19f9efa413d7ce2bcf8bd436",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401879199",
+      "forecast": {
+        "id": "espn:401879199",
+        "league": "英超",
+        "home": {
+          "id": "espn:382",
+          "name": "Manchester City"
+        },
+        "away": {
+          "id": "espn:306",
+          "name": "Hull City"
+        },
+        "kickoff": "2026-12-19T23:00:00+08:00",
+        "recordedAt": "2026-12-19T13:28:07.777Z",
+        "quoteObservedAt": "2026-12-19T13:28:07+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.222222,
+          7,
+          11
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "91be31e8a6768b69bc32baad02621f3a039076ed77b35795855a16e10baa14cb",
+        "sourceObservedAt": "2026-12-19T13:28:07+00:00",
+        "leadMinutes": 91.87038333333334,
+        "baseline": [
+          0.4549421996191219,
+          0.2381882240272547,
+          0.3068695763536234
+        ],
+        "candidate": [
+          0.8258770422744632,
+          0.10223670405249771,
+          0.07188625367303911
+        ],
+        "market": [
+          0.7777778092031439,
+          0.1358024499314121,
+          0.08641974086544409
+        ]
+      },
+      "forecastSHA256": "63e5beb059c48c786bbee39e9f9e5c4b9ccd0f7083e0a913af8d1e7e5dfd16e6",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401879201",
+      "forecast": {
+        "id": "espn:401879201",
+        "league": "英超",
+        "home": {
+          "id": "espn:357",
+          "name": "Leeds United"
+        },
+        "away": {
+          "id": "espn:370",
+          "name": "Fulham"
+        },
+        "kickoff": "2026-12-19T23:00:00+08:00",
+        "recordedAt": "2026-12-19T13:28:07.777Z",
+        "quoteObservedAt": "2026-12-19T13:28:07+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.869565,
+          3.5,
+          4.4
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "91be31e8a6768b69bc32baad02621f3a039076ed77b35795855a16e10baa14cb",
+        "sourceObservedAt": "2026-12-19T13:28:07+00:00",
+        "leadMinutes": 91.87038333333334,
+        "baseline": [
+          0.48972185211018193,
+          0.28093623630905173,
+          0.2293419115807663
+        ],
+        "candidate": [
+          0.5509126512191708,
+          0.2362394863795499,
+          0.2128478624012793
+        ],
+        "market": [
+          0.5104482204391191,
+          0.27266175064150333,
+          0.21689002891937764
+        ]
+      },
+      "forecastSHA256": "09525cecac51dc790add72a6bca938170def5dc83ecc06028bc13b3b68ea9a18",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882757",
+      "forecast": {
+        "id": "espn:401882757",
+        "league": "西甲",
+        "home": {
+          "id": "espn:94",
+          "name": "Valencia"
+        },
+        "away": {
+          "id": "espn:88",
+          "name": "Espanyol"
+        },
+        "kickoff": "2026-12-19T23:15:00+08:00",
+        "recordedAt": "2026-12-19T13:28:07.777Z",
+        "quoteObservedAt": "2026-12-19T13:28:07+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.2,
+          3.3,
+          3.45
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "91be31e8a6768b69bc32baad02621f3a039076ed77b35795855a16e10baa14cb",
+        "sourceObservedAt": "2026-12-19T13:28:07+00:00",
+        "leadMinutes": 106.87038333333334,
+        "baseline": [
+          0.43985947671920866,
+          0.2869455416773494,
+          0.2731949816034419
+        ],
+        "candidate": [
+          0.46401240955645207,
+          0.25452384110507037,
+          0.2814637493384776
+        ],
+        "market": [
+          0.4339622641509434,
+          0.289308176100629,
+          0.2767295597484277
+        ]
+      },
+      "forecastSHA256": "19ab08610f49fe20fb2d4f7eca70dd8b9eb6d342047701f52f3619486bb320ec",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-19T12:53:17.426Z"
+  "updatedAt": "2026-12-19T13:28:07.777Z"
 }
