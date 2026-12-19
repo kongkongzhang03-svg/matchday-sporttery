@@ -3088,7 +3088,195 @@
       "forecastSHA256": "3b577b3525740539acfd3e29eb29d85f180637325250f0f7ec207902e34a9e91",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884692",
+      "forecast": {
+        "id": "espn:401884692",
+        "league": "德甲",
+        "home": {
+          "id": "espn:10388",
+          "name": "SV Elversberg"
+        },
+        "away": {
+          "id": "espn:127",
+          "name": "Hamburg SV"
+        },
+        "kickoff": "2026-12-19T22:30:00+08:00",
+        "recordedAt": "2026-12-19T12:53:17.426Z",
+        "quoteObservedAt": "2026-12-19T12:53:16+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.645161,
+          4.1,
+          4.4
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "7ba00366145cffdfaa7e3ce1f7bf7fafbddd7faab4be1d7c05e93554c5d05fe9",
+        "sourceObservedAt": "2026-12-19T12:53:16+00:00",
+        "leadMinutes": 96.70956666666666,
+        "baseline": [
+          0.5830722054090266,
+          0.19633450747662487,
+          0.2205932871143485
+        ],
+        "candidate": [
+          0.6070800963132136,
+          0.18943596383432462,
+          0.20348393985246174
+        ],
+        "market": [
+          0.5633298175702913,
+          0.22604103561067274,
+          0.21062914681903594
+        ]
+      },
+      "forecastSHA256": "46eaadf329b5fdddd9cd2f1687579d169e35ef1fa74fa7f6ca80a791b86887dd",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884695",
+      "forecast": {
+        "id": "espn:401884695",
+        "league": "德甲",
+        "home": {
+          "id": "espn:2950",
+          "name": "Mainz"
+        },
+        "away": {
+          "id": "espn:122",
+          "name": "FC Cologne"
+        },
+        "kickoff": "2026-12-19T22:30:00+08:00",
+        "recordedAt": "2026-12-19T12:53:17.426Z",
+        "quoteObservedAt": "2026-12-19T12:53:16+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2,
+          3.7,
+          3.2
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "7ba00366145cffdfaa7e3ce1f7bf7fafbddd7faab4be1d7c05e93554c5d05fe9",
+        "sourceObservedAt": "2026-12-19T12:53:16+00:00",
+        "leadMinutes": 96.70956666666666,
+        "baseline": [
+          0.46132812155113667,
+          0.21815924840211642,
+          0.3205126300467469
+        ],
+        "candidate": [
+          0.493167888532865,
+          0.2142856765152421,
+          0.2925464349518929
+        ],
+        "market": [
+          0.46177847113884557,
+          0.24960998439937596,
+          0.2886115444617785
+        ]
+      },
+      "forecastSHA256": "4a09a886bbbfba4b78aff0ad0b4d8c83540c6e2973333499bba59026bfaf0214",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884696",
+      "forecast": {
+        "id": "espn:401884696",
+        "league": "德甲",
+        "home": {
+          "id": "espn:3841",
+          "name": "FC Augsburg"
+        },
+        "away": {
+          "id": "espn:3307",
+          "name": "SC Paderborn 07"
+        },
+        "kickoff": "2026-12-19T22:30:00+08:00",
+        "recordedAt": "2026-12-19T12:53:17.426Z",
+        "quoteObservedAt": "2026-12-19T12:53:16+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.47619,
+          4.7,
+          5.25
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "7ba00366145cffdfaa7e3ce1f7bf7fafbddd7faab4be1d7c05e93554c5d05fe9",
+        "sourceObservedAt": "2026-12-19T12:53:16+00:00",
+        "leadMinutes": 96.70956666666666,
+        "baseline": [
+          0.5550691050858839,
+          0.1982367628890781,
+          0.24669413202503804
+        ],
+        "candidate": [
+          0.6748092087451798,
+          0.1603973814134342,
+          0.16479340984138602
+        ],
+        "market": [
+          0.6268562678024482,
+          0.19688488382282893,
+          0.17625884837472303
+        ]
+      },
+      "forecastSHA256": "684f7fdfc2180949b9389eebf49fa5801d893632915f9a87c70ffc34f76c116c",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884698",
+      "forecast": {
+        "id": "espn:401884698",
+        "league": "德甲",
+        "home": {
+          "id": "espn:131",
+          "name": "Bayer Leverkusen"
+        },
+        "away": {
+          "id": "espn:125",
+          "name": "Eintracht Frankfurt"
+        },
+        "kickoff": "2026-12-19T22:30:00+08:00",
+        "recordedAt": "2026-12-19T12:53:17.426Z",
+        "quoteObservedAt": "2026-12-19T12:53:16+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.416667,
+          5.25,
+          5.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "7ba00366145cffdfaa7e3ce1f7bf7fafbddd7faab4be1d7c05e93554c5d05fe9",
+        "sourceObservedAt": "2026-12-19T12:53:16+00:00",
+        "leadMinutes": 96.70956666666666,
+        "baseline": [
+          0.6294805731711028,
+          0.18462123534054756,
+          0.1858981914883497
+        ],
+        "candidate": [
+          0.7030694836726945,
+          0.14117323941830745,
+          0.15575727690899815
+        ],
+        "market": [
+          0.654699994044214,
+          0.1766651193262161,
+          0.1686348866295699
+        ]
+      },
+      "forecastSHA256": "11703b85c77bb030670194d5519214305bbac969df5afcb528cd0bc1952cbb50",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-19T12:11:48.710Z"
+  "updatedAt": "2026-12-19T12:53:17.426Z"
 }
