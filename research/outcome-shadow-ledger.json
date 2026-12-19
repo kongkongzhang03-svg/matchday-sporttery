@@ -3817,7 +3817,54 @@
       "forecastSHA256": "3f17ab8165229662eda6dde6d2baee9a3918a7ab2647d1d913c7a5189dd45b0b",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882762",
+      "forecast": {
+        "id": "espn:401882762",
+        "league": "西甲",
+        "home": {
+          "id": "espn:83",
+          "name": "Barcelona"
+        },
+        "away": {
+          "id": "espn:89",
+          "name": "Real Sociedad"
+        },
+        "kickoff": "2026-12-20T04:00:00+08:00",
+        "recordedAt": "2026-12-19T18:22:56.977Z",
+        "quoteObservedAt": "2026-12-19T18:22:56+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.142857,
+          9.5,
+          14
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "6a56e9b1d4db03ecfa5668856496544df731a62a8dd66c9643828d0adcc874e7",
+        "sourceObservedAt": "2026-12-19T18:22:56+00:00",
+        "leadMinutes": 97.05038333333333,
+        "baseline": [
+          0.7618346460483992,
+          0.12735428417834246,
+          0.11081106977325822
+        ],
+        "candidate": [
+          0.8744090373290001,
+          0.07155604691903267,
+          0.054034915751967234
+        ],
+        "market": [
+          0.8319928682322005,
+          0.1000893550957103,
+          0.06791777667208913
+        ]
+      },
+      "forecastSHA256": "b39d0005401bba96cf1a1e2875121d94ffa3b0dc17f3ac063e76f7f777e5b45f",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-19T17:57:05.073Z"
+  "updatedAt": "2026-12-19T18:22:56.977Z"
 }
