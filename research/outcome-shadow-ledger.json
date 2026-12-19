@@ -3036,8 +3036,59 @@
       },
       "forecastSHA256": "f725a3ca7684f3a045df0f87a45706f48da220876edefe0fea331df83eab5c34",
       "status": "pending",
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "3bcc719b7d825ae6f126368e61f7f2836f746bf0",
+        "committedAt": "2026-12-19T11:44:08Z"
+      }
+    },
+    {
+      "id": "espn:401874973",
+      "forecast": {
+        "id": "espn:401874973",
+        "league": "意甲",
+        "home": {
+          "id": "espn:3997",
+          "name": "Sassuolo"
+        },
+        "away": {
+          "id": "espn:115",
+          "name": "Parma"
+        },
+        "kickoff": "2026-12-19T22:00:00+08:00",
+        "recordedAt": "2026-12-19T12:11:48.710Z",
+        "quoteObservedAt": "2026-12-19T12:11:47+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.769231,
+          3.5,
+          4.3
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "dad7d523dd6db6d7c3de28620dcf58da0b0711122bb3e9d67b11041a6bc1b0b2",
+        "sourceObservedAt": "2026-12-19T12:11:47+00:00",
+        "leadMinutes": 108.18816666666666,
+        "baseline": [
+          0.3932943375193357,
+          0.24238225610013878,
+          0.3643234063805255
+        ],
+        "candidate": [
+          0.5630280774881264,
+          0.22708162191846823,
+          0.20989030059340535
+        ],
+        "market": [
+          0.5216637456154335,
+          0.26369819151969687,
+          0.21463806286486956
+        ]
+      },
+      "forecastSHA256": "3b577b3525740539acfd3e29eb29d85f180637325250f0f7ec207902e34a9e91",
+      "status": "pending",
       "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-19T11:44:08.555Z"
+  "updatedAt": "2026-12-19T12:11:48.710Z"
 }
