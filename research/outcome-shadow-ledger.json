@@ -3770,7 +3770,54 @@
         "commit": "e9a0672afe6302d4b7a45b0fecd95041c98b4b10",
         "committedAt": "2026-12-19T16:00:23Z"
       }
+    },
+    {
+      "id": "espn:401874813",
+      "forecast": {
+        "id": "espn:401874813",
+        "league": "意甲",
+        "home": {
+          "id": "espn:104",
+          "name": "AS Roma"
+        },
+        "away": {
+          "id": "espn:111",
+          "name": "Juventus"
+        },
+        "kickoff": "2026-12-20T03:45:00+08:00",
+        "recordedAt": "2026-12-19T17:57:05.073Z",
+        "quoteObservedAt": "2026-12-19T17:57:04+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.05,
+          3.35,
+          3.4
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "9ec83ddf602c1223482cf6a700071b3a4719df9e95cf542c6a5bb49d19adeb23",
+        "sourceObservedAt": "2026-12-19T17:57:04+00:00",
+        "leadMinutes": 107.91545,
+        "baseline": [
+          0.5462293493171848,
+          0.21393956066120465,
+          0.23983109002161057
+        ],
+        "candidate": [
+          0.4833924873316068,
+          0.24108255431408174,
+          0.27552495835431134
+        ],
+        "market": [
+          0.45149142800515313,
+          0.27628579922703395,
+          0.2722227727678129
+        ]
+      },
+      "forecastSHA256": "3f17ab8165229662eda6dde6d2baee9a3918a7ab2647d1d913c7a5189dd45b0b",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-19T17:30:19.638Z"
+  "updatedAt": "2026-12-19T17:57:05.073Z"
 }
