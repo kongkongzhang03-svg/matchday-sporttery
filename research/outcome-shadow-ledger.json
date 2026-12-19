@@ -2939,7 +2939,54 @@
       ],
       "settledAt": "2026-12-18T21:55:47.346Z",
       "resultObservedAt": "2026-12-18T21:55:46+00:00"
+    },
+    {
+      "id": "espn:401879203",
+      "forecast": {
+        "id": "espn:401879203",
+        "league": "英超",
+        "home": {
+          "id": "espn:337",
+          "name": "Brentford"
+        },
+        "away": {
+          "id": "espn:361",
+          "name": "Newcastle United"
+        },
+        "kickoff": "2026-12-19T20:30:00+08:00",
+        "recordedAt": "2026-12-19T10:52:45.143Z",
+        "quoteObservedAt": "2026-12-19T10:52:44+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.05,
+          3.7,
+          3.45
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "1947618f0f9c71980c0b59e79f093dfc1a66c1a2b4a9c48582e7af129899cf88",
+        "sourceObservedAt": "2026-12-19T10:52:44+00:00",
+        "leadMinutes": 97.24761666666667,
+        "baseline": [
+          0.5546218460920943,
+          0.23378204095022692,
+          0.21159611295767872
+        ],
+        "candidate": [
+          0.49815539345858717,
+          0.22247365734266344,
+          0.27937094919874944
+        ],
+        "market": [
+          0.465493663962075,
+          0.2579086516546631,
+          0.27659768438326193
+        ]
+      },
+      "forecastSHA256": "d7986dc8b67a94f785fb5eec6e83e756b23e903f92bcc850302e7a7b79faeb54",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-19T10:19:16.726Z"
+  "updatedAt": "2026-12-19T10:52:45.143Z"
 }
