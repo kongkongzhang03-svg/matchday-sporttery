@@ -3512,7 +3512,195 @@
         "commit": "07fd9646f5958eaa985d410145bc99599bc17321",
         "committedAt": "2026-12-19T14:03:19Z"
       }
+    },
+    {
+      "id": "espn:401875044",
+      "forecast": {
+        "id": "espn:401875044",
+        "league": "意甲",
+        "home": {
+          "id": "espn:103",
+          "name": "AC Milan"
+        },
+        "away": {
+          "id": "espn:2572",
+          "name": "Como"
+        },
+        "kickoff": "2026-12-20T01:00:00+08:00",
+        "recordedAt": "2026-12-19T15:30:13.849Z",
+        "quoteObservedAt": "2026-12-19T15:30:13+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.55,
+          3.35,
+          2.55
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "fd94d372f1011a07d4fb1eb3271bd65d60a8e472716cf2d58b263747e70957f9",
+        "sourceObservedAt": "2026-12-19T15:30:13+00:00",
+        "leadMinutes": 89.76918333333333,
+        "baseline": [
+          0.4570436563360754,
+          0.24829092036821854,
+          0.294665423295706
+        ],
+        "candidate": [
+          0.3794202180866082,
+          0.24115956382678366,
+          0.3794202180866082
+        ],
+        "market": [
+          0.3621621621621622,
+          0.27567567567567564,
+          0.3621621621621622
+        ]
+      },
+      "forecastSHA256": "af8d0d50904c1ca6ef3f964a3c8ccfde49b5a07af855afc9af20e9c3fdf94c1b",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401879200",
+      "forecast": {
+        "id": "espn:401879200",
+        "league": "英超",
+        "home": {
+          "id": "espn:364",
+          "name": "Liverpool"
+        },
+        "away": {
+          "id": "espn:367",
+          "name": "Tottenham Hotspur"
+        },
+        "kickoff": "2026-12-20T01:30:00+08:00",
+        "recordedAt": "2026-12-19T15:30:13.849Z",
+        "quoteObservedAt": "2026-12-19T15:30:13+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.909091,
+          3.85,
+          3.85
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "fd94d372f1011a07d4fb1eb3271bd65d60a8e472716cf2d58b263747e70957f9",
+        "sourceObservedAt": "2026-12-19T15:30:13+00:00",
+        "leadMinutes": 119.76918333333333,
+        "baseline": [
+          0.38930924418961343,
+          0.29000147308260077,
+          0.32068928272778585
+        ],
+        "candidate": [
+          0.5395241970117148,
+          0.21300236340375225,
+          0.24747343958453308
+        ],
+        "market": [
+          0.5020746768921238,
+          0.24896266155393806,
+          0.24896266155393806
+        ]
+      },
+      "forecastSHA256": "ec55c70af963b9e82137ce17340af2455cca5f536eea35f5c654cbe1bc3e9516",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882760",
+      "forecast": {
+        "id": "espn:401882760",
+        "league": "西甲",
+        "home": {
+          "id": "espn:97",
+          "name": "Osasuna"
+        },
+        "away": {
+          "id": "espn:102",
+          "name": "Villarreal"
+        },
+        "kickoff": "2026-12-20T01:30:00+08:00",
+        "recordedAt": "2026-12-19T15:30:13.849Z",
+        "quoteObservedAt": "2026-12-19T15:30:13+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.4,
+          3.65,
+          2.1
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "fd94d372f1011a07d4fb1eb3271bd65d60a8e472716cf2d58b263747e70957f9",
+        "sourceObservedAt": "2026-12-19T15:30:13+00:00",
+        "leadMinutes": 119.76918333333333,
+        "baseline": [
+          0.2809185191591336,
+          0.254608394965286,
+          0.4644730858755805
+        ],
+        "candidate": [
+          0.28542483767141724,
+          0.22704391720785674,
+          0.48753124512072604
+        ],
+        "market": [
+          0.28164615101965823,
+          0.2623553187580378,
+          0.4559985302223038
+        ]
+      },
+      "forecastSHA256": "07c3fad7cd539b9e7916292c7f9ba4b9772dca9a64d0496683b075ea4ad6a1cc",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884699",
+      "forecast": {
+        "id": "espn:401884699",
+        "league": "德甲",
+        "home": {
+          "id": "espn:11420",
+          "name": "RB Leipzig"
+        },
+        "away": {
+          "id": "espn:124",
+          "name": "Borussia Dortmund"
+        },
+        "kickoff": "2026-12-20T01:30:00+08:00",
+        "recordedAt": "2026-12-19T15:30:13.849Z",
+        "quoteObservedAt": "2026-12-19T15:30:13+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.8,
+          4.2,
+          3.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "fd94d372f1011a07d4fb1eb3271bd65d60a8e472716cf2d58b263747e70957f9",
+        "sourceObservedAt": "2026-12-19T15:30:13+00:00",
+        "leadMinutes": 119.76918333333333,
+        "baseline": [
+          0.4963636299227379,
+          0.21140803600277772,
+          0.2922283340744844
+        ],
+        "candidate": [
+          0.5514536869916661,
+          0.1851406472484136,
+          0.2634056657599203
+        ],
+        "market": [
+          0.5147058823529411,
+          0.2205882352941176,
+          0.2647058823529411
+        ]
+      },
+      "forecastSHA256": "b29685ceb55dd0b02731fbfe98545c621a4f0c78f53ebe6b3aaac9d2ebae360a",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-19T14:59:56.360Z"
+  "updatedAt": "2026-12-19T15:30:13.849Z"
 }
