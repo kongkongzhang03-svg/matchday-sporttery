@@ -4005,8 +4005,12 @@
       },
       "forecastSHA256": "99d679f6205293080a9c6d807bbd42c06863a9de3316cb900b3fe328a0165f8a",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "90d293e6b3a56f75617c88921274b178b50d2b4d",
+        "committedAt": "2026-12-20T11:29:54Z"
+      }
     }
   ],
-  "updatedAt": "2026-12-20T11:29:54.504Z"
+  "updatedAt": "2026-12-20T11:59:51.369Z"
 }
