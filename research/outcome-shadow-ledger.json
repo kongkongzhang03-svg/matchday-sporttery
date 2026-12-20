@@ -3959,7 +3959,54 @@
         "commit": "859e5228f6c3a006a8273716fc3faccc5495e8eb",
         "committedAt": "2026-12-20T10:04:59Z"
       }
+    },
+    {
+      "id": "espn:401882759",
+      "forecast": {
+        "id": "espn:401882759",
+        "league": "西甲",
+        "home": {
+          "id": "espn:101",
+          "name": "Rayo Vallecano"
+        },
+        "away": {
+          "id": "espn:99",
+          "name": "Málaga"
+        },
+        "kickoff": "2026-12-20T21:00:00+08:00",
+        "recordedAt": "2026-12-20T11:01:38.013Z",
+        "quoteObservedAt": "2026-12-20T11:01:36+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.5,
+          4.5,
+          6
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "6a0443a2e5d2577fae3dba28cb40df0a1ee85d23303bb2b0ddeccef75b30383c",
+        "sourceObservedAt": "2026-12-20T11:01:36+00:00",
+        "leadMinutes": 118.36645,
+        "baseline": [
+          0.5784399296162197,
+          0.2111140746585458,
+          0.21044599572523465
+        ],
+        "candidate": [
+          0.6810851763629884,
+          0.17295078132511282,
+          0.14596404231189897
+        ],
+        "market": [
+          0.631578947368421,
+          0.21052631578947367,
+          0.15789473684210525
+        ]
+      },
+      "forecastSHA256": "99d679f6205293080a9c6d807bbd42c06863a9de3316cb900b3fe328a0165f8a",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-20T10:34:38.221Z"
+  "updatedAt": "2026-12-20T11:01:38.013Z"
 }
