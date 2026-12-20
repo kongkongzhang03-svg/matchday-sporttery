@@ -4808,12 +4808,18 @@
         ]
       },
       "forecastSHA256": "eccf164e5ae42056d08d5b22c59f17ac59e005864ca2719d7baa53ffdb232dcc",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "9cdd2570e293e55c4411dd0930e1b8f16226c3f9",
         "committedAt": "2026-12-20T18:45:16Z"
-      }
+      },
+      "actual": [
+        2,
+        2
+      ],
+      "settledAt": "2026-12-20T22:03:04.632Z",
+      "resultObservedAt": "2026-12-20T22:03:03+00:00"
     },
     {
       "id": "espn:401882763",
@@ -4859,13 +4865,19 @@
         ]
       },
       "forecastSHA256": "0e03c7df8343d69e15475171fbdf1d55318dcdc8e689427f173e318b22b206d7",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "9cdd2570e293e55c4411dd0930e1b8f16226c3f9",
         "committedAt": "2026-12-20T18:45:16Z"
-      }
+      },
+      "actual": [
+        0,
+        3
+      ],
+      "settledAt": "2026-12-20T22:03:04.632Z",
+      "resultObservedAt": "2026-12-20T22:03:03+00:00"
     }
   ],
-  "updatedAt": "2026-12-20T21:22:04.813Z"
+  "updatedAt": "2026-12-20T22:03:04.632Z"
 }
