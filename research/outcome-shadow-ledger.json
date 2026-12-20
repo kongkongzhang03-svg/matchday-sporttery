@@ -4010,12 +4010,18 @@
         ]
       },
       "forecastSHA256": "99d679f6205293080a9c6d807bbd42c06863a9de3316cb900b3fe328a0165f8a",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "90d293e6b3a56f75617c88921274b178b50d2b4d",
         "committedAt": "2026-12-20T11:29:54Z"
-      }
+      },
+      "actual": [
+        3,
+        2
+      ],
+      "settledAt": "2026-12-20T15:04:34.868Z",
+      "resultObservedAt": "2026-12-20T15:04:33+00:00"
     },
     {
       "id": "espn:401874785",
@@ -4368,8 +4374,153 @@
       },
       "forecastSHA256": "64b3ef2b006dbde067ad6c0c5a0a34a00410e2a5d33d5079805363f8af3324b2",
       "status": "pending",
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "6e810e8d36da81bc2eb897a823117957d570f527",
+        "committedAt": "2026-12-20T14:25:02Z"
+      }
+    },
+    {
+      "id": "espn:401879204",
+      "forecast": {
+        "id": "espn:401879204",
+        "league": "英超",
+        "home": {
+          "id": "espn:359",
+          "name": "Arsenal"
+        },
+        "away": {
+          "id": "espn:360",
+          "name": "Manchester United"
+        },
+        "kickoff": "2026-12-21T00:30:00+08:00",
+        "recordedAt": "2026-12-20T15:04:34.868Z",
+        "quoteObservedAt": "2026-12-20T15:04:33+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.377358,
+          5.5,
+          7.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "cd4061ceabc88b92e8097e3eac0a9fbcf05d57f84ecf262b69099227c816ecfc",
+        "sourceObservedAt": "2026-12-20T15:04:33+00:00",
+        "leadMinutes": 85.41886666666667,
+        "baseline": [
+          0.6361143332616325,
+          0.20627136305143978,
+          0.15761430368692772
+        ],
+        "candidate": [
+          0.7479780336801439,
+          0.13823434062679757,
+          0.11378762569305856
+        ],
+        "market": [
+          0.6973128891449667,
+          0.17462717933944236,
+          0.12805993151559106
+        ]
+      },
+      "forecastSHA256": "502bf7d8a5ddd758fd5671abe21595ba1143e57bbb5ff96fc55dfdc8c699b7be",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401884694",
+      "forecast": {
+        "id": "espn:401884694",
+        "league": "德甲",
+        "home": {
+          "id": "espn:598",
+          "name": "1. FC Union Berlin"
+        },
+        "away": {
+          "id": "espn:7911",
+          "name": "TSG Hoffenheim"
+        },
+        "kickoff": "2026-12-21T00:30:00+08:00",
+        "recordedAt": "2026-12-20T15:04:34.868Z",
+        "quoteObservedAt": "2026-12-20T15:04:33+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.75,
+          4.1,
+          1.740741
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "cd4061ceabc88b92e8097e3eac0a9fbcf05d57f84ecf262b69099227c816ecfc",
+        "sourceObservedAt": "2026-12-20T15:04:33+00:00",
+        "leadMinutes": 85.41886666666667,
+        "baseline": [
+          0.3301265739889678,
+          0.23761439185623384,
+          0.4322590341547985
+        ],
+        "candidate": [
+          0.24239616494481778,
+          0.18893966451883276,
+          0.5686641705363493
+        ],
+        "market": [
+          0.245767324803221,
+          0.22478718732001923,
+          0.5294454878767598
+        ]
+      },
+      "forecastSHA256": "6a754f049d1f0c4d8d2a3012ac141fbd5c2945d8ae8dbe47ad056710cf3966c5",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401875045",
+      "forecast": {
+        "id": "espn:401875045",
+        "league": "意甲",
+        "home": {
+          "id": "espn:3263",
+          "name": "Genoa"
+        },
+        "away": {
+          "id": "espn:118",
+          "name": "Udinese"
+        },
+        "kickoff": "2026-12-21T01:00:00+08:00",
+        "recordedAt": "2026-12-20T15:04:34.868Z",
+        "quoteObservedAt": "2026-12-20T15:04:33+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.15,
+          3,
+          3.55
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "cd4061ceabc88b92e8097e3eac0a9fbcf05d57f84ecf262b69099227c816ecfc",
+        "sourceObservedAt": "2026-12-20T15:04:33+00:00",
+        "leadMinutes": 115.41886666666667,
+        "baseline": [
+          0.5303625230961712,
+          0.22983690158943293,
+          0.23980057531439594
+        ],
+        "candidate": [
+          0.461417219608968,
+          0.2742779941519313,
+          0.2643047862391006
+        ],
+        "market": [
+          0.43060750025270395,
+          0.3086020418477712,
+          0.26079045789952493
+        ]
+      },
+      "forecastSHA256": "6eceabd93ce7c1d8f8a9f62b608d644cc5f81b8af9296845e3a37a9784477e5b",
+      "status": "pending",
       "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-20T14:25:01.980Z"
+  "updatedAt": "2026-12-20T15:04:34.868Z"
 }
