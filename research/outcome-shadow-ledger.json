@@ -4425,7 +4425,11 @@
       },
       "forecastSHA256": "502bf7d8a5ddd758fd5671abe21595ba1143e57bbb5ff96fc55dfdc8c699b7be",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "7a0dd989cffda02c2f3f925b5be1b78f215606d4",
+        "committedAt": "2026-12-20T15:04:35Z"
+      }
     },
     {
       "id": "espn:401884694",
@@ -4472,7 +4476,11 @@
       },
       "forecastSHA256": "6a754f049d1f0c4d8d2a3012ac141fbd5c2945d8ae8dbe47ad056710cf3966c5",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "7a0dd989cffda02c2f3f925b5be1b78f215606d4",
+        "committedAt": "2026-12-20T15:04:35Z"
+      }
     },
     {
       "id": "espn:401875045",
@@ -4519,8 +4527,106 @@
       },
       "forecastSHA256": "6eceabd93ce7c1d8f8a9f62b608d644cc5f81b8af9296845e3a37a9784477e5b",
       "status": "pending",
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "7a0dd989cffda02c2f3f925b5be1b78f215606d4",
+        "committedAt": "2026-12-20T15:04:35Z"
+      }
+    },
+    {
+      "id": "espn:401882761",
+      "forecast": {
+        "id": "espn:401882761",
+        "league": "西甲",
+        "home": {
+          "id": "espn:2922",
+          "name": "Getafe"
+        },
+        "away": {
+          "id": "espn:1538",
+          "name": "Levante"
+        },
+        "kickoff": "2026-12-21T01:30:00+08:00",
+        "recordedAt": "2026-12-20T15:37:21.030Z",
+        "quoteObservedAt": "2026-12-20T15:37:20+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.3,
+          3.2,
+          3.35
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "f08819855becaea458db2708af66c2e1e21ac27ca15bc5b65c6a4b65706a920d",
+        "sourceObservedAt": "2026-12-20T15:37:20+00:00",
+        "leadMinutes": 112.6495,
+        "baseline": [
+          0.4020111849623677,
+          0.2502853076194792,
+          0.3477035074181531
+        ],
+        "candidate": [
+          0.44349507033526014,
+          0.26447625621036586,
+          0.2920286734543741
+        ],
+        "market": [
+          0.4157455885204576,
+          0.29881714174907886,
+          0.2854372697304634
+        ]
+      },
+      "forecastSHA256": "358d935954ffea2f09ae3338361c25b94b6bc218b5ed81ba6b28f639a6754f98",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882766",
+      "forecast": {
+        "id": "espn:401882766",
+        "league": "西甲",
+        "home": {
+          "id": "espn:96",
+          "name": "Alavés"
+        },
+        "away": {
+          "id": "espn:3751",
+          "name": "Elche"
+        },
+        "kickoff": "2026-12-21T01:30:00+08:00",
+        "recordedAt": "2026-12-20T15:37:21.030Z",
+        "quoteObservedAt": "2026-12-20T15:37:20+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.8,
+          3.65,
+          4.5
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "f08819855becaea458db2708af66c2e1e21ac27ca15bc5b65c6a4b65706a920d",
+        "sourceObservedAt": "2026-12-20T15:37:20+00:00",
+        "leadMinutes": 112.6495,
+        "baseline": [
+          0.4151569441845056,
+          0.2632066946690511,
+          0.32163636114644323
+        ],
+        "candidate": [
+          0.5702313493816192,
+          0.22375522462359568,
+          0.20601342599478506
+        ],
+        "market": [
+          0.5282199710564399,
+          0.260492040520984,
+          0.21128798842257596
+        ]
+      },
+      "forecastSHA256": "5eb53d46c03e3559c9229c2859db66d8352ba8a644e39e559d2a728a89ef5706",
+      "status": "pending",
       "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-20T15:04:34.868Z"
+  "updatedAt": "2026-12-20T15:37:21.030Z"
 }
