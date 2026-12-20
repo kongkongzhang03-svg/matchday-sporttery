@@ -3908,7 +3908,54 @@
       ],
       "settledAt": "2026-12-19T22:28:40.755Z",
       "resultObservedAt": "2026-12-19T22:28:39+00:00"
+    },
+    {
+      "id": "espn:401874836",
+      "forecast": {
+        "id": "espn:401874836",
+        "league": "意甲",
+        "home": {
+          "id": "espn:109",
+          "name": "Fiorentina"
+        },
+        "away": {
+          "id": "espn:107",
+          "name": "Bologna"
+        },
+        "kickoff": "2026-12-20T19:30:00+08:00",
+        "recordedAt": "2026-12-20T09:33:14.851Z",
+        "quoteObservedAt": "2026-12-20T09:33:14+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.1,
+          3.25,
+          3.4
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "2fa86cd3fcc738a6c212f5dd90ffd1201c26c96159d4640365a3babc18cd647a",
+        "sourceObservedAt": "2026-12-20T09:33:14+00:00",
+        "leadMinutes": 116.75248333333333,
+        "baseline": [
+          0.3559568181808888,
+          0.24625697438040753,
+          0.3977862074387036
+        ],
+        "candidate": [
+          0.47275586646879314,
+          0.2504695312969406,
+          0.27677460223426625
+        ],
+        "market": [
+          0.44173495902458526,
+          0.28542874275434743,
+          0.27283629822106736
+        ]
+      },
+      "forecastSHA256": "5ffe1bb43abf218f975a0ba97c5c0f7b76b5d05b77cb68a378dd2f076b797342",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-20T08:59:52.713Z"
+  "updatedAt": "2026-12-20T09:33:14.851Z"
 }
