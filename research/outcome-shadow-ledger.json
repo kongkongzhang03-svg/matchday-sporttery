@@ -4352,12 +4352,18 @@
         ]
       },
       "forecastSHA256": "f774b05c949ee2cc9393ed3fcbd67eb7bcb1e72150870292c18147eea5608683",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "a36d2ad00f8e766bd42cc89227c1771cb5fa90fb",
         "committedAt": "2026-12-20T13:31:57Z"
-      }
+      },
+      "actual": [
+        2,
+        1
+      ],
+      "settledAt": "2026-12-20T17:21:56.899Z",
+      "resultObservedAt": "2026-12-20T17:21:56+00:00"
     },
     {
       "id": "espn:401882764",
@@ -4403,12 +4409,18 @@
         ]
       },
       "forecastSHA256": "64b3ef2b006dbde067ad6c0c5a0a34a00410e2a5d33d5079805363f8af3324b2",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "6e810e8d36da81bc2eb897a823117957d570f527",
         "committedAt": "2026-12-20T14:25:02Z"
-      }
+      },
+      "actual": [
+        0,
+        2
+      ],
+      "settledAt": "2026-12-20T17:21:56.899Z",
+      "resultObservedAt": "2026-12-20T17:21:56+00:00"
     },
     {
       "id": "espn:401879204",
@@ -4608,7 +4620,11 @@
       },
       "forecastSHA256": "358d935954ffea2f09ae3338361c25b94b6bc218b5ed81ba6b28f639a6754f98",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "d0606cbf7d915b93b5dfaf9673c9ce225e895d14",
+        "committedAt": "2026-12-20T16:25:10Z"
+      }
     },
     {
       "id": "espn:401882766",
@@ -4655,8 +4671,59 @@
       },
       "forecastSHA256": "5eb53d46c03e3559c9229c2859db66d8352ba8a644e39e559d2a728a89ef5706",
       "status": "pending",
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "d0606cbf7d915b93b5dfaf9673c9ce225e895d14",
+        "committedAt": "2026-12-20T16:25:10Z"
+      }
+    },
+    {
+      "id": "espn:401884693",
+      "forecast": {
+        "id": "espn:401884693",
+        "league": "德甲",
+        "home": {
+          "id": "espn:133",
+          "name": "Schalke 04"
+        },
+        "away": {
+          "id": "espn:268",
+          "name": "Borussia Mönchengladbach"
+        },
+        "kickoff": "2026-12-21T02:30:00+08:00",
+        "recordedAt": "2026-12-20T17:21:56.899Z",
+        "quoteObservedAt": "2026-12-20T17:21:56+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.35,
+          3.5,
+          2.75
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "40a5f87b209c97cd0a83e505abafe4303bfa81acace09208db023992323c6cde",
+        "sourceObservedAt": "2026-12-20T17:21:56+00:00",
+        "leadMinutes": 68.05168333333333,
+        "baseline": [
+          0.517045456980911,
+          0.2231395716373448,
+          0.2598149713817442
+        ],
+        "candidate": [
+          0.41794950172951684,
+          0.23107726305575654,
+          0.3509732352147266
+        ],
+        "market": [
+          0.3958868894601542,
+          0.2658097686375321,
+          0.3383033419023136
+        ]
+      },
+      "forecastSHA256": "f5f397e66129a5f31af93c92e5d41861a891bd4a3ccf6bcb8af4b65b9176339a",
+      "status": "pending",
       "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-20T16:25:09.961Z"
+  "updatedAt": "2026-12-20T17:21:56.899Z"
 }
