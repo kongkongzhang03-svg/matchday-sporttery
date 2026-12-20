@@ -4580,12 +4580,18 @@
         ]
       },
       "forecastSHA256": "6eceabd93ce7c1d8f8a9f62b608d644cc5f81b8af9296845e3a37a9784477e5b",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "7a0dd989cffda02c2f3f925b5be1b78f215606d4",
         "committedAt": "2026-12-20T15:04:35Z"
-      }
+      },
+      "actual": [
+        0,
+        2
+      ],
+      "settledAt": "2026-12-20T19:25:54.356Z",
+      "resultObservedAt": "2026-12-20T19:25:53+00:00"
     },
     {
       "id": "espn:401882761",
@@ -4682,12 +4688,18 @@
         ]
       },
       "forecastSHA256": "5eb53d46c03e3559c9229c2859db66d8352ba8a644e39e559d2a728a89ef5706",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "d0606cbf7d915b93b5dfaf9673c9ce225e895d14",
         "committedAt": "2026-12-20T16:25:10Z"
-      }
+      },
+      "actual": [
+        2,
+        0
+      ],
+      "settledAt": "2026-12-20T19:25:54.356Z",
+      "resultObservedAt": "2026-12-20T19:25:53+00:00"
     },
     {
       "id": "espn:401884693",
@@ -4785,7 +4797,11 @@
       },
       "forecastSHA256": "eccf164e5ae42056d08d5b22c59f17ac59e005864ca2719d7baa53ffdb232dcc",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "9cdd2570e293e55c4411dd0930e1b8f16226c3f9",
+        "committedAt": "2026-12-20T18:45:16Z"
+      }
     },
     {
       "id": "espn:401882763",
@@ -4832,8 +4848,12 @@
       },
       "forecastSHA256": "0e03c7df8343d69e15475171fbdf1d55318dcdc8e689427f173e318b22b206d7",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "9cdd2570e293e55c4411dd0930e1b8f16226c3f9",
+        "committedAt": "2026-12-20T18:45:16Z"
+      }
     }
   ],
-  "updatedAt": "2026-12-20T18:45:15.757Z"
+  "updatedAt": "2026-12-20T19:25:54.356Z"
 }
