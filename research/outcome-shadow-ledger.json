@@ -4722,8 +4722,106 @@
       },
       "forecastSHA256": "f5f397e66129a5f31af93c92e5d41861a891bd4a3ccf6bcb8af4b65b9176339a",
       "status": "pending",
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "52406ba19f383a7ea52f5ab259f6054e1f6dacd6",
+        "committedAt": "2026-12-20T17:21:57Z"
+      }
+    },
+    {
+      "id": "espn:401874777",
+      "forecast": {
+        "id": "espn:401874777",
+        "league": "意甲",
+        "home": {
+          "id": "espn:105",
+          "name": "Atalanta"
+        },
+        "away": {
+          "id": "espn:114",
+          "name": "Napoli"
+        },
+        "kickoff": "2026-12-21T03:45:00+08:00",
+        "recordedAt": "2026-12-20T18:00:44.463Z",
+        "quoteObservedAt": "2026-12-20T18:00:43+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.4,
+          3.55,
+          2.6
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "550532ca602f9549c71a0a77bca4b9bc44807ac120293a2454214109e74ccad5",
+        "sourceObservedAt": "2026-12-20T18:00:43+00:00",
+        "leadMinutes": 104.25895,
+        "baseline": [
+          0.38425840346254553,
+          0.24083449718771224,
+          0.37490709934974226
+        ],
+        "candidate": [
+          0.40452702033756366,
+          0.22536966637651148,
+          0.37010331328592483
+        ],
+        "market": [
+          0.3847436431846603,
+          0.26010837849103796,
+          0.3551479783243018
+        ]
+      },
+      "forecastSHA256": "eccf164e5ae42056d08d5b22c59f17ac59e005864ca2719d7baa53ffdb232dcc",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882763",
+      "forecast": {
+        "id": "espn:401882763",
+        "league": "西甲",
+        "home": {
+          "id": "espn:90",
+          "name": "Deportivo"
+        },
+        "away": {
+          "id": "espn:86",
+          "name": "Real Madrid"
+        },
+        "kickoff": "2026-12-21T04:00:00+08:00",
+        "recordedAt": "2026-12-20T18:00:44.463Z",
+        "quoteObservedAt": "2026-12-20T18:00:43+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          13,
+          7.5,
+          1.2
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "550532ca602f9549c71a0a77bca4b9bc44807ac120293a2454214109e74ccad5",
+        "sourceObservedAt": "2026-12-20T18:00:43+00:00",
+        "leadMinutes": 119.25895,
+        "baseline": [
+          0.23908576805279816,
+          0.23799040805897462,
+          0.5229238238882272
+        ],
+        "candidate": [
+          0.05987056854755607,
+          0.0949497341953396,
+          0.8451796972571044
+        ],
+        "market": [
+          0.07371007371007371,
+          0.12776412776412777,
+          0.7985257985257985
+        ]
+      },
+      "forecastSHA256": "0e03c7df8343d69e15475171fbdf1d55318dcdc8e689427f173e318b22b206d7",
+      "status": "pending",
       "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-20T17:21:56.899Z"
+  "updatedAt": "2026-12-20T18:00:44.463Z"
 }
