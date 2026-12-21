@@ -4877,7 +4877,101 @@
       ],
       "settledAt": "2026-12-20T22:03:04.632Z",
       "resultObservedAt": "2026-12-20T22:03:03+00:00"
+    },
+    {
+      "id": "espn:401879202",
+      "forecast": {
+        "id": "espn:401879202",
+        "league": "英超",
+        "home": {
+          "id": "espn:363",
+          "name": "Chelsea"
+        },
+        "away": {
+          "id": "espn:362",
+          "name": "Aston Villa"
+        },
+        "kickoff": "2026-12-22T04:00:00+08:00",
+        "recordedAt": "2026-12-21T18:10:44.212Z",
+        "quoteObservedAt": "2026-12-21T18:10:43+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.05,
+          3.75,
+          3.4
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "2fac3b57330be27854926162ca283eb14c259d462281c6fd47665e4b9af69c52",
+        "sourceObservedAt": "2026-12-21T18:10:43+00:00",
+        "leadMinutes": 109.26313333333333,
+        "baseline": [
+          0.409819730176913,
+          0.2214165987058466,
+          0.36876367111724045
+        ],
+        "candidate": [
+          0.4975209829519793,
+          0.21890107220875024,
+          0.2835779448392704
+        ],
+        "market": [
+          0.4652011310772599,
+          0.25430995165556874,
+          0.2804889172671714
+        ]
+      },
+      "forecastSHA256": "4426d6ea192b28915b353d7b52b5930b8194aa3d7a35226e803311695172c190",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401882765",
+      "forecast": {
+        "id": "espn:401882765",
+        "league": "西甲",
+        "home": {
+          "id": "espn:93",
+          "name": "Athletic Club"
+        },
+        "away": {
+          "id": "espn:244",
+          "name": "Real Betis"
+        },
+        "kickoff": "2026-12-22T04:00:00+08:00",
+        "recordedAt": "2026-12-21T18:10:44.212Z",
+        "quoteObservedAt": "2026-12-21T18:10:43+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          1.952381,
+          3.75,
+          3.7
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "2fac3b57330be27854926162ca283eb14c259d462281c6fd47665e4b9af69c52",
+        "sourceObservedAt": "2026-12-21T18:10:43+00:00",
+        "leadMinutes": 109.26313333333333,
+        "baseline": [
+          0.4959909754340168,
+          0.23241441058537216,
+          0.271594613980611
+        ],
+        "candidate": [
+          0.5240386854780311,
+          0.21840178405981653,
+          0.25755953046215235
+        ],
+        "market": [
+          0.4882084302146312,
+          0.2541783635175658,
+          0.25761320626780315
+        ]
+      },
+      "forecastSHA256": "f55eee734a82b39202640e1c5f0eb7ac949ab0a5efdc466b76a81489bfa7f769",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-21T17:27:47.323Z"
+  "updatedAt": "2026-12-21T18:10:44.212Z"
 }
