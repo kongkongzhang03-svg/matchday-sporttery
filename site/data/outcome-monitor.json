@@ -2,13 +2,13 @@
   "version": 1,
   "modelId": "outcome-v4-1b71cf7c73ef",
   "status": "shadow",
-  "updatedAt": "2026-12-26T12:55:36.348Z",
+  "updatedAt": "2026-12-26T13:34:06.221Z",
   "windowMinutes": [
     15,
     120
   ],
-  "total": 91,
-  "pending": 15,
+  "total": 95,
+  "pending": 19,
   "settled": 76,
   "excluded": [],
   "metrics": {
