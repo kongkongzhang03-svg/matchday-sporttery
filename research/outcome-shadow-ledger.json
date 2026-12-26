@@ -5036,12 +5036,18 @@
         ]
       },
       "forecastSHA256": "aabf61b218b6bc7737bb69ac8974a0df3852da228c9188143b87b37ee2fb5320",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "38c7182e70d409a1e9484cae808c823235fb6be7",
         "committedAt": "2026-12-26T11:12:35Z"
-      }
+      },
+      "actual": [
+        2,
+        0
+      ],
+      "settledAt": "2026-12-26T14:42:12.934Z",
+      "resultObservedAt": "2026-12-26T14:42:11+00:00"
     },
     {
       "id": "espn:401878731",
@@ -5088,7 +5094,11 @@
       },
       "forecastSHA256": "6bc595e035527c5d3ecfcde7ed1cc56e640499b79e0dcd14fac13929ff9dc719",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "bb0b593863c72e42fac183e6a8d11876586b0a6e",
+        "committedAt": "2026-12-26T14:08:42Z"
+      }
     },
     {
       "id": "espn:401878734",
@@ -5135,7 +5145,11 @@
       },
       "forecastSHA256": "6c26f44b4635cce7e53a489b3e6f19bd2458ebbec55fa24721918f8874e08bbf",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "bb0b593863c72e42fac183e6a8d11876586b0a6e",
+        "committedAt": "2026-12-26T14:08:42Z"
+      }
     },
     {
       "id": "espn:401879196",
@@ -5182,7 +5196,11 @@
       },
       "forecastSHA256": "26587103b63094fb7acb77bdba775d29b60be20cb7e37a8eb112a5498b2b7a56",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "bb0b593863c72e42fac183e6a8d11876586b0a6e",
+        "committedAt": "2026-12-26T14:08:42Z"
+      }
     },
     {
       "id": "espn:401879197",
@@ -5229,8 +5247,12 @@
       },
       "forecastSHA256": "17d032925734ded5909afff83432dd4a6bf770316733085b8577c40042670826",
       "status": "pending",
-      "committedBeforeResult": false
+      "committedBeforeResult": true,
+      "publication": {
+        "commit": "bb0b593863c72e42fac183e6a8d11876586b0a6e",
+        "committedAt": "2026-12-26T14:08:42Z"
+      }
     }
   ],
-  "updatedAt": "2026-12-26T14:08:42.027Z"
+  "updatedAt": "2026-12-26T14:42:12.934Z"
 }
