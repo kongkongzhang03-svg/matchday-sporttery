@@ -5252,7 +5252,54 @@
         "commit": "bb0b593863c72e42fac183e6a8d11876586b0a6e",
         "committedAt": "2026-12-26T14:08:42Z"
       }
+    },
+    {
+      "id": "espn:401878733",
+      "forecast": {
+        "id": "espn:401878733",
+        "league": "英超",
+        "home": {
+          "id": "espn:306",
+          "name": "Hull City"
+        },
+        "away": {
+          "id": "espn:364",
+          "name": "Liverpool"
+        },
+        "kickoff": "2026-12-27T01:30:00+08:00",
+        "recordedAt": "2026-12-26T15:41:43.720Z",
+        "quoteObservedAt": "2026-12-26T15:41:42+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          6,
+          4.8,
+          1.487805
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "67ef525cf4170ac08cfe89761320c468165ca0a83f25c190594f1dd4f8a73093",
+        "sourceObservedAt": "2026-12-26T15:41:42+00:00",
+        "leadMinutes": 108.27133333333333,
+        "baseline": [
+          0.40977758344373144,
+          0.2678314005798015,
+          0.32239101597646713
+        ],
+        "candidate": [
+          0.14680999899253963,
+          0.16191580956914797,
+          0.6912741914383124
+        ],
+        "market": [
+          0.15916504425151534,
+          0.19895630531439418,
+          0.6418786504340905
+        ]
+      },
+      "forecastSHA256": "b8f5acddc46ce5b046f594d56e7f12d68e820fe208143c8c7d5e4d9a45ddd21d",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-26T15:13:06.008Z"
+  "updatedAt": "2026-12-26T15:41:43.720Z"
 }
