@@ -5327,7 +5327,54 @@
         "commit": "bbf51085ace9e203b4b3a0aff20ba149f921ffda",
         "committedAt": "2026-12-26T16:13:31Z"
       }
+    },
+    {
+      "id": "espn:401878732",
+      "forecast": {
+        "id": "espn:401878732",
+        "league": "英超",
+        "home": {
+          "id": "espn:361",
+          "name": "Newcastle United"
+        },
+        "away": {
+          "id": "espn:382",
+          "name": "Manchester City"
+        },
+        "kickoff": "2026-12-27T04:00:00+08:00",
+        "recordedAt": "2026-12-26T18:09:37.995Z",
+        "quoteObservedAt": "2026-12-26T18:09:36+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.7,
+          3.85,
+          1.952381
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "b58ef82abf294d0a550145b4cf5d479bf86159c641d8d6bbd4b23fe8f98e0830",
+        "sourceObservedAt": "2026-12-26T18:09:36+00:00",
+        "leadMinutes": 110.36675,
+        "baseline": [
+          0.4467464523332417,
+          0.23744020572044755,
+          0.3158133419463108
+        ],
+        "candidate": [
+          0.25919085582401474,
+          0.213451313036043,
+          0.5273578311399424
+        ],
+        "market": [
+          0.2593252809569556,
+          0.24922169858200932,
+          0.491453020461035
+        ]
+      },
+      "forecastSHA256": "ae32b603676e35259a70902858ed28ae98e20aed9205aaa5469ab875df1d26a7",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-26T17:41:26.756Z"
+  "updatedAt": "2026-12-26T18:09:37.995Z"
 }
