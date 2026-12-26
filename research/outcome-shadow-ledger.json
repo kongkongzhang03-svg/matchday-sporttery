@@ -5093,12 +5093,18 @@
         ]
       },
       "forecastSHA256": "6bc595e035527c5d3ecfcde7ed1cc56e640499b79e0dcd14fac13929ff9dc719",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "bb0b593863c72e42fac183e6a8d11876586b0a6e",
         "committedAt": "2026-12-26T14:08:42Z"
-      }
+      },
+      "actual": [
+        1,
+        0
+      ],
+      "settledAt": "2026-12-26T17:14:21.594Z",
+      "resultObservedAt": "2026-12-26T17:14:20+00:00"
     },
     {
       "id": "espn:401878734",
@@ -5144,12 +5150,18 @@
         ]
       },
       "forecastSHA256": "6c26f44b4635cce7e53a489b3e6f19bd2458ebbec55fa24721918f8874e08bbf",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "bb0b593863c72e42fac183e6a8d11876586b0a6e",
         "committedAt": "2026-12-26T14:08:42Z"
-      }
+      },
+      "actual": [
+        0,
+        4
+      ],
+      "settledAt": "2026-12-26T17:14:21.594Z",
+      "resultObservedAt": "2026-12-26T17:14:20+00:00"
     },
     {
       "id": "espn:401879196",
@@ -5195,12 +5207,18 @@
         ]
       },
       "forecastSHA256": "26587103b63094fb7acb77bdba775d29b60be20cb7e37a8eb112a5498b2b7a56",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "bb0b593863c72e42fac183e6a8d11876586b0a6e",
         "committedAt": "2026-12-26T14:08:42Z"
-      }
+      },
+      "actual": [
+        0,
+        0
+      ],
+      "settledAt": "2026-12-26T17:14:21.594Z",
+      "resultObservedAt": "2026-12-26T17:14:20+00:00"
     },
     {
       "id": "espn:401879197",
@@ -5246,12 +5264,18 @@
         ]
       },
       "forecastSHA256": "17d032925734ded5909afff83432dd4a6bf770316733085b8577c40042670826",
-      "status": "pending",
+      "status": "settled",
       "committedBeforeResult": true,
       "publication": {
         "commit": "bb0b593863c72e42fac183e6a8d11876586b0a6e",
         "committedAt": "2026-12-26T14:08:42Z"
-      }
+      },
+      "actual": [
+        0,
+        2
+      ],
+      "settledAt": "2026-12-26T17:14:21.594Z",
+      "resultObservedAt": "2026-12-26T17:14:20+00:00"
     },
     {
       "id": "espn:401878733",
@@ -5305,5 +5329,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T16:45:23.541Z"
+  "updatedAt": "2026-12-26T17:14:21.594Z"
 }
