@@ -4991,7 +4991,54 @@
       ],
       "settledAt": "2026-12-21T22:38:50.171Z",
       "resultObservedAt": "2026-12-21T22:38:49+00:00"
+    },
+    {
+      "id": "espn:401878737",
+      "forecast": {
+        "id": "espn:401878737",
+        "league": "英超",
+        "home": {
+          "id": "espn:362",
+          "name": "Aston Villa"
+        },
+        "away": {
+          "id": "espn:357",
+          "name": "Leeds United"
+        },
+        "kickoff": "2026-12-26T20:30:00+08:00",
+        "recordedAt": "2026-12-26T10:41:46.219Z",
+        "quoteObservedAt": "2026-12-26T10:41:45+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.05,
+          3.55,
+          3.6
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "543823be40ab977d649967c27c21f85f517f00466a25b0cec7dddf535acd0daa",
+        "sourceObservedAt": "2026-12-26T10:41:45+00:00",
+        "leadMinutes": 108.22968333333333,
+        "baseline": [
+          0.4950981064174773,
+          0.24080801940552138,
+          0.26409387417700136
+        ],
+        "candidate": [
+          0.4993711293557099,
+          0.23351113801503598,
+          0.2671177326292541
+        ],
+        "market": [
+          0.46578587699316637,
+          0.26897494305239183,
+          0.26523917995444196
+        ]
+      },
+      "forecastSHA256": "aabf61b218b6bc7737bb69ac8974a0df3852da228c9188143b87b37ee2fb5320",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-26T10:08:34.353Z"
+  "updatedAt": "2026-12-26T10:41:46.219Z"
 }
