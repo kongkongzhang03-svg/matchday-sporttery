@@ -5390,7 +5390,54 @@
       ],
       "settledAt": "2026-12-26T22:17:59.615Z",
       "resultObservedAt": "2026-12-26T22:17:58+00:00"
+    },
+    {
+      "id": "espn:401878736",
+      "forecast": {
+        "id": "espn:401878736",
+        "league": "英超",
+        "home": {
+          "id": "espn:388",
+          "name": "Coventry City"
+        },
+        "away": {
+          "id": "espn:363",
+          "name": "Chelsea"
+        },
+        "kickoff": "2026-12-27T22:00:00+08:00",
+        "recordedAt": "2026-12-27T12:14:03.608Z",
+        "quoteObservedAt": "2026-12-27T12:14:02+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          5,
+          4.2,
+          1.645161
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "b46e17633132323570127d0c1cc085b95856ce6289e696e34aa5c735d6dfd9b2",
+        "sourceObservedAt": "2026-12-27T12:14:02+00:00",
+        "leadMinutes": 105.93986666666666,
+        "baseline": [
+          0.3963906651693384,
+          0.23009546483780732,
+          0.3735138699928543
+        ],
+        "candidate": [
+          0.1823667628762407,
+          0.19051783756197002,
+          0.6271153995617893
+        ],
+        "market": [
+          0.19121583470154538,
+          0.22763789845422067,
+          0.581146266844234
+        ]
+      },
+      "forecastSHA256": "68dd14ff42cfe341aea20b8e43e8ab962ef85a70999a2a945e723fc5fddcb2e8",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-27T11:39:14.965Z"
+  "updatedAt": "2026-12-27T12:14:03.608Z"
 }
