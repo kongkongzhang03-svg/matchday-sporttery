@@ -5498,7 +5498,54 @@
         "commit": "ff7cfd52fda976665ec4446af11869414b0bbc07",
         "committedAt": "2026-12-27T15:18:29Z"
       }
+    },
+    {
+      "id": "espn:401878735",
+      "forecast": {
+        "id": "espn:401878735",
+        "league": "英超",
+        "home": {
+          "id": "espn:384",
+          "name": "Crystal Palace"
+        },
+        "away": {
+          "id": "espn:359",
+          "name": "Arsenal"
+        },
+        "kickoff": "2026-12-28T03:00:00+08:00",
+        "recordedAt": "2026-12-27T17:20:56.309Z",
+        "quoteObservedAt": "2026-12-27T17:20:55+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          8.5,
+          5,
+          1.377358
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "c166ef16a75ef5d5e45023c5671e59ecb345b05f8b4d2fb75acc9564005bc82a",
+        "sourceObservedAt": "2026-12-27T17:20:55+00:00",
+        "leadMinutes": 99.06151666666666,
+        "baseline": [
+          0.2973060198683489,
+          0.23493090673790037,
+          0.4677630733937508
+        ],
+        "candidate": [
+          0.09894804843178279,
+          0.1535739015829211,
+          0.747478049985296
+        ],
+        "market": [
+          0.11272387571528117,
+          0.191630588715978,
+          0.695645535568741
+        ]
+      },
+      "forecastSHA256": "9a8ec6b67da23bc1d0374f1dd3adcef8541b78c61ca853763905be45a671effa",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-27T16:56:47.086Z"
+  "updatedAt": "2026-12-27T17:20:56.309Z"
 }
