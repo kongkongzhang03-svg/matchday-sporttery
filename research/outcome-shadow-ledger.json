@@ -5441,7 +5441,54 @@
         "commit": "1fe47fd2363386572c1f107cb35040e0544f6518",
         "committedAt": "2026-12-27T12:58:27Z"
       }
+    },
+    {
+      "id": "espn:401879195",
+      "forecast": {
+        "id": "espn:401879195",
+        "league": "英超",
+        "home": {
+          "id": "espn:360",
+          "name": "Manchester United"
+        },
+        "away": {
+          "id": "espn:393",
+          "name": "Nottingham Forest"
+        },
+        "kickoff": "2026-12-28T00:30:00+08:00",
+        "recordedAt": "2026-12-27T14:49:50.755Z",
+        "quoteObservedAt": "2026-12-27T14:49:49+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.05,
+          3.65,
+          3.45
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "4171aa7a4c90c2bc61bed7253100b0b2674c689b53159d822e4bbca4c8dd41c3",
+        "sourceObservedAt": "2026-12-27T14:49:49+00:00",
+        "leadMinutes": 100.15408333333333,
+        "baseline": [
+          0.3563458038295726,
+          0.24531088583107752,
+          0.3983433103393499
+        ],
+        "candidate": [
+          0.49647296006187086,
+          0.22509961764117836,
+          0.2784274222969507
+        ],
+        "market": [
+          0.4638548669306567,
+          0.2605212266322866,
+          0.27562390643705686
+        ]
+      },
+      "forecastSHA256": "bae7aa5d2f1680f25b9e06cf3188a87484c068790c16406f7a094fb9ac4f7682",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-27T14:17:13.380Z"
+  "updatedAt": "2026-12-27T14:49:50.755Z"
 }
