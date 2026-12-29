@@ -5655,7 +5655,54 @@
       "forecastSHA256": "23247be19980e61625b020590226f90ffa8630097759ac9981e1c2712d2cc2c0",
       "status": "pending",
       "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401879192",
+      "forecast": {
+        "id": "espn:401879192",
+        "league": "英超",
+        "home": {
+          "id": "espn:368",
+          "name": "Everton"
+        },
+        "away": {
+          "id": "espn:382",
+          "name": "Manchester City"
+        },
+        "kickoff": "2026-12-30T04:15:00+08:00",
+        "recordedAt": "2026-12-29T18:48:54.236Z",
+        "quoteObservedAt": "2026-12-29T18:48:52+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          5.5,
+          4.2,
+          1.606061
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "335e5a4e39ac6593d143769706d43da0ab9561ace09891dc360d3cc71342c034",
+        "sourceObservedAt": "2026-12-29T18:48:52+00:00",
+        "leadMinutes": 86.09606666666667,
+        "baseline": [
+          0.32234822197938506,
+          0.2441966723137724,
+          0.4334551057068426
+        ],
+        "candidate": [
+          0.1642614430369358,
+          0.1907732421452291,
+          0.6449653148178351
+        ],
+        "market": [
+          0.17439676638088983,
+          0.22837671787973668,
+          0.5972265157393736
+        ]
+      },
+      "forecastSHA256": "4946ca3e00b16d06930fcc66d1dbd32329f7f46fc86aeae43523d55463e1e9df",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-29T18:00:50.414Z"
+  "updatedAt": "2026-12-29T18:48:54.236Z"
 }
