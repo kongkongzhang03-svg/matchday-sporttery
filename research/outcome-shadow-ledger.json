@@ -5561,7 +5561,101 @@
       ],
       "settledAt": "2026-12-27T21:14:10.190Z",
       "resultObservedAt": "2026-12-27T21:14:08+00:00"
+    },
+    {
+      "id": "espn:401879186",
+      "forecast": {
+        "id": "espn:401879186",
+        "league": "英超",
+        "home": {
+          "id": "espn:367",
+          "name": "Tottenham Hotspur"
+        },
+        "away": {
+          "id": "espn:331",
+          "name": "Brighton & Hove Albion"
+        },
+        "kickoff": "2026-12-30T03:30:00+08:00",
+        "recordedAt": "2026-12-29T18:00:50.414Z",
+        "quoteObservedAt": "2026-12-29T18:00:49+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          3.05,
+          3.4,
+          2.35
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "7995f94883ce36982a53b9d62083d6ea075a9ad1413290293d7b3670c20a4eb8",
+        "sourceObservedAt": "2026-12-29T18:00:49+00:00",
+        "leadMinutes": 89.15976666666667,
+        "baseline": [
+          0.3372443797841077,
+          0.2953486132974851,
+          0.3674070069184072
+        ],
+        "candidate": [
+          0.32269898911608513,
+          0.24616836162544556,
+          0.4311326492584693
+        ],
+        "market": [
+          0.3129957888551563,
+          0.2807756341200666,
+          0.4062285770247772
+        ]
+      },
+      "forecastSHA256": "c4e0248f5b375dce4985aa8bbec88906b1a094b0c581becde721e1988e7f1ed7",
+      "status": "pending",
+      "committedBeforeResult": false
+    },
+    {
+      "id": "espn:401879190",
+      "forecast": {
+        "id": "espn:401879190",
+        "league": "英超",
+        "home": {
+          "id": "espn:306",
+          "name": "Hull City"
+        },
+        "away": {
+          "id": "espn:357",
+          "name": "Leeds United"
+        },
+        "kickoff": "2026-12-30T03:30:00+08:00",
+        "recordedAt": "2026-12-29T18:00:50.414Z",
+        "quoteObservedAt": "2026-12-29T18:00:49+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          4.6,
+          3.5,
+          1.833333
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "7995f94883ce36982a53b9d62083d6ea075a9ad1413290293d7b3670c20a4eb8",
+        "sourceObservedAt": "2026-12-29T18:00:49+00:00",
+        "leadMinutes": 89.15976666666667,
+        "baseline": [
+          0.41729916757862706,
+          0.2766468911284461,
+          0.3060539412929269
+        ],
+        "candidate": [
+          0.2022157663715423,
+          0.23580248786728353,
+          0.5619817457611741
+        ],
+        "market": [
+          0.2073236206712044,
+          0.2724824728821543,
+          0.5201939064466413
+        ]
+      },
+      "forecastSHA256": "23247be19980e61625b020590226f90ffa8630097759ac9981e1c2712d2cc2c0",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2026-12-29T17:20:34.348Z"
+  "updatedAt": "2026-12-29T18:00:50.414Z"
 }
