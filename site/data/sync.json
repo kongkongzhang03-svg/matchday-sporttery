@@ -5,77 +5,37 @@
     "name": "ESPN",
     "url": "https://www.espn.com/soccer/scoreboard"
   },
-  "lastAttemptAt": "2026-12-31T20:40:15+00:00",
+  "lastAttemptAt": "2027-01-01T01:40:20+00:00",
   "status": "ok",
   "expectedIntervalMinutes": 10,
   "staleAfterMinutes": 30,
   "feeds": {
     "fixtures": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-31T20:40:15+00:00",
-      "lastSuccessAt": "2026-12-31T20:40:15+00:00",
+      "lastAttemptAt": "2027-01-01T01:40:20+00:00",
+      "lastSuccessAt": "2027-01-01T01:40:20+00:00",
       "count": 210,
       "name": "ESPN 赛程",
       "error": null
     },
     "results": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-31T20:40:15+00:00",
+      "lastAttemptAt": "2027-01-01T01:40:20+00:00",
       "lastSuccessAt": "2026-12-25T06:33:21+00:00",
-      "count": 1883,
+      "count": 1713,
       "name": "ESPN 历史赛果",
       "error": null
     },
     "odds": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-31T20:40:15+00:00",
-      "lastSuccessAt": "2026-12-31T20:40:15+00:00",
+      "lastAttemptAt": "2027-01-01T01:40:20+00:00",
+      "lastSuccessAt": "2027-01-01T01:40:20+00:00",
       "count": 96,
       "name": "ESPN 展示的赔率",
       "error": null
     }
   },
   "partitions": {
-    "eng.1:202512": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-25T06:33:21+00:00",
-      "lastSuccessAt": "2026-12-25T06:33:21+00:00",
-      "count": 56,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=202512",
-      "error": null
-    },
-    "esp.1:202512": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-25T06:33:21+00:00",
-      "lastSuccessAt": "2026-12-25T06:33:21+00:00",
-      "count": 32,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202512",
-      "error": null
-    },
-    "ger.1:202512": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-25T06:33:21+00:00",
-      "lastSuccessAt": "2026-12-25T06:33:21+00:00",
-      "count": 27,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202512",
-      "error": null
-    },
-    "ita.1:202512": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-25T06:33:21+00:00",
-      "lastSuccessAt": "2026-12-25T06:33:21+00:00",
-      "count": 37,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202512",
-      "error": null
-    },
-    "fra.1:202512": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-25T06:33:21+00:00",
-      "lastSuccessAt": "2026-12-25T06:33:21+00:00",
-      "count": 18,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202512",
-      "error": null
-    },
     "eng.1:202601": {
       "status": "ok",
       "lastAttemptAt": "2026-12-25T06:33:21+00:00",
@@ -558,40 +518,40 @@
     },
     "eng.1:202701": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-31T20:40:15+00:00",
-      "lastSuccessAt": "2026-12-31T20:40:15+00:00",
+      "lastAttemptAt": "2027-01-01T01:40:20+00:00",
+      "lastSuccessAt": "2027-01-01T01:40:20+00:00",
       "count": 49,
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=202701",
       "error": null
     },
     "esp.1:202701": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-31T20:40:15+00:00",
-      "lastSuccessAt": "2026-12-31T20:40:15+00:00",
+      "lastAttemptAt": "2027-01-01T01:40:20+00:00",
+      "lastSuccessAt": "2027-01-01T01:40:20+00:00",
       "count": 50,
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701",
       "error": null
     },
     "ger.1:202701": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-31T20:40:15+00:00",
-      "lastSuccessAt": "2026-12-31T20:40:15+00:00",
+      "lastAttemptAt": "2027-01-01T01:40:20+00:00",
+      "lastSuccessAt": "2027-01-01T01:40:20+00:00",
       "count": 45,
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701",
       "error": null
     },
     "ita.1:202701": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-31T20:40:15+00:00",
-      "lastSuccessAt": "2026-12-31T20:40:15+00:00",
+      "lastAttemptAt": "2027-01-01T01:40:20+00:00",
+      "lastSuccessAt": "2027-01-01T01:40:20+00:00",
       "count": 60,
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701",
       "error": null
     },
     "fra.1:202701": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-31T20:40:15+00:00",
-      "lastSuccessAt": "2026-12-31T20:40:15+00:00",
+      "lastAttemptAt": "2027-01-01T01:40:20+00:00",
+      "lastSuccessAt": "2027-01-01T01:40:20+00:00",
       "count": 36,
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701",
       "error": null
