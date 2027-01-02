@@ -6131,7 +6131,54 @@
       ],
       "settledAt": "2026-12-30T22:38:32.755Z",
       "resultObservedAt": "2026-12-30T22:38:32+00:00"
+    },
+    {
+      "id": "espn:401875057",
+      "forecast": {
+        "id": "espn:401875057",
+        "league": "意甲",
+        "home": {
+          "id": "espn:2925",
+          "name": "Cagliari"
+        },
+        "away": {
+          "id": "espn:3263",
+          "name": "Genoa"
+        },
+        "kickoff": "2027-01-02T19:30:00+08:00",
+        "recordedAt": "2027-01-02T09:46:22.584Z",
+        "quoteObservedAt": "2027-01-02T09:46:21+00:00",
+        "provider": "DraftKings",
+        "odds": [
+          2.65,
+          2.85,
+          2.85
+        ],
+        "modelId": "outcome-v4-1b71cf7c73ef",
+        "modelSHA256": "d4b8ca6d79a210a3e947ae598d2fe9d9015daf68488eb78a49098befb455bd14",
+        "sourceSHA256": "1b9ba0533c76d6bda32624fd5c5e91642fdb32b63a20ec3081d64c2757bf9d44",
+        "sourceObservedAt": "2027-01-02T09:46:21+00:00",
+        "leadMinutes": 103.6236,
+        "baseline": [
+          0.3309594754874289,
+          0.2713240481200952,
+          0.397716476392476
+        ],
+        "candidate": [
+          0.36816122134934115,
+          0.2922697615582517,
+          0.33956901709240717
+        ],
+        "market": [
+          0.3496932515337424,
+          0.32515337423312884,
+          0.32515337423312884
+        ]
+      },
+      "forecastSHA256": "ec89d1792841c9c5569849b2ef1e4a5d06c083096e52d32a8cbf0dfcfaba9f7c",
+      "status": "pending",
+      "committedBeforeResult": false
     }
   ],
-  "updatedAt": "2027-01-02T02:56:25.593Z"
+  "updatedAt": "2027-01-02T09:46:22.584Z"
 }
